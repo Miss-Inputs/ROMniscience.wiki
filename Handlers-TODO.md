@@ -1,4 +1,4 @@
-This is all the stuff I can think of that isn't even a stub handler at the moment, but because they're not just normal ROM cartridges, I'm not sure of how I'll make them work
+This is all the stuff I can think of that possibly could be written into a handler, but for whatever reason I haven't and I don't know how I'm going to make this work nicely or if it's really in scope or if I could even write a stub handler 
 
 Cartridge based which I swear on me mum contain metadata but I cannot find enough documentation to know what I'm doing:
 - Atari Lynx
