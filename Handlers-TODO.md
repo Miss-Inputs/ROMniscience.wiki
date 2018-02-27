@@ -3,6 +3,9 @@ This is all the stuff I can think of that isn't even a stub handler at the momen
 Cartridge based which I know contain stuff but I cannot find any documentation:
 - Atari Lynx
 - Leapster Learning Game System
+- Tiger Game.com
+- E-Reader (not quite cartridges, but yeah, there's stuff in there and the format confuses the absolute tiddies out of me)
+- ColecoVision
 
 Floppy/tape based:
 - Acorn various 8-bit
@@ -49,7 +52,7 @@ Optical disc based (this will be a thing soon):
     - Xbox
   - I suppose PS3 although I'm a bit ehhhh about modern systems
 
-OS files (maybe? would this even make sense? Am I just getting carried away?):
+OS files/digital stuff (maybe? would this even make sense? Am I just getting carried away?):
 - PSX, Gamecube, Xbox etc executables
 - Windows
 - Acorn RISC OS
@@ -60,6 +63,7 @@ OS files (maybe? would this even make sense? Am I just getting carried away?):
 - Spose Mac OS Classic and Mac OS X too
 - And then I guess all the BSDs yeah whatevs
 - TI-83 and whatnot
+- Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt (Cybiko Extreme looks like it uses the same format)
 
 Other:
 - MAME romsets
