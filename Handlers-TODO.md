@@ -1,6 +1,6 @@
 This is all the stuff I can think of that isn't even a stub handler at the moment, but because they're not just normal ROM cartridges, I'm not sure of how I'll make them work
 
-Cartridge based which I know contain stuff but I cannot find any documentation:
+Cartridge based which I swear on me mum contain metadata but I cannot find enough documentation to know what I'm doing:
 - Atari Lynx
 - Leapster Learning Game System
 - Tiger Game.com
