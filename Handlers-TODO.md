@@ -62,7 +62,6 @@ Optical disc based (this will be a thing soon):
     - There are PalmOS games on CDs... somehow... just Bomberman and Puzzle Bobble, but a CD? For a PDA? Wut
   - Custom format sorta, these should be doable since they'd only have the one file format as long as I can find example files to poke into (luckily these two are popular homebrew targets):
     - Dreamcast (this won't be easy... the proper way to store them is .gdi + .bin and I'm overthinking enough with how I'll deal with multiple files representing one thing)
-    - PSP (there is definitely some cool stuff here! I'd have to read the ISO9660 filesystem, though, but I'm sure that's documented at least)
   - DVD (this should be doable because they're always just .iso so I don't need any special handling depending on format, if you use any weird format for DVD that's your problem):
     - PS2 (although some are CDs it seems - I'll just have to treat it as a console with a CD addon, that normally uses .iso ROMs)
     - Xbox
