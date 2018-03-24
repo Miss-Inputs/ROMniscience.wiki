@@ -15,7 +15,6 @@ Floppy/tape based:
 - Apple I/II/IIgs/III
 - Atari 800/XE/etc (or other 8-bit)
 - Atari Falcon
-- Atari ST/STe
 - BBC Micro
 - Commodore 16/64/128
 - Commodore PET
@@ -31,7 +30,7 @@ Floppy/tape based:
 - Speccy
 
 Optical disc based (this will be a thing soon): 
-  - CD:
+  - CD (which are usually all over the place and can be bin/cue or iso or who even knows what):
     - 3DO
     - Jaguar CD
     - Bandai Playdia
@@ -42,15 +41,14 @@ Optical disc based (this will be a thing soon):
     - Pippin (which might as well just be Mac OS Classic discs)
     - Sega Saturn
     - SNES CD (given that some cheeky buggers have made homebrew for it)
-  - Custom format sorta:
+  - Custom format sorta, these should be doable since they'd only have the one file format as long as I can find example files to poke into (luckily these two are popular homebrew targets):
     - Dreamcast
-    - Gamecube
-    - Wii
     - PSP
-  - DVD:
-    - PS2 (although some are CDs it seems)
+  - DVD (this should be doable because they're always just .iso so I don't need any special handling depending on format, if you use any weird format for DVD that's your problem):
+    - PS2 (although some are CDs it seems - I'll just have to treat it as a console with a CD addon, that normally uses .iso ROMs)
     - Xbox
-  - I suppose PS3 although I'm a bit ehhhh about modern systems
+    - I don't even know about Xbox 360, but it should be DVD-based... I've dumped stuff from my 360's hard drive for experimentation but I probably did it wrong
+  - I suppose PS3 although I'm a bit ehhhh about modern systems, if not simply because I don't have any PS3 games (insert ancient joke here)
 
 OS files/digital stuff (maybe? would this even make sense? Am I just getting carried away?):
 - PSX, Gamecube, Xbox etc executables
