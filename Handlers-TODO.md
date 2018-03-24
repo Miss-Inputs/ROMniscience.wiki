@@ -16,9 +16,9 @@ Floppy/tape based:
 - Atari 800/XE/etc (or other 8-bit)
 - Atari Falcon
 - BBC Micro
-- Commodore 16/128
+- Commodore 16/128 (is this just the same format as C64? I don't actually know anything about these systems aaaa)
 - Commodore PET
-- Commodore VIC-20
+- Commodore Plus/4 (might be related to the C16? I have no idea, I haven't seen demoscene stuff and that's where my only knowledge of anything Commodore related comes from)
 - MSX/MSX2
 - Oric
 - Radio 86-RK ☭☭☭☭☭☭
@@ -29,11 +29,22 @@ Floppy/tape based:
 - ZX81
 - Speccy
 
+Cartridge based obscure abandoned systems, but there aren't any dumps for me to get my hands on that I know of:
+  - Konami Picno
+  - Gamate
+  - Pixter
+  - GameKing I/II
+  - GameKing III
+  - digiBlast
+  - Leapfrog Didj / Explorer
+  
+
 Optical disc based (this will be a thing soon): 
   - CD (which are usually all over the place and can be bin/cue or iso or who even knows what):
     - 3DO
     - Jaguar CD
     - Bandai Playdia
+    - FM Towns (and I guess FM Towns Marty)
     - CD-i
     - Mega CD
     - Super CD-ROM System, or Turbografx-CD if you prefer
@@ -43,7 +54,7 @@ Optical disc based (this will be a thing soon):
     - SNES CD (given that some cheeky buggers have made homebrew for it)
   - Custom format sorta, these should be doable since they'd only have the one file format as long as I can find example files to poke into (luckily these two are popular homebrew targets):
     - Dreamcast
-    - PSP
+    - PSP (there is definitely some cool stuff here! I'd have to read the ISO9660 filesystem, though, but I'm sure that's documented at least)
   - DVD (this should be doable because they're always just .iso so I don't need any special handling depending on format, if you use any weird format for DVD that's your problem):
     - PS2 (although some are CDs it seems - I'll just have to treat it as a console with a CD addon, that normally uses .iso ROMs)
     - Xbox
@@ -56,12 +67,14 @@ OS files/digital stuff (maybe? would this even make sense? Am I just getting car
 - Acorn RISC OS
 - Android .apk
 - J2ME
-- N-Gage (Symbian OS)
+- N-Gage (Symbian OS, the cartridges are just MMC cards with the files)
 - PC-98
 - Spose Mac OS Classic and Mac OS X too
 - And then I guess all the BSDs yeah whatevs
 - TI-83 and whatnot
-- Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt (Cybiko Extreme looks like it uses the same format)
+- Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt (Cybiko Extreme looks like it uses the same format) (well, there is a stub handler, but like... I dunno, it's just kinda there)
+- Gizmondo (games are on SD cards with just a bunch of files)
+- Tapwave Zodiac (Palm OS with SD cards to distribute games I think?)
 
 Other:
 - MAME romsets
