@@ -1,11 +1,11 @@
 This is all the stuff I can think of that possibly could be written into a handler, but for whatever reason I haven't and I don't know how I'm going to make this work nicely or if it's really in scope or if I could even write a stub handler 
 
 Cartridge based which I swear on me mum contain metadata but I cannot find enough documentation to know what I'm doing:
-- Atari Lynx
-- Leapster Learning Game System
-- Tiger Game.com
-- E-Reader (not quite cartridges, but yeah, there's stuff in there and the format confuses the absolute tiddies out of me)
-- ColecoVision
+- Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header)
+- Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there)
+- Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
+- E-Reader (not quite cartridges, but yeah, there's stuff in there and the format confuses the absolute tiddies out of me, it's all interleaved and shit and then there's .bin as well as .raw)
+- ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
 
 Floppy/tape based:
 - Acorn various 8-bit
@@ -16,7 +16,7 @@ Floppy/tape based:
 - Atari 800/XE/etc (or other 8-bit)
 - Atari Falcon
 - BBC Micro
-- Commodore 16/64/128
+- Commodore 16/128
 - Commodore PET
 - Commodore VIC-20
 - MSX/MSX2
