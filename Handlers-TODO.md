@@ -19,7 +19,6 @@ Floppy/tape based:
 - Commodore 16/128 (is this just the same format as C64? I don't actually know anything about these systems aaaa)
 - Commodore PET
 - Commodore Plus/4 (might be related to the C16? I have no idea, I haven't seen demoscene stuff and that's where my only knowledge of anything Commodore related comes from)
-- MSX/MSX2
 - Oric
 - Radio 86-RK ☭☭☭☭☭☭
 - Sam Coupe
@@ -30,7 +29,7 @@ Floppy/tape based:
 - ZX81
 - Speccy (lots of tape formats and raw program formats, also No-Intro uses .ipf for the +3 datfile (I think it's some kind of floppy drive addon but I secretly don't know what I'm talking about oh no))
 
-Cartridge based obscure abandoned systems, but there aren't any dumps for me to get my hands on that I know of (if they were popular systems that were just sold and I could just buy them then I would just eventually do that instead):
+Cartridge based obscure abandoned systems, but there aren't any dumps for me to get my hands on that I know of (if they were popular systems that were just sold and I could just buy them then I would just eventually do that instead look please don't burn me alive for saying I advocate piracy because I generally don't aaaaa):
   - Konami Picno
   - Gamate
   - Pixter
@@ -44,17 +43,10 @@ Cartridge based obscure abandoned systems, but there aren't any dumps for me to 
 
 Optical disc based (this will be a thing soon): 
   - CD (which are usually all over the place and can be bin/cue or iso or who even knows what):
-    - 3DO
-    - Jaguar CD
-    - Bandai Playdia
     - FM Towns (and I guess FM Towns Marty)
     - CD-i
-    - Mega CD (at least I know there's a standard Megadrive header at 0x100 for ISO and 0x110 for bin/cue (because of the extra sector data stuff), I just need to standardize it)
     - Super CD-ROM System, or Turbografx-CD if you prefer
     - Neo Geo CD
-    - PlayStation
-    - Pippin (which might as well just be Mac OS Classic discs)
-    - Sega Saturn
     - SNES CD (given that some cheeky buggers have made homebrew for it)
     - Mattel Hyperscan (as for the NFC cards… that's another story I guess)
     - VTech V.Flash
@@ -64,14 +56,13 @@ Optical disc based (this will be a thing soon):
     - Dreamcast (this won't be easy... the proper way to store them is .gdi + .bin and I'm overthinking enough with how I'll deal with multiple files representing one thing)
   - DVD (this should be doable because they're always just .iso so I don't need any special handling depending on format, if you use any weird format for DVD that's your problem):
     - PS2 (although some are CDs it seems - I'll just have to treat it as a console with a CD addon, that normally uses .iso ROMs)
-    - Xbox
     - I don't even know about Xbox 360, but it should be DVD-based... I've dumped stuff from my 360's hard drive for experimentation but I probably did it wrong
     - Nuon
     - Zapit Game Wave Family Entertainment whatever thingy
-  - I suppose PS3 although I'm a bit ehhhh about modern systems, if not simply because I don't have any PS3 games (insert ancient joke here)
+  - I suppose PS3 although I'm a bit ehhhh about modern systems, if not simply because I don't have any PS3 games (insert ancient joke here), or rather I don't have any way of dumping that PlayTV disc
 
 OS files/digital stuff (maybe? would this even make sense? Am I just getting carried away?):
-- PSX, Gamecube, Xbox etc executables
+- PSX, Gamecube, etc executables
 - Windows
 - Acorn RISC OS
 - Android .apk
