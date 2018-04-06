@@ -53,13 +53,14 @@ Mostly floppy disk-based systems and stuff... I'm not sure if I should read thos
 - Speccy (lots of tape formats and raw program formats, also No-Intro uses .ipf for the +3 datfile (I think it's some kind of floppy drive addon but I secretly don't know what I'm talking about oh no))
 - PSX executables
 - Gamecube .dol files, not that they'd have much info by themselves
+- TI-83/TI-84+/whatever things
 
 ### Stuff I don't have
 
 Due to obscurity or recency/unwillingness or whatever other reason, I don't actually have any dumps from these systems, which impacts my ability to put them in because I can't be sure that they work. I need to find homebrew for these or something like that
 
 Cartridge based:
-  - Konami Picno
+  - Konami Picno (No-Intro)
   - Gamate
   - Pixter
   - GameKing I/II
@@ -73,20 +74,68 @@ Cartridge based:
 Disk based:
   - Apple I
   - Apple III
-  - Commodore Plus/4 (might be related to the C16? I have no idea, I haven't seen demoscene stuff and that's where my only knowledge of anything Commodore related comes from)
+  - Commodore Plus/4 (might be related to the C16? I have no idea, I haven't seen demoscene stuff and that's where my only knowledge of anything Commodore related comes from, anyway it's in No-Intro)
   - Sharp X68000 (apparently it had cartridges? Maybe-Intro has a datfile but not No-Intro and that's weird)
 
 Optical:
-  - FM Towns (CD, FM Towns Marty has the same game library as I understand it)
-  - Neo Geo CD
-  - Mattel HyperScan (DVD or are they CDs actually? Uses UDF either way; not sure how the cards are dumped if they are)
-  - VTech V.Flash
-  - Tomy Kiss-Site (whatever the fuck that is)
-  - PalmOS has 2 discs in Redump somehow?
+  - FM Towns (CD, FM Towns Marty has the same game library as I understand it; in Redump)
+  - Neo Geo CD (Redump)
+  - Mattel HyperScan (DVD or are they CDs actually? Uses UDF either way; not sure how the cards are dumped if they are; only the optical discs are in Redump)
+  - VTech V.Flash & V.Smile Pro (Redump)
+  - Tomy Kiss-Site (whatever the fuck that is; in Redump)
+  - PalmOS has 2 discs in Redump somehow? But it's like.... PalmOS
   - Nuon (pretty sure they'd just be DVD videos with weird things added)
+  - PC-FX/PC-FXGA (in Redump)
+  - Wii U (only known dumping method produces .wud, but Redump has a secret datfile with .iso? I'm probably missing something here so when I get around to homebrewing my Wii U I'll investigate)
+  - PlayStation Gameshark Pro (it's a separate system in Redump and I don't even know)
+  - TAB-Austria Quizard (Redump, I don't even know what that is)
 
 Uhhh
-  - Gizmondo (I think it's just a collection of files on removable media similar to N-Gage?)
-  - Tapwave Zodiac (ditto)
-  - Spose I should list N-Gage here too
+  - Gizmondo (I think it's just a collection of files on removable media similar to N-Gage? Unofficial text format No-Intro datfile)
+  - Tapwave Zodiac (ditto, based on Palm OS)
+  - Spose I should list N-Gage here too (based on Symbian), in No-Intro sort of unofficially
   - I don't even know what the PS Vita does and I don't want to know
+  - PC-88 should be the same as PC-98 I guess? It has a single disc in Redump, and a few floppy images in Maybe-Intro
+
+
+### Arcade systems which might have their own consistent format (might have to start reading .chd files)
+
+Honestly at this point I'm just getting ahead of myself and looking up shit on Wikipedia please stop me
+
+- Triforce (Redump) Gamecube based system
+- Chihiro (Redump) Xbox based system
+- Lindbergh (Redump) PC based system
+- Naomi (Redump) Naomi based system
+- Neo Geo MVS (AES is the home one)
+- CPS series
+- DECO Cassette System I suppose
+- eX-Board (PC based, Arcana Heart 2)
+- PolyGame Master 1/2/3
+- Konami System 573 (Playstation based, DDR)
+- Quantum3D Graphite (PC based, Arctic Thunder)
+- Nintendo VS System, PlayChoice-10 (NES based, although by itself the NES has no metadata)
+- Nintendo Super System (SNES based, individual .sfc dumps are in No-Intro)
+- Namco System 11/12 (Playstation based, albeit uses ROM chips and not discs, used in Tekken I guess)
+- Namco System 10 (PlayStation based, some with ROM chips and some with CDs)
+- Namco System 246/256/Super 256/147 (PS2 based, has CD and DVD discs but also a hard drive)
+- Namco System N2 (PC based, uses hard drive)
+- Namco System ES1/ES2+/ES3 (PC based, uses hard drive)
+- Namco System 357/359/369 (PS3 based, uses hard drive)
+- Sega/Sammy Atomiswave (Naomi and hence Dreamcast based, uses ROM board)
+- Sega Mega-Play, Mega-Tech (Megadrive based, should just be straight up Megadrive ROMs?)
+- Sega System 14 (aka System C) Megadrive based, might not use normal Megadrive header
+- Sega ST-V (Saturn based, uses ROM cartridges or CDs)
+- Sega Hikaru (Naomi and hence Dreamcast based, uses ROM board)
+- Sega Europa-R (PC based)
+- Sega RingWide (PC based, uses little CompactFlash card)
+- Sega RingEdge / RingEdge 2 (PC based, uses SSD)
+- Sega Nu (PC based, uses SSD + HDD but also Bluray drive? Hmm)
+- Seibu SPI system (cartridge based)
+- Hyper Neo Geo 64 (seemingly cartridge based?)
+- Taito F3 (cartridge based, Puzzle Bobble 2)
+- Taito Type X/X+/X2/X Zero/X3/X4 (PC based, seems to use hard drives)
+- TIA-MC-1 (ROM board) ☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭
+
+Anyway, that should be it. Redump also keeps track of some audio CDs and video DVDs but I definitely draw the line there.... or do I? I could see a generic optical disc image handler happening so I can finally put IsoBuster to rest (well, not for dumping discs, but there'll be a better thing for that one day)
+
+PS4 and Xbox One I'm just gonna not, maybe 5 years later when they're forgotten
