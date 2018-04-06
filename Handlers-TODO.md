@@ -6,7 +6,8 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - E-Reader (not quite cartridges, but yeah, there's stuff in there and the format confuses the absolute tiddies out of me, it's all interleaved and shit and then there's .bin as well as .raw)
 - ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
-- 3DS (way too complicated so I'd need to dedicate a bit of time to figuring out how it all works, and all I have is homebrew really until I can CFW my 3DS or something like that to dump stuff)
+- 3DS (way too complicated so I'd need to dedicate a bit of time to figuring out how it all works, and all I have is homebrew really until I can CFW my 3DS or something like that to dump stuff)\
+- Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
 
 ### Stuff I do have lying around and maybe could add
 
@@ -50,50 +51,12 @@ Mostly floppy disk-based systems and stuff... I'm not sure if I should read thos
 - ZAPit GameWave (DVD images, should have UDF filesystem pretty sure)
 - ZX81 (.a22, .81, not sure what's going on here but .tap would of course be a tape image)
 - Speccy (lots of tape formats and raw program formats, also No-Intro uses .ipf for the +3 datfile (I think it's some kind of floppy drive addon but I secretly don't know what I'm talking about oh no))
-
-Optical disc based (this will be a thing soon): 
-  - CD (which are usually all over the place and can be bin/cue or iso or who even knows what):
-    - FM Towns (and I guess FM Towns Marty)
-    - Super CD-ROM System, or Turbografx-CD if you prefer
-    - Neo Geo CD
-    - SNES CD (given that some cheeky buggers have made homebrew for it)
-    - Mattel Hyperscan (as for the NFC cards… that's another story I guess)
-    - VTech V.Flash
-    - Tomy Kiss-Site (whatever the fuck that is)
-    - There are PalmOS games on CDs... somehow... just Bomberman and Puzzle Bobble, but a CD? For a PDA? Wut
-  - Custom format sorta, these should be doable since they'd only have the one file format as long as I can find example files to poke into (luckily these two are popular homebrew targets):
-    - Dreamcast (this won't be easy... the proper way to store them is .gdi + .bin and I'm overthinking enough with how I'll deal with multiple files representing one thing)
-  - DVD (this should be doable because they're always just .iso so I don't need any special handling depending on format, if you use any weird format for DVD that's your problem):
-    - PS2 (although some are CDs it seems - I'll just have to treat it as a console with a CD addon, that normally uses .iso ROMs)
-    - I don't even know about Xbox 360, but it should be DVD-based... I've dumped stuff from my 360's hard drive for experimentation but I probably did it wrong
-    - Nuon
-    - Zapit Game Wave Family Entertainment whatever thingy
-  - I suppose PS3 although I'm a bit ehhhh about modern systems, if not simply because I don't have any PS3 games (insert ancient joke here), or rather I don't have any way of dumping that PlayTV disc
-
-OS files/digital stuff (maybe? would this even make sense? Am I just getting carried away?):
-- PSX, Gamecube, etc executables
-- Windows
-- Acorn RISC OS
-- Android .apk
-- J2ME
-- N-Gage (Symbian OS, the cartridges are just MMC cards with the files)
-- PC-98
-- Spose Mac OS Classic and Mac OS X too
-- And then I guess all the BSDs yeah whatevs
-- TI-83 and whatnot
-- Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt (Cybiko Extreme looks like it uses the same format) (well, there is a stub handler, but like... I dunno, it's just kinda there)
-- Gizmondo (games are on SD cards with just a bunch of files)
-- Tapwave Zodiac (Palm OS with SD cards to distribute games I think?)
-
-Vita I guess, but that's too new for me to worry about
-
-Other:
-- MAME romsets
+- PSX executables
+- Gamecube .dol files, not that they'd have much info by themselves
 
 ### Stuff I don't have
 
 Due to obscurity or recency/unwillingness or whatever other reason, I don't actually have any dumps from these systems, which impacts my ability to put them in because I can't be sure that they work. I need to find homebrew for these or something like that
-
 
 Cartridge based:
   - Konami Picno
@@ -113,5 +76,17 @@ Disk based:
   - Commodore Plus/4 (might be related to the C16? I have no idea, I haven't seen demoscene stuff and that's where my only knowledge of anything Commodore related comes from)
   - Sharp X68000 (apparently it had cartridges? Maybe-Intro has a datfile but not No-Intro and that's weird)
 
+Optical:
+  - FM Towns (CD, FM Towns Marty has the same game library as I understand it)
+  - Neo Geo CD
+  - Mattel HyperScan (DVD or are they CDs actually? Uses UDF either way; not sure how the cards are dumped if they are)
+  - VTech V.Flash
+  - Tomy Kiss-Site (whatever the fuck that is)
+  - PalmOS has 2 discs in Redump somehow?
+  - Nuon (pretty sure they'd just be DVD videos with weird things added)
+
 Uhhh
   - Gizmondo (I think it's just a collection of files on removable media similar to N-Gage?)
+  - Tapwave Zodiac (ditto)
+  - Spose I should list N-Gage here too
+  - I don't even know what the PS Vita does and I don't want to know
