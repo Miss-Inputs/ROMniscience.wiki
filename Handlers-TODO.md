@@ -1,13 +1,16 @@
 This is all the stuff I can think of that possibly could be written into a handler, but for whatever reason I haven't and I don't know how I'm going to make this work nicely or if it's really in scope or if I could even write a stub handler 
 
 Stuff that's in ROMniscience as a stub handler, but I think can be much more than that:
-- Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header)
+- Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header); recognized by file(1) but nothing except the RAM start
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - E-Reader (not quite cartridges, but yeah, there's stuff in there and the format confuses the absolute tiddies out of me, it's all interleaved and shit and then there's .bin as well as .raw)
 - ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
-- 3DS (way too complicated so I'd need to dedicate a bit of time to figuring out how it all works, and all I have is homebrew really until I can CFW my 3DS or something like that to dump stuff)\
+- 3DS (way too complicated so I'd need to dedicate a bit of time to figuring out how it all works, and all I have is homebrew really until I can CFW my 3DS or something like that to dump stuff), anyway see also https://www.3dbrew.org/wiki/NCSD
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
+- Saturn: file(1) knows about this, and being a Sega console I suspect there's a lot of technical information out there. I need to get a good disc dump, though
+- Dreamcast: http://mc.pp.se/dc/ip0000.bin.html
+
 
 ### Stuff I do have lying around and maybe could add
 
@@ -51,9 +54,11 @@ Mostly floppy disk-based systems and stuff... I'm not sure if I should read thos
 - ZAPit GameWave (DVD images, should have UDF filesystem pretty sure)
 - ZX81 (.a22, .81, not sure what's going on here but .tap would of course be a tape image)
 - Speccy (lots of tape formats and raw program formats, also No-Intro uses .ipf for the +3 datfile (I think it's some kind of floppy drive addon but I secretly don't know what I'm talking about oh no))
-- PSX executables
+- PSX executables (recognized by file(1))
 - Gamecube .dol files, not that they'd have much info by themselves
 - TI-83/TI-84+/whatever things
+- Gamecube .tgc files extracted from disks: See YAGC or file(1), Dolphin should read these too I think?
+- Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
 
 ### Stuff I don't have
 
