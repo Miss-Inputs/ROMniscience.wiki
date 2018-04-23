@@ -10,7 +10,8 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
 - Saturn: file(1) knows about this, and being a Sega console I suspect there's a lot of technical information out there. I need to get a good disc dump, though
 - Dreamcast: http://mc.pp.se/dc/ip0000.bin.html
-
+- Commodore 64: See TODO comments
+- ZX Spectrum: See TODO comments
 
 ### Stuff I do have lying around and maybe could add
 
