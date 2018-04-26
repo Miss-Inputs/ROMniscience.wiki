@@ -8,8 +8,7 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
 - 3DS (way too complicated so I'd need to dedicate a bit of time to figuring out how it all works, and all I have is homebrew really until I can CFW my 3DS or something like that to dump stuff), anyway see also https://www.3dbrew.org/wiki/NCSD
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
-- Saturn: file(1) knows about this, and being a Sega console I suspect there's a lot of technical information out there. I need to get a good disc dump, though
-- Dreamcast: http://mc.pp.se/dc/ip0000.bin.html
+- Dreamcast: http://mc.pp.se/dc/ip0000.bin.html (should do .gdi properly first)
 - Commodore 64: See TODO comments
 - ZX Spectrum: See TODO comments
 
