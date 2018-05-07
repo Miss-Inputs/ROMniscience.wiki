@@ -96,3 +96,10 @@ NNID Settings
 ```
 [SDK+NINTENDO:CTR_SDK-10_0_1_200_none], [SDK+NINTENDO:Firmware-02_46_01], [SDK+NINTENDO:RO], [SDK+NINTENDO:NW4C_3_4_1_lyt1], [SDK+NINTENDO:NW4C_3_4_1_snd], [SDK+NINTENDO:CTRFaceLibrary-20140604], [SDK+NINTENDO:NW4C_3_4_1_fnt1], [SDK+NINTENDO:NW4C_3_4_1_GFX1]
 ```
+
+SDK+NINTENDO:CTRFaceLibrary: Might be Miis? (Given it's used by StreetPass Mii Plaza)  
+SDK+NINTENDO:IrCommunicator: Game uses IR communication?  
+SDK+NINTENDO:IsRunOnSnake: Something involving New 3DS compatibility?  
+SDK+NINTENDO:ExtraPad: Circle Pad Pro, or extra memory?  
+SDK+NINTENDO:CameraInitialize: Uses camera?  
+SDK+Panasonic:PFID_GENDER: What the heck  
