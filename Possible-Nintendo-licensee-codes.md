@@ -23,7 +23,7 @@ BH: Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub:
 C7: Reflect World (FDS) (East Cube)  
 CL: Oekaki Logic (SNES) (Sekaibunka Publishing)  
 CP: RPG Tsukuru Advance (GBA)  
-CU: Senran Kagura Burst (3DS) (Marvelous AQ)
+CU: Senran Kagura Burst (3DS) (Marvelous AQ)  
 DK (Initial D Gaiden) MTO / Kodansha?  
 DM: Doshin the Giant 64DD games, but also the Randnet Disk, and not sure what's in common there (Randnet themselves? Alps? Did they have any involvement with Doshin the Giant though?)  
 EL: ANA Original: Gotouchi Kentei DS (dev: Studio Zan pub: originally Spike, this version is some All Nippon Airways promo)  
@@ -42,7 +42,7 @@ J9: Korg DS-10 Synthesizer (Japan) (DS) (+ and limited edition) (AQ Interactive)
 JT: Groovin Blocks (WiiWare) dev: Empty Clip Studios pub: Zoo  
 JY: Bruiser and Scratch (WiiWare) (Steel Penny)  
 K0 (DSVision Starter Kit (am3 Inc, DSVision itself is just Nintendo)), also Tsuji Gakuen Tsuji Cooking Kanshuu - Koharu no DS Uchigohan. - Shokuji Balance Guide Tsuki (Comolink)  
-KM: Cartoon Network: Punch Time Explosion (Europe) (3DS) (Deep Silver)
+KM: Cartoon Network: Punch Time Explosion (Europe) (3DS) (Deep Silver)  
 LR: Doctor Who: Evacuation Earth (DS) dev: Asylum Entertainment pub: Koch Media in Europe (which is my cart's region), US version by Sunsoft  
 MN: Paard & Pony - Paard in Galop (GBA) (Mindscape I think? But they are already 5A)  
 MV (Contact beta): Dev: Grasshopper Manufacture / Pub: Marvelous (JP), Atlus (US), Rising Star Games (PAL); also Beer Belly Bill (GBA homebrew)  
