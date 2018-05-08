@@ -5,7 +5,6 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
-- 3DS (way too complicated so I'd need to dedicate a bit of time to figuring out how it all works, and all I have is homebrew really until I can CFW my 3DS or something like that to dump stuff), anyway see also https://www.3dbrew.org/wiki/NCSD
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
 - Commodore 64: See TODO comments
 - ZX Spectrum: See TODO comments
