@@ -18,6 +18,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 8M (Densha de Go! 2 GBC) Dev: ITL / Pub: CyberFront  
 9G (Dora the Explorer: Super Spies (Dev: Cinegroupe / Pub: Gotham Games), Dora the Explorer: Super Star Adventures (Dev: ImaginEngine / Pub: Global Star Software)); both publishers are owned by Take-Two Interactive; could be wrapped up as 2K Play, also Spark World (SNES) published by Den'Z which makes absolutely no goddamned sense but everything else in the header is valid  
 9N: Dark Empire (GBA) was developed by Marvelous, never published; Chobits: Atashi Dake no Hito (GBA) (Marvelous)  
+9Z: Crunchyroll (WiiWare)  
 AG: Ballz 3D JP (SNES) dev: PF Magic pub: Media Rings (Accolade originally)  
 BH: Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  
 C7: Reflect World (FDS) (East Cube)  
@@ -58,12 +59,17 @@ SZ (System Flaw USA): Storm City Entertainment
 T1: GP-1 Racing (GBA proto), sounds like it would have been published by Edge Interactive  
 T2: Major League Baseball 2K6 beta (GameCube), dev: Visual Concepts / pub: 2K Sports  
 TR: Tetris Party (WiiWare) (Tetris Online for USA/Europe version)  
+WB: YouTube (WiiWare)  
+WD: Amazon Instant Video Channel (WiiWare)
 WR (Scribblenauts, Super Scribblenauts): Warner Bros  
 WY: LIT (WiiWare) (WayForward)  
+XB: Hulu Plus (WiiWare)  
 XJ: Korg DS-10+ Synthesizer (USA DS) (XSeed)  
 XG: Defend Your Castle (WiiWare) (XGen Studios)  
+XN: Netflix (WiiWare)  
 XS: Family Glide Hockey (WiiWare) dev: Arc System Works / pub: Aksys Games  
 ZH: K3 en de Vrolijke Noten (DS)  
+ZZ: Wii U Menu (in Wii U's Wii mode)  (just garbage I guess?)
   
 Darkrai Distribution cart and Surfing Pikachu Distribution cart have KX, but as they're  
 not supposed to be released, I think that doesn't count. Or it could mean  
