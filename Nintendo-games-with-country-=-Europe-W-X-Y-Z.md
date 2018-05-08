@@ -1,4 +1,4 @@
-Normally, Europe is P... P for Purope, but what about the mysterious other countries of Wurope, Xurope, and Yurope?
+Normally, Europe is P... P for Purope, but what about the mysterious other countries of Wurope, Xurope, Yurope, and Zurope?
 
 W:  
 - Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) (Demo) (Multiboot, Unknown JPN Download Station).nds (full code is GOEW, seems invalid)  
@@ -24,3 +24,4 @@ Z:
 - Keldeo Distribution 2012 (USA, Europe) (En,Fr,De,Es,It) (Wi-Fi Kiosk) (Save Data) (DS)
 - Shiny Dialga-Palkia-Giratina Distribution 2013 (Europe) (En,Fr,Es,It) (Wi-Fi Kiosk) (Save Data) (DS)
 
+3dbrew says W is Taiwan, which might make sense given that it's a new region for 3DS and nothing valid seems to use it previously; though I don't have any Taiwanese game carts so y'know
