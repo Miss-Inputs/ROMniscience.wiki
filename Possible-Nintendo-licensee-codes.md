@@ -42,8 +42,7 @@ J8: Metal Slug X (Neo Geo Wii VC), Space Manbow (MSX Wii VC)
 J9: Korg DS-10 Synthesizer (Japan) (DS) (+ and limited edition) (AQ Interactive)  
 JT: Groovin Blocks (WiiWare) dev: Empty Clip Studios pub: Zoo  
 JY: Bruiser and Scratch (WiiWare) (Steel Penny)  
-K0 (DSVision Starter Kit (am3 Inc, DSVision itself is just Nintendo)), also Tsuji Gakuen Tsuji Cooking Kanshuu - Koharu no DS Uchigohan. - Shokuji Balance Guide Tsuki (Comolink)  
-KM: Cartoon Network: Punch Time Explosion (Europe) (3DS) (Deep Silver)  
+K0 (DSVision Starter Kit (am3 Inc, DSVision itself is just Nintendo)), also Tsuji Gakuen Tsuji Cooking Kanshuu - Koharu no DS Uchigohan. - Shokuji Balance Guide Tsuki (Comolink)
 LR: Doctor Who: Evacuation Earth (DS) dev: Asylum Entertainment pub: Koch Media in Europe (which is my cart's region), US version by Sunsoft  
 MN: Paard & Pony - Paard in Galop (GBA) (Mindscape I think? But they are already 5A)  
 MV (Contact beta): Dev: Grasshopper Manufacture / Pub: Marvelous (JP), Atlus (US), Rising Star Games (PAL); also Beer Belly Bill (GBA homebrew)  
