@@ -12,7 +12,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 6M: Gottlieb Pinball Classics (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
 6Q: Microsoft Pinball Arcade (GBC) (dev: Saffire pub: Classified Games) but Classified Games are already 5Z? Ehhhh??  
 6X: Gremlins: Stripe vs. Gizmo beta (GBA) (dev/pub: Magic Pockets / DreamCatcher Interactive)  
-7J: Who Wants to Be a Millionaire (GBA), or at least the Australian version; Chicken Shoot (Europe) (GBA) which are both published by Zoo but that's already 20? Nyaaaaa?; Garfield Gets Real (DS) (Funbox Media, who... _is_ Zoo/Zushi/whatever these shapeshifting villains call themselves, sort of?)
+7J: Who Wants to Be a Millionaire (GBA), or at least the Australian version; Chicken Shoot (Europe) (GBA) which are both published by Zoo but that's already 20? Nyaaaaa?; Garfield Gets Real (DS) (Funbox Media, who... _is_ Zoo/Zushi/whatever these shapeshifting villains call themselves, sort of?)  
 7S: Max Payne (GBA) Rockstar? Oh... oh crap how many Rockstars and Take-Two subsidiaries are there fuck everything why me  
 85: Mr. Bloopy Saves the World (SNES proto) (dev: Compedia and Rare)  
 8M (Densha de Go! 2 GBC) Dev: ITL / Pub: CyberFront  
