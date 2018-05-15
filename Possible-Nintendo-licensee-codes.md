@@ -65,7 +65,7 @@ WY: LIT (WiiWare) (WayForward)
 XB: Hulu Plus (WiiWare)  
 XJ: Korg DS-10+ Synthesizer (USA DS) (XSeed)  
 XG: Defend Your Castle (WiiWare) (XGen Studios)  
-XN: Netflix (WiiWare)  
+XN: Netflix (WiiWare, Wii U)  
 XS: Family Glide Hockey (WiiWare) dev: Arc System Works / pub: Aksys Games  
 ZH: K3 en de Vrolijke Noten (DS)  
 ZZ: Wii U Menu (in Wii U's Wii mode)  (just garbage I guess?)
