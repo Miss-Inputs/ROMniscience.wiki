@@ -38,7 +38,7 @@ H4 (Doki Doki Majo Shinpan!): SNK?
 HC (Jam Sessions demo) Dev: Plato / Pub: Ubisoft  
 HL: LostWinds (WiiWare) (Frontier Developments)  
 HN: VIP Casino Blackjack (WiiWare) (High Voltage)  
-J8: Metal Slug X (Neo Geo Wii VC), Space Manbow (MSX Wii VC)  
+J8: Metal Slug X (Neo Geo Wii VC), Space Manbow (MSX Wii VC), Neutopia (TG-16 Wii U VC)
 J9: Korg DS-10 Synthesizer (Japan) (DS) (+ and limited edition) (AQ Interactive)  
 JT: Groovin Blocks (WiiWare) dev: Empty Clip Studios pub: Zoo  
 JY: Bruiser and Scratch (WiiWare) (Steel Penny)  
@@ -69,6 +69,8 @@ XN: Netflix (WiiWare)
 XS: Family Glide Hockey (WiiWare) dev: Arc System Works / pub: Aksys Games  
 ZH: K3 en de Vrolijke Noten (DS)  
 ZZ: Wii U Menu (in Wii U's Wii mode)  (just garbage I guess?)
+
+0167: Freedom Planet (Wii U) (GalaxyTrail) Whoa! 4 characters? The rest of Wii U digital titles seem to have 00XX where XX is a product code as normal (and 67 is already taken by Ocean), does 01XX indicate Nindies or something?
   
 Darkrai Distribution cart and Surfing Pikachu Distribution cart have KX, but as they're  
 not supposed to be released, I think that doesn't count. Or it could mean  
