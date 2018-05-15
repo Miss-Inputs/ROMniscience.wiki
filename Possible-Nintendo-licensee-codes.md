@@ -18,7 +18,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 8M (Densha de Go! 2 GBC) Dev: ITL / Pub: CyberFront  
 9G (Dora the Explorer: Super Spies (Dev: Cinegroupe / Pub: Gotham Games), Dora the Explorer: Super Star Adventures (Dev: ImaginEngine / Pub: Global Star Software)); both publishers are owned by Take-Two Interactive; could be wrapped up as 2K Play, also Spark World (SNES) published by Den'Z which makes absolutely no goddamned sense but everything else in the header is valid  
 9N: Dark Empire (GBA) was developed by Marvelous, never published; Chobits: Atashi Dake no Hito (GBA) (Marvelous)  
-9Z: Crunchyroll (WiiWare)  
+9Z: Crunchyroll (WiiWare, Wii U)  
 AG: Ballz 3D JP (SNES) dev: PF Magic pub: Media Rings (Accolade originally)  
 BH: Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  
 C7: Reflect World (FDS) (East Cube)  
