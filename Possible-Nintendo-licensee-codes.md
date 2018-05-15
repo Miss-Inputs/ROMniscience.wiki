@@ -52,6 +52,7 @@ NR: Giana Sisters DS (USA) (Destineer)
 PQ (Peggle: Dual Shot): Popcap Games  
 PV: Miffy's World (DS) (I can't find any info on the DS version but WiiWare is published by PAN Vision AB)  
 RB: Korg M01 Music Workstation (Japan) (DS) (Detune)  
+RG: Swords & Soldiers II (Wii U) (Romino Games)  
 QH (Intellivision Lives): Virtual Play Games  
 Q7: MapleStory DS (dev: Nexon / pub: Nexon, Nintendo of Korea)  
 SZ (System Flaw USA): Storm City Entertainment  
@@ -61,7 +62,6 @@ TR: Tetris Party (WiiWare) (Tetris Online for USA/Europe version)
 WB: YouTube (WiiWare)  
 WD: Amazon Instant Video Channel (WiiWare)
 WR (Scribblenauts, Super Scribblenauts): Warner Bros  
-WY: LIT (WiiWare) (WayForward)  
 XB: Hulu Plus (WiiWare)  
 XJ: Korg DS-10+ Synthesizer (USA DS) (XSeed)  
 XG: Defend Your Castle (WiiWare) (XGen Studios)  
