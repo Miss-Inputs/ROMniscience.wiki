@@ -3,7 +3,8 @@ Official games, but I want to confirm by seeing if more titles use them:
 1P (Chee-Chai Alien): Creatures  
 21: Albert Odyssey, Xak: The Art of Visual Stage (SNES) (Sunsoft? How many fuckin licensee codes do they need, they use BB in Albert odyssey 2)  
 3B: Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
-40: Super Turrican (SNES): Hudson Soft (UK), Seika (USA), Tonkinhouse (Japan)   
+40: Super Turrican (SNES): Hudson Soft (UK), Seika (USA), Tonkinhouse (Japan)  
+4B: Captain Novolin (Raya Systems, sponsored by Novo Nordisk)  
 5F: Super Copa (SNES) (US by American Softworks, BR by Playtronic)  
 5V (Cookie & Cream demo) FromSoftware I guess?  
 62: SimAnt (SNES) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
