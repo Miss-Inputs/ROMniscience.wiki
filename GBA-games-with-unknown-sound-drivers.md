@@ -35,6 +35,8 @@ WarioWare Inc, WarioWare: Twisted (Nintendo SPD 1)
 Who Wants to be a Millionaire? (Houthouse)  
 GBA Video (4Kidz apparently?)  
 Rhythm Tengoku (Nintendo SPD 1)  
+Sega Smash Pack  
+Sega Arcade Gallery  
   
 Pokemon Liquid Crystal and Pokemon Shiny Gold are Pokemon ROM hacks so they should use MP2000, but apparently they don't somehow or they broke something to make them not detect as using it  
 Also, apparently Mario & Luigi: Superstar Saga only uses MP2000 for the Mario Bros part and not for the main game, so that's weird
