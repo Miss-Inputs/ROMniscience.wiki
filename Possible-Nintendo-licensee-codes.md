@@ -3,8 +3,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 1P (Chee-Chai Alien): Creatures  
 21: Albert Odyssey, Xak: The Art of Visual Stage (SNES) (Sunsoft? How many fuckin licensee codes do they need, they use BB in Albert odyssey 2)  
 3B: Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
-40: Super Turrican (SNES): Hudson Soft (UK), Seika (USA), Tonkinhouse (Japan)  
-4B: Captain Novolin (Raya Systems, sponsored by Novo Nordisk)  
+40: Super Turrican (SNES USA): Seika (USA), Tonkinhouse (Japan)  
 5F: Super Copa (SNES) (US by American Softworks, BR by Playtronic)  
 5V (Cookie & Cream demo) FromSoftware I guess?  
 62: SimAnt (SNES) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
@@ -24,11 +23,12 @@ AG: Ballz 3D JP (SNES) dev: PF Magic pub: Media Rings (Accolade originally)
 BH: Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  
 C7: Reflect World (FDS) (East Cube)  
 CL: Oekaki Logic (SNES) (Sekaibunka Publishing)  
-CP: RPG Tsukuru Advance (GBA)  
+CP: RPG Tsukuru Advance (GBA) (Enterbrain)  
 CU: Senran Kagura Burst (3DS) (Marvelous AQ)  
 DK (Initial D Gaiden) MTO / Kodansha?  
 DM: Doshin the Giant 64DD games, but also the Randnet Disk, and not sure what's in common there (Randnet themselves? Alps? Did they have any involvement with Doshin the Giant though?)  
 EL: ANA Original: Gotouchi Kentei DS (dev: Studio Zan pub: originally Spike, this version is some All Nippon Airways promo)  
+F1: Rap Jam Volume 1 (SNES)
 F9 Spectre (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
 FG Bomberman Selection (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 G0 (Monster Finder (albeit a bad dump) aka Foto Showdown outside JP) Alpha Unit  
