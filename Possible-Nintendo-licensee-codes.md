@@ -33,6 +33,7 @@ G0 (Monster Finder (albeit a bad dump) aka Foto Showdown outside JP) Alpha Unit
 GN: Cartoon Network Punch Time Explosion (Wii) except only the PAL version, the USA one has Crave Entertainment (OG International)  
 GT (Picture Perfect Hair Salon): 505 Games  
 GX: C64 Wii VC games (NTSC at least)  
+GY: Code Lyoko (DS) (The Game Factory)  
 H4 (Doki Doki Majo Shinpan!): SNK?  
 HC (Jam Sessions demo) Dev: Plato / Pub: Ubisoft  
 HL: LostWinds (WiiWare) (Frontier Developments)  
