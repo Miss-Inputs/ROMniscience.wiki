@@ -24,7 +24,7 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
 - _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
 - _Atari 8-bit_ (800, XE, etc; primarily XEGS); uses .xex executables and some .rom carts and something called .atr? Are these definitely the same across all Atari 8-bit computers? (Yeah okay so apparently 400/800 and XEGS are different and I'll need to understand that difference first)
-- **Commodore 16, Plus/4** Could be same as C64 effectively?
+- **Commodore 16, Plus/4** Could be same as C64 effectively? I just gotta remember that C16, C116, and Plus/4 are all the same software family
 - Commodore 128 ^ 
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
@@ -36,7 +36,7 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
 - SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
-- TI-83/TI-84+/whatever things
+- TI-83/TI-84+/whatever things: Need to figure out which has what kind of software and which is compatible with what; TOSEC lists TI-73, TI-80, TI-81, TI-82, TI-83, TI-85, TI-86, TI-89, and TI-92
 - Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
 - **FM Towns** (CD but also disks, FM Towns Marty has the same software library as I understand it)
 - **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside, I'll leave it until I have some disc dumps and then I'll start playing around with some shit because I know there are headers in there and DAMN are there headers there's so much for me to play around with)
@@ -44,6 +44,7 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - Apogey BK01: Need to separate this from 86-RK
 - Mikrosha: Need to separate this from 86-RK
 - Partner 01.01: Need to separate this from 86-RK
+- Sega SC-3000 (might just add to SG-1000 stub), which would also include Othello Multivision I guess
 
 ### Stuff I don't have
 
@@ -62,12 +63,21 @@ Cartridge based:
 
 Disk based:
   - Apple I
+  - Apple IIgs (I keep forgetting that it's actually different than the Apple 2)
   - Apple III
+  - Apple Lisa
   - _Sharp X68000_ (apparently it had cartridges? Maybe-Intro has a datfile but not No-Intro and that's weird)
   - _Tandy Colour Computer_ (or CoCo, if you prefer)
   - _Dragon 32/64_
   - _TI-99/4A_ (I have to keep reminding myself this is not a calculator)
   - Coleco Adam (should have disks or casettes?)
+  - ACT Apricot PC-Xi
+  - Applied Technology MicroBee
+  - Casio PV-2000 (not a typo! It was released alongside the PV-1000, but it's a computer, but it still has cartridges... more cartridges than the PV-1000, which is funny)
+  - MSX Turbo-R
+  - Sord M5 (seems it may have had cartridges too)
+
+I mean, there are a whole ton of computers listed in TOSEC or emulated in MAME that I don't even know are computers or what their deal is, so that list could be infinite
 
 Optical:
   - **Neo Geo CD** (Redump)
@@ -78,6 +88,9 @@ Optical:
   - Nuon (pretty sure they'd just be DVD videos with weird things added)
   - **PlayStation Gameshark Pro** (it's a separate system in Redump and I don't even know)
   - **TAB-Austria Quizard** (Redump, I don't even know what that is)
+  - American Laser Games CD-ROM System (some kinda thing that had Mad Dog II on it)
+  - Memorex Video Information System
+  - Pioneer LaserActive
 
 Uhhh
   - Gizmondo (I think it's just a collection of files on removable media similar to N-Gage? Unofficial text format No-Intro datfile)
@@ -87,6 +100,7 @@ Uhhh
   - PC-88 should be the same as PC-98 I guess? It has a single disc in Redump, and a few floppy images in Maybe-Intro
   - _Z-Machine_ (why don't I have freeware Z-Machine games lying around? I used to play them all the time when I was a kid, anyway this is questionable for inclusion)
   - _ResidualVM_ (see ScummVM)
+  - Chip-8
 
 ### Arcade systems which might have their own consistent format (might have to start reading .chd files)
 
