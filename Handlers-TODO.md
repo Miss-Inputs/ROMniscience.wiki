@@ -51,15 +51,15 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 Due to obscurity or recency/unwillingness or whatever other reason, I don't actually have any dumps from these systems, which impacts my ability to put them in because I can't be sure that they work. I need to find homebrew for these or something like that
 
 Cartridge based:
-  - Konami Picno (No-Intro)
-  - Gamate
+  - Konami Picno (No-Intro), in MAME with software list
+  - Gamate, in MAME with software list
   - Pixter
-  - GameKing I/II
-  - GameKing III
+  - GameKing I/II, in MAME with software list
+  - GameKing III, in MAME with software list
   - digiBlast
   - Leapfrog Didj / Explorer
-  - Epoch Game Pocket Computer
-  - BBC Bridge Companion
+  - Epoch Game Pocket Computer, in MAME with software list
+  - BBC Bridge Companion, in MAME with software list
 
 Disk based:
   - Apple I
