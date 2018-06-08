@@ -26,7 +26,6 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _Atari 8-bit_ (800, XE, etc; primarily XEGS); uses .xex executables and some .rom carts and something called .atr? Are these definitely the same across all Atari 8-bit computers? (Yeah okay so apparently 400/800 and XEGS are different and I'll need to understand that difference first)
 - **Commodore 16, Plus/4** Could be same as C64 effectively?
 - Commodore 128 ^ 
-- _Commodore PET_ (has .prg files and also tapes and disks, seems to mostly use the same formats as C64)
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
 - Adobe Flash (okay now I'm just getting carried away, please stop me)
@@ -38,17 +37,13 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
 - SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
 - TI-83/TI-84+/whatever things
-- Nichibutsu My Vision (cartridges)
+- Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
 - **FM Towns** (CD but also disks, FM Towns Marty has the same software library as I understand it)
-- _**PC-FX**_/PC-FXGA (CD)
-- **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside)
+- **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside, I'll leave it until I have some disc dumps and then I'll start playing around with some shit because I know there are headers in there and DAMN are there headers there's so much for me to play around with)
 - APF Imagination Machine: Should be same sorta deal as APF-MP1000 in theory? But it has more media formats available than just cartridges
 - Apogey BK01: Need to separate this from 86-RK
 - Mikrosha: Need to separate this from 86-RK
 - Partner 01.01: Need to separate this from 86-RK
-- Tomy Tutor (cartridges, actually)
-- PocketStation
-- Dreamcast VMU
 
 ### Stuff I don't have
 
