@@ -6,8 +6,11 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
-- Commodore 64: See TODO comments
-- ZX Spectrum: See TODO comments
+- ZX Spectrum: See TODO comments  
+- MSX, MSX2: Konami carts at least have a product code in the header, seemingly (file can read it)  
+- PSX executables (recognized by file(1))  
+- Gamecube .dol files, not that they'd have much info by themselves
+- Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
 
 ### Stuff I do have lying around and maybe could add
 
@@ -21,9 +24,9 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - Acorn RISC OS (weirdly named executables - questionable if this is in scope)
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
 - _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
-- _Atari 8-bit_ (800, XE, etc; primarily XEGS); uses .xex executables and some .rom carts and something called .atr? Are these definitely the same across all Atari 8-bit computers?
-- _Atari Falcon_ (seems to have executable files... the homebrew stuff I have seems to be assorted files which would directly be copied to a real Atari Falcon, rather than being an image of any particular disk/cartridge/etc); should this just be grouped in with ST?
-- Commodore 16/128 (is this just the same format as C64? I don't actually know anything about these systems aaaa)
+- _Atari 8-bit_ (800, XE, etc; primarily XEGS); uses .xex executables and some .rom carts and something called .atr? Are these definitely the same across all Atari 8-bit computers? (Yeah okay so apparently 400/800 and XEGS are different and I'll need to understand that difference first)
+- **Commodore 16, Plus/4** Could be same as C64 effectively?
+- Commodore 128 ^ 
 - _Commodore PET_ (only one lonely file and it is a .prg)
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
@@ -35,11 +38,11 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
 - SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
-- PSX executables (recognized by file(1))
-- Gamecube .dol files, not that they'd have much info by themselves
 - TI-83/TI-84+/whatever things
-- Gamecube .tgc files extracted from disks: See YAGC or file(1), Dolphin should read these too I think?
-- Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
+- Nichibutsu My Vision
+- **FM Towns** (CD but also disks, FM Towns Marty has the same software library as I understand it)
+- _**PC-FX**_/PC-FXGA (CD)
+- **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside)
 
 ### Stuff I don't have
 
@@ -54,28 +57,23 @@ Cartridge based:
   - digiBlast
   - Leapfrog Didj / Explorer
   - Epoch Game Pocket Computer
-  - Nichibutsu My Vision
   - BBC Bridge Companion
 
 Disk based:
   - Apple I
   - Apple III
-  - **Commodore Plus/4** (might be related to the C16? I have no idea, I haven't seen demoscene stuff and that's where my only knowledge of anything Commodore related comes from, anyway it's in No-Intro)
   - _Sharp X68000_ (apparently it had cartridges? Maybe-Intro has a datfile but not No-Intro and that's weird)
   - _Tandy Colour Computer_ (or CoCo, if you prefer)
   - _Dragon 32/64_
   - _TI-99/4A_ (I have to keep reminding myself this is not a calculator)
 
 Optical:
-  - **FM Towns** (CD, FM Towns Marty has the same game library as I understand it; in Redump)
   - **Neo Geo CD** (Redump)
   - **Mattel HyperScan** (DVD or are they CDs actually? Uses UDF either way; not sure how the cards are dumped if they are; only the optical discs are in Redump)
   - **VTech V.Flash & V.Smile Pro** (Redump)
   - **Tomy Kiss-Site** (whatever the fuck that is; in Redump)
   - **PalmOS** has 2 discs in Redump somehow? But it's like.... PalmOS
   - Nuon (pretty sure they'd just be DVD videos with weird things added)
-  - _**PC-FX**_/PC-FXGA (in Redump)
-  - **Wii U** (only known dumping method produces .wud, but Redump has a secret datfile with .iso? I'm probably missing something here so when I get around to homebrewing my Wii U I'll investigate)
   - **PlayStation Gameshark Pro** (it's a separate system in Redump and I don't even know)
   - **TAB-Austria Quizard** (Redump, I don't even know what that is)
 
@@ -128,4 +126,4 @@ Honestly at this point I'm just getting ahead of myself and looking up shit on W
 
 Anyway, that should be it. Redump also keeps track of some audio CDs and video DVDs but I definitely draw the line there.... or do I? I could see a generic optical disc image handler happening so I can finally put IsoBuster to rest (well, not for dumping discs, but there'll be a better thing for that one day)
 
-PS4 and Xbox One I'm just gonna not, maybe 5 years later when they're forgotten
+PS4 and Xbox One I'm just gonna not, maybe 5 years later when they're forgotten; same with Switch (like I don't even have a Switch yet)
