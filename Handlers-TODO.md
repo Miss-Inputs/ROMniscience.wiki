@@ -4,14 +4,12 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header); recognized by file(1) but nothing except the RAM start
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
-- ColecoVision (the BIOS displays title/copyright on startup, so that's in there, and I think there's some other things? I'll have to check homebrew documentation)
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
 - ZX Spectrum: See TODO comments  
 - MSX, MSX2: Konami carts at least have a product code in the header, seemingly (file can read it)  
 - PSX executables (recognized by file(1))  
 - Gamecube .dol files, not that they'd have much info by themselves
 - Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
-- Atari 5200 also displays stuff on startup, so there must be something there, right?
 
 ### Stuff I do have lying around and maybe could add
 
