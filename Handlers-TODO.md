@@ -11,6 +11,7 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - PSX executables (recognized by file(1))  
 - Gamecube .dol files, not that they'd have much info by themselves
 - Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
+- Atari 5200 also displays stuff on startup, so there must be something there, right?
 
 ### Stuff I do have lying around and maybe could add
 
@@ -27,7 +28,7 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _Atari 8-bit_ (800, XE, etc; primarily XEGS); uses .xex executables and some .rom carts and something called .atr? Are these definitely the same across all Atari 8-bit computers? (Yeah okay so apparently 400/800 and XEGS are different and I'll need to understand that difference first)
 - **Commodore 16, Plus/4** Could be same as C64 effectively?
 - Commodore 128 ^ 
-- _Commodore PET_ (only one lonely file and it is a .prg)
+- _Commodore PET_ (has .prg files and also tapes and disks, seems to mostly use the same formats as C64)
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
 - Adobe Flash (okay now I'm just getting carried away, please stop me)
@@ -39,10 +40,17 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
 - SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
 - TI-83/TI-84+/whatever things
-- Nichibutsu My Vision
+- Nichibutsu My Vision (cartridges)
 - **FM Towns** (CD but also disks, FM Towns Marty has the same software library as I understand it)
 - _**PC-FX**_/PC-FXGA (CD)
 - **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside)
+- APF Imagination Machine: Should be same sorta deal as APF-MP1000 in theory? But it has more media formats available than just cartridges
+- Apogey BK01: Need to separate this from 86-RK
+- Mikrosha: Need to separate this from 86-RK
+- Partner 01.01: Need to separate this from 86-RK
+- Tomy Tutor (cartridges, actually)
+- PocketStation
+- Dreamcast VMU
 
 ### Stuff I don't have
 
@@ -123,6 +131,7 @@ Honestly at this point I'm just getting ahead of myself and looking up shit on W
 - Taito F3 (cartridge based, Puzzle Bobble 2)
 - Taito Type X/X+/X2/X Zero/X3/X4 (PC based, seems to use hard drives)
 - TIA-MC-1 (ROM board) ☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭
+- Seta Aleck64 (N64 based, and yes the ROM in there has all the normal N64 metadata although it's byteswapped. Is it consistently named? Or can we otherwise programmatically figure out which ROM in the MAME romset is the N64 ROM? Hmm)
 
 Anyway, that should be it. Redump also keeps track of some audio CDs and video DVDs but I definitely draw the line there.... or do I? I could see a generic optical disc image handler happening so I can finally put IsoBuster to rest (well, not for dumping discs, but there'll be a better thing for that one day)
 
