@@ -74,6 +74,7 @@ Disk based:
   - _Tandy Colour Computer_ (or CoCo, if you prefer)
   - _Dragon 32/64_
   - _TI-99/4A_ (I have to keep reminding myself this is not a calculator)
+  - Coleco Adam (should have disks or casettes?)
 
 Optical:
   - **Neo Geo CD** (Redump)
