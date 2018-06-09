@@ -1,6 +1,7 @@
 This is all the stuff I can think of that possibly could be written into a handler, but for whatever reason I haven't and I don't know how I'm going to make this work nicely or if it's really in scope or if I could even write a stub handler 
 
 Stuff that's in ROMniscience as a stub handler, but I think can be much more than that:
+- Intellivision: Most definitely has a thing for the BIOS to read and display a title and copyright and whatnot, although some games skip this and display their own copyright screen because they're smartarses; just need to find the right documentation
 - Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header); recognized by file(1) but nothing except the RAM start
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
@@ -10,10 +11,33 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - PSX executables (recognized by file(1))  
 - Gamecube .dol files, not that they'd have much info by themselves
 - Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
+- Mega Duck is that much similar to Game Boy that it's in the same MAME source file. Maybe it has a similar header too? At the very least, maybe it checks the logo and whatnot; there's no internal title in there that I can see
+
+### Filesystems that can be read once I do filesystems
+- DS (custom FS)
+- Gamecube (custom FS)
+- Wii (same sort of filesystem as Gamecube, or is it?)
+- 3DS (custom FS, but is it well-known and documented?)
+- 3DO (custom FS)
+- Bandai Pippin (HFS+)
+- CD-i (custom FS, known to be similar to ISO9660)
+- ZAPiT GameWave (UDF I think)
+- PS1 (ISO9660, need this to get at the executable which has all the juicy info)
+- PS2 (UDF? Something that normal PCs can read)
+- Commodore 64 (tapes and disks should have a nice flat filesystem with no subdirectories, could be an easy starting point)
+- Dreamcast (something)
+- e-Reader (well, sort of; could get the compressed VDF whatsitcalled files and call that a filesystem)
+- Mega/Sega CD (ISO9660)
+- PSP (ISO9660 I guess, need this to get EBOOT inside non-homebrew stuff)
+- Saturn (ISO9660?)
+- Xbox (custom FS, though it should be documented I think, and then we can see the executable)
+- Xbox 360 (custom FS which would be slightly different, though I think game discs would have that other session that says "haha don't put this in a PC you goose")
+
+And then I'll make a generic CD handler that just looks for any filesystems it can find (particularly ISO9660/Joliet/HFS/HFS+/UDF), and that'll take care of all the PC discs I have lying around (is autodetection a better way to do things in general? Should I screw extensions entirely unless I have to use them?). If I do make a Windows or DOS or Mac etc handler it'll be for the executable formats instead, and.... hmm.... gonna go back to contemplating if I want to do that or not
 
 ### Stuff I do have lying around and maybe could add
 
-Mostly floppy disk-based systems and stuff... I'm not sure if I should read those in a uniform way like what's being done with CDs now, or is that not really a thing that can be done and I'm saying words too much
+Mostly floppy disk-based systems and stuff... I'm not sure if I should read those in a uniform way like what's being done with CDs now, or is that not really a thing that can be done and I'm saying words too much; and also I'm gonna need to think about where I want to go with this. What's considered a ROM? I guess I'm already reading floppies and tapes which aren't ROMs, so how far does ROMniscience go in what it can do? Should I do things because I can?
 
 Bold: In No-Intro or Redump  
 
