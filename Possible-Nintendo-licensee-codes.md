@@ -59,7 +59,7 @@ SZ (System Flaw USA): Storm City Entertainment
 T1: GP-1 Racing (GBA proto), sounds like it would have been published by Edge Interactive  
 T2: Major League Baseball 2K6 beta (GameCube), dev: Visual Concepts / pub: 2K Sports  
 TR: Tetris Party (WiiWare) (Tetris Online for USA/Europe version)  
-WB: YouTube (WiiWare)  
+WB: YouTube (WiiWare, Wii U) So likely Google, but I guess who else is involved in putting YouTube on the Wii/Wii U (other than Nintendo) and what else has Google developed for a Nintendo platform (absolutely nothing)? Gonna need to hack my New 3DS one day so I can dump the YouTube app there I guess  
 WD: Amazon Instant Video Channel (WiiWare)
 WR (Scribblenauts, Super Scribblenauts): Warner Bros  
 XB: Hulu Plus (WiiWare)  
