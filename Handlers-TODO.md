@@ -43,6 +43,7 @@ Bold: In No-Intro or Redump
 
 Italic: Popular enough to be listed on Retropie's wiki, which I don't care about directly, but it means that most people think the system is interesting enough
 
+- 1292 APVS: Just need to figure out if I classify the ROMs as this or Interton VC 4000 and I don't think anyone in the world really knows the definitive answer to such a thing
 - Acorn various 8-bit (not even sure where this folder comes from... is the Electron not an 8-bit Acorn system? Well, there would be Atom too I guess; anyway, it has .rom files which is interesting I suppose)
 - Acorn RISC OS (weirdly named executables - questionable if this is in scope)
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
@@ -84,6 +85,33 @@ Cartridge based:
   - Leapfrog Didj / Explorer
   - Epoch Game Pocket Computer, in MAME with software list
   - BBC Bridge Companion, in MAME with software list
+  - Mattel Aquarius (computer, in MAME, software list seems to be something else but TOSEC has the carts)
+  - Acorn Atom (computer, in MAME with the carts in the software list)
+  - Commodore CBM II/B128/B500 stuff (not sure _exactly_ what stuff is called)
+  - Neo Geo AES (although probably only care about the home version honestly)
+  - VTech Genius Leader stuff, which is apparently compatible with some kind of Cars 2 laptop which is in MAME with software
+  - _Tandy Colour Computer_ (or CoCo, if you prefer), of course had disks too; both softwares in MAME
+  - _Dragon 32/64_ (also had floppies and tapes; might actually be compatible with CoCo carts too but still had its own? all that stuff in MAME)
+  - Atari Falcon (MAME driver has a cartridge slot but no cartridge-based software list?)
+  - Goldstar FC-100 (not a MSX1 computer but shows up on MSX sites anyway, more similar to the PC-6001 but not that either)
+  - Fidelity Elite Avant Garde / Elite AS Challenger / Elegance Chess Challenger (in MAME with software); chess-oriented
+  - VTech Junior Movie (in MAME with Software)
+  - Itautec I-7000 (in MAME with software)
+  - VTech Genius 128 (in MAME with software)
+  - Speak & Spell (in MAME with... software)
+  - TI Language Tutor (in MAME with software)
+  - Thomson MO5 (computer with carts, in MAME)
+  - Thomson Prodest PC 128 (computer with carts in MAME)
+  - Benesse Pocket Challenge W
+  - Atari Portfolio
+  - Tomy Prin-C
+  - Hanimex Pencil II
+  - Rowtron Television Computer System
+  - Mephisto Super Mondial 2
+  - Bandai Super Note Club
+  - Bandai SV 8000
+
+
 
 Disk based:
   - Apple I
@@ -91,8 +119,6 @@ Disk based:
   - Apple III
   - Apple Lisa
   - _Sharp X68000_ (apparently it had cartridges? Maybe-Intro has a datfile but not No-Intro and that's weird)
-  - _Tandy Colour Computer_ (or CoCo, if you prefer)
-  - _Dragon 32/64_
   - _TI-99/4A_ (I have to keep reminding myself this is not a calculator)
   - Coleco Adam (should have disks or casettes?)
   - ACT Apricot PC-Xi
