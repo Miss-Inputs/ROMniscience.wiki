@@ -137,7 +137,7 @@ Optical:
   - **PalmOS** has 2 discs in Redump somehow? But it's like.... PalmOS
   - Nuon (pretty sure they'd just be DVD videos with weird things added)
   - **PlayStation Gameshark Pro** (it's a separate system in Redump and I don't even know)
-  - **TAB-Austria Quizard** (Redump, I don't even know what that is)
+  - **TAB-Austria Quizard** (Redump, this is... a uhh... clone of the CD-i?? uhhhhhhh)
   - American Laser Games CD-ROM System (some kinda thing that had Mad Dog II on it)
   - Memorex Video Information System
   - Pioneer LaserActive
