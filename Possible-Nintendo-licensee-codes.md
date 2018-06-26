@@ -28,14 +28,28 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Fix & Foxi Episode 1 (GBC)  
 - 6Q
   - Microsoft Pinball Arcade (GBC) (dev: Saffire pub: Classified Games) but Classified Games are already 5Z? Ehhhh??  
-6R: Extreme Sports with Berestain Bears (GBC)  
-6X: Gremlins: Stripe vs. Gizmo beta (GBA) (dev/pub: Magic Pockets / DreamCatcher Interactive), Kirikou (GBC)  
-7J: Who Wants to Be a Millionaire (GBA), or at least the Australian version; Chicken Shoot (Europe) (GBA) which are both published by Zoo but that's already 20? Nyaaaaa?; Garfield Gets Real (DS) (Funbox Media, who... _is_ Zoo/Zushi/whatever these shapeshifting villains call themselves, sort of?); Monopoly (GBA)  
-7S: Max Payne (GBA) Rockstar? Oh... oh crap how many Rockstars and Take-Two subsidiaries are there fuck everything why me  
-85: Mr. Bloopy Saves the World (SNES proto) (dev: Compedia and Rare)  
-8M (Densha de Go! 2 GBC) Dev: ITL / Pub: CyberFront  
-9G (Dora the Explorer: Super Spies (Dev: Cinegroupe / Pub: Gotham Games), Dora the Explorer: Super Star Adventures (Dev: ImaginEngine / Pub: Global Star Software)); both publishers are owned by Take-Two Interactive; could be wrapped up as 2K Play, also Spark World (SNES) published by Den'Z which makes absolutely no goddamned sense but everything else in the header is valid  
-9Z: Crunchyroll (WiiWare, Wii U)  
+- 6R
+  - Extreme Sports with Berestain Bears (GBC)  
+- 6X
+  - Gremlins: Stripe vs. Gizmo beta (GBA) (dev/pub: Magic Pockets / DreamCatcher Interactive)
+  - Kirikou (GBC)  
+- 7J
+  - Who Wants to Be a Millionaire (GBA), or at least the Australian version
+  - Chicken Shoot (Europe) (GBA) which are both published by Zoo but that's already 20? Nyaaaaa?
+  - Garfield Gets Real (DS) (Funbox Media, who... _is_ Zoo/Zushi/whatever these shapeshifting villains call themselves, sort of?)
+  - Monopoly (GBA)  
+- 7S
+  - Max Payne (GBA) Rockstar? Oh... oh crap how many Rockstars and Take-Two subsidiaries are there fuck everything why me  
+- 85
+  - Mr. Bloopy Saves the World (SNES proto) (dev: Compedia and Rare)  
+- 8M
+  - Densha de Go! 2 (GBC) Dev: ITL / Pub: CyberFront  
+- 9G 
+  - Dora the Explorer: Super Spies (GBA) (Dev: Cinegroupe / Pub: Gotham Games)
+  - Dora the Explorer: Super Star Adventures (Dev: ImaginEngine / Pub: Global Star Software)); both publishers are owned by Take-Two Interactive; could be wrapped up as 2K Play
+  - also Spark World (SNES) published by Den'Z which makes absolutely no goddamned sense but everything else in the header is valid  
+- 9Z
+  - Crunchyroll (WiiWare, Wii U)  
 AG: Ballz 3D JP (SNES) dev: PF Magic pub: Media Rings (Accolade originally)  
 BH: Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  
 C7: Reflect World (FDS) (East Cube)  
