@@ -106,3 +106,9 @@ Z:
   - Shiny Dialga-Palkia-Giratina Distribution 2013 (Europe) (En,Fr,Es,It) (Wi-Fi Kiosk) (Save Data) (Y9OZ)
 - N64: Undefined
 - Common: Undefined
+
+Some countries that apparently have Nintendo games specific to them but aren't mentioned here, and could be one of those unknown or undefined ones:
+- Greece (Up and Drawn to Life for DS)
+- The region known overall as "Asia" even though that's more of a continent has some Wii games, two NES games but those wouldn't have product codes, and Yoshi's Island for SNES with USA/Asia (might not have country code)
+- Hong Kong only has one official release, being Sangokushi 3 for SNES which was invented before country codes
+- Some GameCube and Wii games are listed as UK specifically and not Europe, or is that just Redump deciding to do that
