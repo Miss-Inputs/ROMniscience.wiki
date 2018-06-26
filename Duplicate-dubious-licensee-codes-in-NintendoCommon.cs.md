@@ -1,0 +1,76 @@
+Basically these all might be wrong, or they might actually be the same company but different branches of the same company and Nintendo lets them have more than one licensee code for reasons
+
+- Acclaim
+  - 51
+  - B0
+- Angel
+  - CF
+  - 46
+- Banpresto
+  - 39
+  - D9
+  - 9D
+- Elite Systems
+  - 0C
+  - 6E
+- Jaleco
+  - 0A
+  - E0
+- Kemco
+  - 7F
+  - C2
+  - 28
+- Konami
+  - A4
+  - 34
+- Malibu
+  - 44
+  - 4D
+- Naxat Soft
+  - D6
+  - 5C
+- Taito
+  - C0
+  - 37
+  - D0
+- Tokuma Shoten Intermedia
+  - C4
+  - 86 (without the word "Intermedia", which maybe matters)
+- Varie
+  - E3
+  - 95
+- Virgin
+  - 61
+  - 1F
+- Zoo
+  - 20
+  - 7F (presumably)
+  - JT
+- Take-Two Interactive
+  - 54
+  - 7S
+  - 9G
+- Sunsoft
+  - 21
+  - BB
+- Classified Games
+  - 5Z
+  - 6Q
+- SNK
+  - B7
+  - H4
+
+- Atlus
+  - 42 (dubious)
+  - EB
+- Bandai
+  - 32 (dubious)
+  - B2
+
+Other weirdness
+- Nintendo (31) (too many use 01 to list, of course)
+- Hudson/Capcom (38)
+- Ocean/Acclaim (33) Also the thing for detecting stuff in SNES/GB
+- Ocean/Acclaim/Tsuburava (93)
+- Sculptured Software (73)
+- Viacom/Infogrames (30)
