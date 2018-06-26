@@ -1,7 +1,7 @@
 Official games, but I want to confirm by seeing if more titles use them:  
 - 1P 
   - Chee-Chai Alien (GBC, JP): Creatures  
-- 21: See duplicates
+- 21: See duplicates page for Sunsoft
 - 3B
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
 - 40
@@ -24,23 +24,20 @@ Official games, but I want to confirm by seeing if more titles use them:
 - 6M
   - Gottlieb Pinball Classics (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
 - 6P
-  - Fix & Foxi Episode 1 (GBC)  
-- 6Q: See duplicates
+  - Fix & Foxi Episode 1 (GBC): Ravensburger Interactive
+- 6Q: See duplicates page for Classified Games
 - 6R
-  - Extreme Sports with Berestain Bears (GBC)  
-- 6X
-  - Gremlins: Stripe vs. Gizmo beta (GBA) (dev/pub: Magic Pockets / DreamCatcher Interactive)
-  - Kirikou (GBC)  
+  - Extreme Sports with the Berenstain Bears (GBC): Sound Source
+- 6X: Probably Wanadoo
+  - Gremlins: Stripe vs. Gizmo beta (GBA) (final game: DreamCatcher Interactive in USA, Wanadoo in EU)
+  - Kirikou (GBC)  dev: Planet Interactive pub: Wanadoo
 - 7J: See duplicates page for Zoo
 - 7S: See duplicates page for Take-Two Entertainment
 - 85
   - Mr. Bloopy Saves the World (SNES proto) (dev: Compedia and Rare)  
 - 8M
   - Densha de Go! 2 (GBC) Dev: ITL / Pub: CyberFront  
-- 9G 
-  - Dora the Explorer: Super Spies (GBA) (Dev: Cinegroupe / Pub: Gotham Games)
-  - Dora the Explorer: Super Star Adventures (Dev: ImaginEngine / Pub: Global Star Software)); both publishers are owned by Take-Two Interactive; could be wrapped up as 2K Play
-  - also Spark World (SNES) published by Den'Z which makes absolutely no goddamned sense but everything else in the header is valid  
+- 9G: See duplicates page for Take-Two Interactive
 - 9Z
   - Crunchyroll (WiiWare, Wii U)  
 - AG
@@ -63,7 +60,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - EL
   - ANA Original: Gotouchi Kentei DS (dev: Studio Zan pub: originally Spike, this version is some All Nippon Airways promo)  
 - F1
-  - Rap Jam Volume 1 (SNES)
+  - Rap Jam Volume 1 (SNES) (Motown Games)
 - F9 
   - Spectre (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
 - FG 
@@ -78,7 +75,7 @@ Official games, but I want to confirm by seeing if more titles use them:
   - C64 Wii VC games (the USA ones at least)  
 - GY
   - Code Lyoko (DS) (The Game Factory)  
-- H4: See duplicates
+- H4: See duplicates page for SNK
 - HC 
   - Jam Sessions demo (DS) Dev: Plato / Pub: Ubisoft  
 - HL
@@ -94,7 +91,7 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Korg DS-10 Synthesizer (Japan) (En) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer (Japan) (NDSi Enhanced) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer Limited Edition (Japan) (En,Ja) (NDSi Enhanced) (DS) (AQ Interactive)
-- JT See duplicates
+- JT See duplicates page for Zoo
 - JY
   - Bruiser and Scratch (WiiWare) (Steel Penny)  
 - K0 
@@ -153,7 +150,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - YV
   - Affordable Space Adventures (Wii U) (KnapNok Games)  
 - ZH
-  - K3 en de Vrolijke Noten (DS)  
+  - K3 en de Vrolijke Noten (DS): Cannot find any info on this at all, other than some Dutch-speaking stores which show the box art which says "The Pharmacy" but the store info pages also say "Studio 100"
 - ZZ
   - Wii U Menu (in Wii U's Wii mode)  (just garbage I guess?)
 
