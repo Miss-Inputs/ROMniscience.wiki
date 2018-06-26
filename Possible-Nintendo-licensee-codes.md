@@ -1,22 +1,21 @@
 Official games, but I want to confirm by seeing if more titles use them:  
 - 1P 
   - Chee-Chai Alien (GBC, JP): Creatures  
-- 21
-  - Albert Odyssey, Xak: The Art of Visual Stage (SNES) (Sunsoft? How many fuckin licensee codes do they need, they use BB in Albert odyssey 2)  
+- 21: See duplicates
 - 3B
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
 - 40
-  - Super Turrican (SNES USA): Seika (USA), Tonkinhouse (Japan)  
+  - Super Turrican (SNES USA): Seika, was Tonkinhouse in Japan  
 - 4X:
-  - Duke Nukem (GBC)
+  - Duke Nukem (GBC) (GT Interactive)
 - 5F
-  - Super Copa (SNES) (US by American Softworks, BR by Playtronic)  
+  - Super Copa (SNES Brazil) (US by American Softworks, BR by Playtronic)  
 - 5M
-  - Yar's Revenge (GBC)
+  - Yar's Revenge (GBC) (Telegames)
 - 5V
   - Cookie & Cream demo (DS) (FromSoftware I guess?)  
 - 62
-  - SimAnt (SNES) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
+  - SimAnt (SNES USA) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
 - 65 
   - X USA prototype Dev: Nintendo & Argonaut / Pub: Nintendo for Japanese release 
   - and there's this DSi Demonstration thing inside my 3DS what the fuck is this it has the SDK logo is this some kind of unused thing and it has 65 as the thing aaaa  
@@ -26,20 +25,14 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Gottlieb Pinball Classics (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
 - 6P
   - Fix & Foxi Episode 1 (GBC)  
-- 6Q
-  - Microsoft Pinball Arcade (GBC) (dev: Saffire pub: Classified Games) but Classified Games are already 5Z? Ehhhh??  
+- 6Q: See duplicates
 - 6R
   - Extreme Sports with Berestain Bears (GBC)  
 - 6X
   - Gremlins: Stripe vs. Gizmo beta (GBA) (dev/pub: Magic Pockets / DreamCatcher Interactive)
   - Kirikou (GBC)  
-- 7J
-  - Who Wants to Be a Millionaire (GBA), or at least the Australian version
-  - Chicken Shoot (Europe) (GBA) which are both published by Zoo but that's already 20? Nyaaaaa?
-  - Garfield Gets Real (DS) (Funbox Media, who... _is_ Zoo/Zushi/whatever these shapeshifting villains call themselves, sort of?)
-  - Monopoly (GBA)  
-- 7S
-  - Max Payne (GBA) Rockstar? Oh... oh crap how many Rockstars and Take-Two subsidiaries are there fuck everything why me  
+- 7J: See duplicates page for Zoo
+- 7S: See duplicates page for Take-Two Entertainment
 - 85
   - Mr. Bloopy Saves the World (SNES proto) (dev: Compedia and Rare)  
 - 8M
@@ -51,7 +44,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - 9Z
   - Crunchyroll (WiiWare, Wii U)  
 - AG
-  - Ballz 3D JP (SNES) dev: PF Magic pub: Media Rings (Accolade originally)  
+  - Ballz 3D (SNES JP sample) dev: PF Magic pub: Media Rings (Accolade originally)  
 - BH
   - Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  
 - C7
@@ -63,8 +56,10 @@ Official games, but I want to confirm by seeing if more titles use them:
 - DK
   - Initial D Gaiden (GB) MTO / Kodansha?  
 - DM
-  - Doshin the Giant 64DD games
-  - but also the Randnet Disk, and not sure what's in common there (Randnet themselves? Alps? Did they have any involvement with Doshin the Giant though?)  
+  - Kyojin no Doshin (Japan) (Demo) (Kiosk) [b] (64DD)
+  - Kyojin no Doshin - Kaihou Sensen Chibikko Chikko Daishuugou (Japan) (64DD)
+  - Kyojin no Doshin 1 (Japan) (64DD)
+  - Randnet Disk (Japan) (64DD) 
 - EL
   - ANA Original: Gotouchi Kentei DS (dev: Studio Zan pub: originally Spike, this version is some All Nippon Airways promo)  
 - F1
@@ -80,11 +75,10 @@ Official games, but I want to confirm by seeing if more titles use them:
 - GT 
   - Picture Perfect Hair Salon (DSi) 505 Games  
 - GX
-  - C64 Wii VC games (the NTSC ones at least)  
+  - C64 Wii VC games (the USA ones at least)  
 - GY
   - Code Lyoko (DS) (The Game Factory)  
-- H4 
-  - Doki Doki Majo Shinpan! (DS): SNK?  
+- H4: See duplicates
 - HC 
   - Jam Sessions demo (DS) Dev: Plato / Pub: Ubisoft  
 - HL
@@ -94,11 +88,13 @@ Official games, but I want to confirm by seeing if more titles use them:
 - J8
   - Metal Slug X (Neo Geo Wii VC) (SNK originally)
   - Space Manbow (MSX Wii VC)
+  - Yie-Gah Koutei no Gyakushuu - Yie Ar Kung-Fu 2 (Japan) (MSX Wii VC)
   - Neutopia (TG-16 Wii U VC)
 - J9
-  - Korg DS-10 Synthesizer (Japan) (DS) (+ and limited edition) (AQ Interactive)  
-- JT
-  - Groovin Blocks (WiiWare) dev: Empty Clip Studios pub: Zoo  
+  - Korg DS-10 Synthesizer (Japan) (En) (DS) (AQ Interactive)
+  - Korg DS-10+ Synthesizer (Japan) (NDSi Enhanced) (DS) (AQ Interactive)
+  - Korg DS-10+ Synthesizer Limited Edition (Japan) (En,Ja) (NDSi Enhanced) (DS) (AQ Interactive)
+- JT See duplicates
 - JY
   - Bruiser and Scratch (WiiWare) (Steel Penny)  
 - K0 
@@ -120,15 +116,15 @@ Official games, but I want to confirm by seeing if more titles use them:
 - PQ 
   - Peggle: Dual Shot (DS): Popcap Games  
 - PV
-  - Miffy's World (DS) (I can't find any info on the DS version but WiiWare is published by PAN Vision AB)  
+  - Miffy's World (DS, both European releases) (I can't find any info on the DS version but WiiWare is published by PAN Vision AB)
+- Q7
+  - MapleStory DS (dev: Nexon / pub: Nexon, Nintendo of Korea)  
+- QH
+  - Intellivision Lives (was this DS or GameCube?) Virtual Play Games
 - RB
   - Korg M01 Music Workstation (Japan) (DS) (Detune)  
 - RG
   - Swords & Soldiers II (Wii U) (Romino Games)  
-- QH
-  - Intellivision Lives (was this DS or GameCube?) Virtual Play Games  
-- Q7
-  - MapleStory DS (dev: Nexon / pub: Nexon, Nintendo of Korea)  
 - SZ 
   - System Flaw (DSi, USA): Storm City Entertainment  
 - T1
@@ -215,5 +211,5 @@ WK: Datel Wii Freeloader
 XX: 2048 (GBC homebrew), Hang Time Basketball (GBC bootleg, Datel), The Matrix (Virtual Boy homebrew), Lights Out (DS homebrew)  
 ZZ: mooneye-gb test ROMs  
 
-Carmageddon GBC comes up as "sci/The Sales Curve" which seems like it's formatted wrong, should check that
+Carmageddon (GBC, Germany and also USA/Europe) and Super SWIV (SNES, Europe) come up as "sci/The Sales Curve" which seems like it's formatted wrong, should check that
 Monkey Puncher and Qix Adventure (GBC, both Europe) are both Banpresto (39) which seems dubious
