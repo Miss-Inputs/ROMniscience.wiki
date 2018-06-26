@@ -1,3 +1,4 @@
+TODO: Also check everything for duplicate manufacturer codes (as in Kemco and Kemco (28) where both manufacturer codes seem to be some kind of Kemco, or 7F = presumably Zoo as well as 20 = also Zoo) to figure out which is what, probably do a new wiki page for that
   
 Official games, but I want to confirm by seeing if more titles use them:  
 1P (Chee-Chai Alien): Creatures  
