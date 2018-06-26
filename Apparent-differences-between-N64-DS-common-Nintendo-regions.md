@@ -55,6 +55,7 @@ O:
   - Pokemon - White Version (USA, Europe) (NDSi Enhanced) (IRAO)
   - Pokemon - White Version 2 (USA, Europe) (NDSi Enhanced) (IRDO)
   - (Makes me wonder if there was a IRCO planned that would have been a third game that never came to be)
+  - Note that there are Korean, Spanish, probably other European, and Japanese versions of these that don't have O (and Korean/Spanish are still region free)
 - N64: Undefined
 - Common: Undefined
 
