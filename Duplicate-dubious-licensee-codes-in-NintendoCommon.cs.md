@@ -1,64 +1,129 @@
 Basically these all might be wrong, or they might actually be the same company but different branches of the same company and Nintendo lets them have more than one licensee code for reasons
 
+For this reason, we should be exact here with what the company is called on the box and what region it's in and even what year (so we can figure out things where mergers or renames etc are involved)
+
 - Acclaim
   - 51
   - B0
+    - Unseen so far
 - Angel
   - CF
+    - Bishoujo Senshi Sailor Moon - Another Story (Japan) (SNES)
+    - Bishoujo Senshi Sailor Moon (Japan) (SNES)
+    - Bishoujo Senshi Sailor Moon S - Jougai Rantou! Shuyaku Soudatsusen (Japan) (SNES)
+    - Bishoujo Senshi Sailor Moon SuperS - Zenin Sanka!! Shuyaku Soudatsusen (Japan) (SNES)
+    - Sailormoon (France) (SNES)
   - 46
+    - Shanghai II (Japan) (Proto) (Dragon Layout) (FDS)
+    - Shanghai II (Japan) (Proto) (Scorpion Layout) (FDS)
+    - Desert Fighter (Europe) (SNES)
+    - Super Putty (Europe) (SNES)
 - Banpresto
   - 39
-  - D9
+    - Monkey Puncher (Europe) (SGB Enhanced) (GB Compatible) (GBC)
+    - QIX Adventure (Europe) (GBC)
+  - D9 
+    - Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced) (GBC)
+    - Puyo Puyo (Japan) (Rev A) (SGB Enhanced) (GB)
+    - Dragon Ball Z - Bukuu Tougeki (Japan) (GBA, aka Supersonic Warriors)
+    - Dragon Ball Z - The Legacy of Goku II International (Japan) (GBA)
+    - Crayon Shin-chan - Densetsu o Yobu Omake no Miyako Shockgaan! (Japan) (GBA)
+    - Dai-3-ji Super Robot Taisen (Japan) (Rev 1) (SNES)
+    - Super Nazo Puyo - Rulue no Roux (Japan) (SNES)
+    - Super Puyo Puyo (Japan) (SNES)
+    - Super Nazo Puyo - Rulue no Roux (Japan) (SNES)
   - 9D
+    - Unseen so far, could be result of typo
 - Elite Systems
   - 0C
+    - Unseen so far
   - 6E
+    - Power Slide (Europe) (Proto) (1994-04-12) (SNES)
 - Jaleco
   - 0A
   - E0
+    - Unseen so far
 - Kemco
   - 7F
+    - Catwoman (USA) (GBC)
+    - Daikatana (Europe) (En,Fr,It) (GBC)
+    - Daikatana (Europe) (Fr,De,Es) (GBC)
+    - Garfield Labyrinth (Europe) (GB)
+    - Spy vs. Spy (Europe) (En,Fr,De,Es,It,Nl,Sv) (GBC)
+    - The Sword of Hope II (USA) (GB)
+    - Universal Studios Theme Park Adventure (Europe) (En,Fr,De,Es) (GameCube)
+    - Boulder Dash EX (Europe) (En,Fr,De) (GBA)
+    - Top Gear (USA) (SNES)
+    - Top Gear 3000 (USA) (SNES)
+    - Virtual League Baseball (USA) (Virtual Boy)
   - C2
+    - The Sword of Hope (USA) (GB)
+    - Roger Rabbit (Japan) (FDS)
+    - Electrician (Japan) (FDS)
   - 28
+    - Daikatana GB (Japan) (NP) (GBC)
+    - Virtual Pro Yakyuu '95 (Japan) (Virtual Boy)
 - Konami
   - A4
   - 34
+    - Unseen so far. Ultra Games subsiduary is already known
 - Malibu
   - 44
   - 4D
 - Naxat Soft
   - D6
+    - Spriggan Powered BS - Prelude (Japan) (SoundLink) (Satellaview)
   - 5C
+    - Unseen so far
 - Taito
   - C0
   - 37
+    - Unseen so far
   - D0
+    - Unseen so far
 - Tokuma Shoten Intermedia
   - C4
+    - Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (FDS)
+    - Yadamon - Wonderland Dreams (Japan) (SNES)
   - 86 (without the word "Intermedia", which maybe matters)
+    - Madou Monogatari - Hanamaru Daiyouchienji (Japan) (SNES)
 - Varie
   - E3
   - 95
+    - Shin Nihon Pro Wrestling - Toukon Sanjuushi (Japan) (GB)
 - Virgin
   - 61
+    - 3D Pocket Pool (Europe) (En,Fr,De,Es,It,Nl) (GBC)
+    - Bomberman Quest (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible) (GBC)
+    - Cool Spot (USA) (SNES)
   - 1F
+    - Muhammad Ali Heavyweight Boxing (USA) (Proto) (SNES)
 - Zoo
   - 20
-  - 7F (presumably)
-  - JT
+    - Diner Dash - Flo on the Go (USA) (En,Fr) (DS)
+    - SimCity 2000 (Europe) (En,Fr,De,Es,It) (Rev 1) (GBA)
+    - Kien (USA) (Proto) (GBA)
+    - World Reborn (USA) (Proto) (GBA)
+  - 7J (presumably)
+    - Garfield Gets Real (Europe) (En,Fr,De,Es,It) (DS)
+    - Chicken Shoot (Europe) (En,Fr,De,Es,It) (GBA)
+    - Monopoly (Europe) (En,Fr,De,Es) (GBA)
+    - Who Wants to Be a Millionaire (Australia) (GBA)
+  - JT (presumably)
+    - Groovin' Blocks (USA) (WiiWare)
 - Take-Two Interactive
   - 54
-  - 7S
-  - 9G
+  - 7S (presumably)
+  - 9G (presumably)
 - Sunsoft
-  - 21
+  - 21 (presumably)
   - BB
 - Classified Games
   - 5Z
-  - 6Q
+  - 6Q (presumably)
 - SNK
   - B7
-  - H4
+  - H4 (presumably)
 
 - Atlus
   - 42 (dubious)
