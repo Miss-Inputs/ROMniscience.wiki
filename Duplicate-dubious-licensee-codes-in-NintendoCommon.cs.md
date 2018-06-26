@@ -113,29 +113,83 @@ For this reason, we should be exact here with what the company is called on the 
     - Groovin' Blocks (USA) (WiiWare)
 - Take-Two Interactive
   - 54
+    - Carnival Games (USA) (Demo) (Kiosk) (DS)
+    - InfoGenius Productivity Pak - Berlitz French Translator (USA, Europe) (GB) (and rest of InfoGenius series)
+    - Austin Powers - Oh, Behave! (USA) (GBC)
+    - Austin Powers - Welcome to my Underground Lair! (USA) (GBC)
+    - Centipede (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible) (GBC)
+    - Frogger (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible) (GBC)
+    - Grand Theft Auto (Europe) (En,Fr,De,Es,It) (GB Compatible) (GBC)
+    - Grand Theft Auto 2 (Europe) (En,Fr,De,Es,It) (GBC)
+    - Lemmings (USA) (GBC)
+    - Montezuma's Return! (Europe) (En,Fr,De,Es,It) (GB Compatible) (GBC)
+    - Pinball Deluxe (Europe) (GB)
+    - Pinball Dreams (USA, Europe) (GB)
+    - Pinball Fantasies (USA, Europe) (GB)
+    - Wheel of Fortune (USA) (GBC)
+    - Diablo (USA) (Proto) (GB)
+    - Dora the Explorer - Dora's World Adventure! (USA) (GBA)
+    - Dora the Explorer Double Pack (USA) (GBA)
+    - Duke Nukem Advance (USA) (GBA)
+    - Family Feud (USA) (SNES)
+    - Wheel of Fortune - Deluxe Edition (USA) (SNES)
   - 7S (presumably)
+    - Max Payne (USA) (GBA)
   - 9G (presumably)
+    - Dora the Explorer - Super Spies (USA) (GBA)
+    - Dora the Explorer - Super Star Adventures! (USA) (GBA)
+    - Spark World (Japan) (SNES) //One hell of an outlier, but it is reading the header correctly so that's not the problem here
 - Sunsoft
   - 21 (presumably)
+    - Albert Odyssey (Japan) (SNES)
+    - Xak - The Art of Visual Stage (Japan) (SNES)
   - BB
+    - TODO Put them all in here
 - Classified Games
   - 5Z
+    - Magical Drop (Europe) (En,Fr,De) (GBC)
+    - Microsoft - The 6 in 1 Puzzle Collection Entertainment Pack (Europe) (En,Fr,De,Es,It) (GBC)
+    - Microsoft - The 6 in 1 Puzzle Collection Entertainment Pack (USA) (GBC)
+    - Microsoft - The Best of Entertainment Pack (USA) (GBC)
+    - The Flintstones - Burgertime in Bedrock (USA) (GBC)
+    - Card Sharks (USA) (Proto) (GBC)
+    - Tiny Toon Adventures - Scary Dreams (USA) (GBA)
   - 6Q (presumably)
+    - Microsoft Pinball Arcade (USA) (GBC)
 - SNK
   - B7
+    - Unseen so far, actually
   - H4 (presumably)
-
+    - Doki Doki Majo Shinpan! (Japan) (DS)
 - Atlus
   - 42 (dubious)
+    - Project S-11 (USA) (GBC)
   - EB
-- Bandai
+    - Puyo Pop Fever (USA) (En,Ja) (DS)
+    - Shin Megami Tensei - Strange Journey (USA) (DS)
+    - Chou Shittou Caduceus (Japan) (Demo) (Kiosk, Multiboot, Unknown Japan Download Station) (DS)
+    - Robopon - Sun Version (USA) (SGB Enhanced) (GB Compatible) (GBC)
+    - Puzzle Boys (Japan) (Disk Writer) (FDS)
+    - Shin Megami Tensei (Japan) (SNES)
+    - Shin Megami Tensei II (Japan) (SNES)
+    - Metal Jack (USA) (Proto) (SNES)
+    - Jack Bros. (USA) (Virtual Boy)
+- Bandai (B-AI already known)
   - 32 (dubious)
+    - Picachu (World) (Unl) (Pirate) (SNES)
   - B2
+    - Everything else up until the merger (TODO put them in here for completeness)
 
 Other weirdness
 - Nintendo (31) (too many use 01 to list, of course)
+    - Heisei Gunjin Shougi (Japan) (Satellaview)
 - Hudson/Capcom (38)
-- Ocean/Acclaim (33) Also the thing for detecting stuff in SNES/GB
+    - Unseen so far
+- Ocean/Acclaim (33) Also the thing for detecting stuff in SNES/GB, and due to how that works, this cannot be valid for SNES or GB(C)
+    - Unseen so far
 - Ocean/Acclaim/Tsuburava (93)
+    - Unseen so far
 - Sculptured Software (73)
+    - Monopoly (USA) (SNES)
 - Viacom/Infogrames (30)
+    - Unseen so far
