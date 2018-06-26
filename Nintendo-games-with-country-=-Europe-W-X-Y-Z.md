@@ -1,6 +1,6 @@
 Normally, Europe is P... P for Purope, but what about the mysterious other countries of Wurope, Xurope, Yurope, and Zurope?
 
-W:  
+W:  (Taiwan for 3DS)
 - Ganbare Goemon - TokaiDouchuu Ooedo Tengurigaeshi no Maki (Japan) (Demo) (Multiboot, Unknown JPN Download Station).nds (full code is GOEW, seems invalid)  
 
 X:  
@@ -14,14 +14,15 @@ X:
 - Guitar Hero - On Tour (Europe) (Fr,De,Es,It) (Demo) (Kiosk) (DS)
 - Guitar Hero - On Tour - Decades (Europe) (Fr,De,Es,It) (Demo) (Kiosk) (DS)
 - 40 Winks (Europe) (En,Es,It) (Proto) (N64)
+- Atlantis - The Lost Empire (Europe) (En,Es,It) (GBC)
+- Stuart Little - The Journey Home (Europe) (Fr,De) (GBC) (the other version is USA, Europe with just English text and has E country code)
 
-Y:  
+Y:  (seems to be non-UK Europe? Some games have English text, but maybe that's just because they felt like it)
 - Miffy's World (Europe) (En,Fr,Es,Nl,Pt) (DS)
 - Daikatana (Europe) (Fr,De,Es) (GBC)
 - Paard & Pony - Paard in Galop (Netherlands) (En,Nl) (GBA)
+- Atlantis - The Lost Empire (Europe) (Fr,De,Nl) (GBC)
 
-Z:  
+Z:  (only non-retail stuff here)
 - Keldeo Distribution 2012 (USA, Europe) (En,Fr,De,Es,It) (Wi-Fi Kiosk) (Save Data) (DS)
 - Shiny Dialga-Palkia-Giratina Distribution 2013 (Europe) (En,Fr,Es,It) (Wi-Fi Kiosk) (Save Data) (DS)
-
-3dbrew says W is Taiwan, which might make sense given that it's a new region for 3DS and nothing valid seems to use it previously; though I don't have any Taiwanese game carts so y'know
