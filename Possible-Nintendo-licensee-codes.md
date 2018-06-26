@@ -1,20 +1,33 @@
-TODO: Also check everything for duplicate manufacturer codes (as in Kemco and Kemco (28) where both manufacturer codes seem to be some kind of Kemco, or 7F = presumably Zoo as well as 20 = also Zoo) to figure out which is what, probably do a new wiki page for that
-  
 Official games, but I want to confirm by seeing if more titles use them:  
-1P (Chee-Chai Alien): Creatures  
-21: Albert Odyssey, Xak: The Art of Visual Stage (SNES) (Sunsoft? How many fuckin licensee codes do they need, they use BB in Albert odyssey 2)  
-3B: Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
-40: Super Turrican (SNES USA): Seika (USA), Tonkinhouse (Japan)  
-4X: Duke Nukem (GBC)  
-5F: Super Copa (SNES) (US by American Softworks, BR by Playtronic)  
-5M: Yar's Revenge (GBC)  
-5V (Cookie & Cream demo) FromSoftware I guess?  
-62: SimAnt (SNES) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
-65 (X USA prototype) Dev: Nintendo & Argonaut / Pub: Nintendo for Japanese release and there's this DSi Demonstration thing inside my 3DS what the fuck is this it has the SDK logo is this some kind of unused thing and it has 65 as the thing aaaa  
-6K (Monster Rancher proto) Dev: Cing / Pub: would have been Tecmo or UFO Interactive  
-6M: Gottlieb Pinball Classics (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
-6P: Fix & Foxi Episode 1 (GBC)  
-6Q: Microsoft Pinball Arcade (GBC) (dev: Saffire pub: Classified Games) but Classified Games are already 5Z? Ehhhh??  
+- 1P 
+  - Chee-Chai Alien (GBC, JP): Creatures  
+- 21
+  - Albert Odyssey, Xak: The Art of Visual Stage (SNES) (Sunsoft? How many fuckin licensee codes do they need, they use BB in Albert odyssey 2)  
+- 3B
+  - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
+- 40
+  - Super Turrican (SNES USA): Seika (USA), Tonkinhouse (Japan)  
+- 4X:
+  - Duke Nukem (GBC)
+- 5F
+  - Super Copa (SNES) (US by American Softworks, BR by Playtronic)  
+- 5M
+  - Yar's Revenge (GBC)
+- 5V
+  - Cookie & Cream demo (DS) (FromSoftware I guess?)  
+- 62
+  - SimAnt (SNES) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
+- 65 
+  - X USA prototype Dev: Nintendo & Argonaut / Pub: Nintendo for Japanese release 
+  - and there's this DSi Demonstration thing inside my 3DS what the fuck is this it has the SDK logo is this some kind of unused thing and it has 65 as the thing aaaa  
+- 6K 
+  - Monster Rancher proto (DS) Dev: Cing / Pub: would have been Tecmo or UFO Interactive  
+- 6M
+  - Gottlieb Pinball Classics (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
+- 6P
+  - Fix & Foxi Episode 1 (GBC)  
+- 6Q
+  - Microsoft Pinball Arcade (GBC) (dev: Saffire pub: Classified Games) but Classified Games are already 5Z? Ehhhh??  
 6R: Extreme Sports with Berestain Bears (GBC)  
 6X: Gremlins: Stripe vs. Gizmo beta (GBA) (dev/pub: Magic Pockets / DreamCatcher Interactive), Kirikou (GBC)  
 7J: Who Wants to Be a Millionaire (GBA), or at least the Australian version; Chicken Shoot (Europe) (GBA) which are both published by Zoo but that's already 20? Nyaaaaa?; Garfield Gets Real (DS) (Funbox Media, who... _is_ Zoo/Zushi/whatever these shapeshifting villains call themselves, sort of?); Monopoly (GBA)  
