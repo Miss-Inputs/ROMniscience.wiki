@@ -1,66 +1,108 @@
-A:  
-- DS: Seemingly unused but apparently worldwide (but O is)
-- N64: Japan + USA (see: 1080 Snowboarding)
-- Common: Worldwide (could also just be Japan + USA), see Wario Land 3
+I have a suspicion that all Nintendo product codes use the same country codes and as such N64 and DS can just use NintendoCommon, but I need to prove that first
 
-B:
-- DS: Seemingly N/A
+A: Maybe worldwide although this is troubling as the one N64 game with this isn't really worldwide
+- DS: Apparently worldwide (but O is worldwide, or is it)
+  - DSvision - Starter Kit (Japan) (UAMA)
+  - Doesn't really count but DSi demonstration from 3DS system files: B88A
+  - DS Download Play from 3DS system files: HNDA
+- N64: Japan + USA
+  - 1080 TenEighty Snowboarding (Japan, USA) (En,Ja) (NTEA)
+- Common: Worldwide
+  - Pokemon 3DS games (CTR-P-ECLA, CTR-P-EJKA, CTR-P-BNEA, CTR-P-A2BA, etc)
+  - Mii Channel (World) (WiiWare) (HACA)
+  - Forecast Channel (World) (WiiWare) (HAFA)
+  - News Channel (World) (WiiWare) (HAGA)
+  - Wii U Menu (World) (WiiWare) (HCVA)
+  - Wario Land 3 (World) (En,Ja) (GBC) (AW8A)
+
+B: Seems to be Brazil
+- DS: Seemingly N/A, there were no Brazil exclusive DS releases that I know of
 - N64: Brazil
+  - Shadow Man (Brazil) (NSDB)
+  - South Park (Brazil) (NDTB)
 - Common: Brazil
+  - FIFA - A Caminho Da Copa 98 (Brazil) (En,Fr,De,Es,It,Sv) (SNES) (A8FB)
 
-G:
+G (only seen in homebrew):
 - DS: Seemingly N/A
 - N64: Gateway NTSC (but does it really? That hasn't even been dumped)
 - Common: Undefined
 
-L:
+L: Most likely Canada
 - DS: Canada (seen in like two games)
+  - Kung Fu Panda (Canada) (En,Fr) (YKFL)
+  - Madagascar 2 (Canada) (CMGL)
 - N64: Gateway PAL (hmmm)
-- Common: Undefined
+- Common: Undefined (there are some Canadian Wii releases that might have L here)
 
-M:
+M: (only seen in homebrew/hacks, though possibly Sweden)
 - DS: Sweden
+  - If this is true, there are some "Josefin Skolhjaelp" released in Sweden which would have this, as well as a Swedish release of Madagascar 2
 - N64: Undefined
 - Common: Undefined
+  - There is a Swedish release of Madagascar for Wii and Shrek 2 for GameCube, if this is indeed Sweden
 
-N:
+N: Seemingly Norway, although only DS has had Norway-exclusive releases
 - DS: Norway (seen in some Josefine game)
+  - Josefine - Jungelskatten (Norway) (BN7N)
 - N64: Canada (allegedly)
 - Common: Canada (allegedly)
 
 O:
-- DS: International (may or may not exclude China, see also Pokemon gen 5)
+- DS: International (may or may not exclude China, or are these just Not Japan?)
+  - Pokemon - Black Version (USA, Europe) (NDSi Enhanced) (IRBO)
+  - Pokemon - Black Version 2 (USA, Europe) (NDSi Enhanced) (IREO)
+  - Pokemon - White Version (USA, Europe) (NDSi Enhanced) (IRAO)
+  - Pokemon - White Version 2 (USA, Europe) (NDSi Enhanced) (IRDO)
+  - (Makes me wonder if there was a IRCO planned that would have been a third game that never came to be)
 - N64: Undefined
 - Common: Undefined
 
-Q:
-- DS: Denmark
+Q: Probably Denmark
+- DS: Denmark (there are a few other releases)
+  - Hugo - Den forsvundne Kaempe (Denmark) (BULQ)
 - N64: Undefined
 - Common: Denmark
+  - Pixeline i Pixieland (Denmark) (GBA) (BQ9Q) (the only non-DS Denmark release known)
 
-R:
-- DS: Russia (seen in some Russian versions of stuff)
+R: Probably Russia
+- DS: Russia
+  - Feji (Russia) (CDFR)
+  - Piraty Karibskogo Morja - Na Kraju Sveta (Russia) (AW3R)
 - N64: Undefined
-- Common: Russia
+- Common: Russia (only Russian release known so far is Disney Planes for 3DS/Wii U)
 
-T:
+T: Probably DSi only
 - DS: USA + Australia (used for DSi)
+  - Pokemon Conquest (USA, Australia) (NDSi Enhanced) (VPYT)
 - N64: Undefined
 - Common: Taiwan (but is it? Taiwanese 3DS games have W)
+  - Seems really unlikely, only used in homebrews
 
-V:
-- DS: Europe + Australia (used for DSi)
+V: Probably DSi only
+- DS: Europe + Australia (used for DSi, since Australia is now different)
+  - Face Training (Europe) (USKV)
+  - Flipnote Studio (Europe, Australia) (En,Fr,De,Es,It) (KGUV)
+  - Link 'n' Launch (Europe, Australia) (KPTV)
+  - Paper Plane (Europe, Australia) (KAMV)
+  - Pyoro (Europe, Australia) (KP6V)
+  - Trailblaze - Puzzle Incinerator (Europe, Australia) (K4KV)
+  - WarioWare - Snapped! (Europe, Australia) (En,Fr,De,Es,It) (KUWV)
+  - Art Academy (Europe) (En,Fr,De,Es,It) (NDSi Enhanced) (VAAV)
+  - James Patterson Women's Murder Club - Games of Passion (Europe) (En,Fr,De,Es,It) (NDSi Enhanced) (VMCV)
 - N64: Undefined
 - Common: Undefined
 
-W:
+W: See that other page but it's probably Taiwan
 - DS: Europe W (not seen anywhere valid)
 - N64: Scandavia (not seen anywhere)
-- Common: Taiwan (seen on 3DS games)
+- Common: Taiwan
+  - Wii Play (Taiwan) (RHAW)
+  - Should be used with Taiwanese 3DS releases too
 
 Z:
 - DS: Europe Z (supposedly, only seen in some Pokemon distro carts for Europe/Australia)
+  - Keldeo Distribution 2012 (USA, Europe) (En,Fr,De,Es,It) (Wi-Fi Kiosk) (Save Data) (Y9JZ)
+  - Shiny Dialga-Palkia-Giratina Distribution 2013 (Europe) (En,Fr,Es,It) (Wi-Fi Kiosk) (Save Data) (Y9OZ)
 - N64: Undefined
 - Common: Undefined
-
-Basically I don't believe the lists are different but I have to prove otherwise
