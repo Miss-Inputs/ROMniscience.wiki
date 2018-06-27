@@ -39,6 +39,7 @@ For this reason, we should be exact here with what the company is called on the 
     - Unseen so far
   - 6E
     - Power Slide (Europe) (Proto) (1994-04-12) (SNES)
+    - Might and Magic II (Europe) (SNES)
 - Jaleco
   - 0A
   - E0
@@ -191,5 +192,6 @@ Other weirdness
     - Unseen so far
 - Sculptured Software (73)
     - Monopoly (USA) (SNES)
+    - Clue (USA) (SNES)
 - Viacom/Infogrames (30)
     - Unseen so far
