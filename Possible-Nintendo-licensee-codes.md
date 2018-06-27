@@ -6,10 +6,16 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
 - 40
   - Super Turrican (SNES USA): Seika, was Tonkinhouse in Japan  
+- 4G:
+  - Star Trek: Deep Space Nine - Crossroads of Time (SNES USA)
+- 4J:
+  - The Pagemaster (SNES USA)
 - 4X:
   - Duke Nukem (GBC) (GT Interactive)
 - 5F
   - Super Copa (SNES Brazil) (US by American Softworks, BR by Playtronic)  
+  - Snow White in Happily Ever After (SNES USA)
+  - Super James Pond (SNES USA)
 - 5M
   - Yar's Revenge (GBC) (Telegames)
 - 5V
@@ -63,6 +69,8 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Rap Jam Volume 1 (SNES) (Motown Games)
 - F9 
   - Spectre (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
+- FE
+  - Math Blaster Episode 1 (SNES USA)
 - FG 
   - Bomberman Selection (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 - G0
