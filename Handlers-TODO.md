@@ -46,6 +46,8 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - Acorn RISC OS (weirdly named executables - questionable if this is in scope)
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
 - _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
+- BBC Bridge Companion: MAME software list has split files, and yet the -cart slot takes a single .bin image, so I'll have to figure out what's going on here and perhaps how to handle this
+- C64DTV: Look more into C64 .prg and .d64 files first, and then we can figure out if these work the same way, or they're a weird different thing (probably the former, but I'll need to know in what way they're different etc)
 - **Commodore 16, Plus/4** Could be same as C64 effectively? I just gotta remember that C16, C116, and Plus/4 are all the same software family
 - Commodore 128 ^ 
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
@@ -73,19 +75,12 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 Due to obscurity or recency/unwillingness or whatever other reason, I don't actually have any dumps from these systems, which impacts my ability to put them in because I can't be sure that they work. I need to find homebrew for these or something like that
 
 Cartridge based:
-  - Konami Picno (No-Intro), in MAME with software list
-  - Gamate, in MAME with software list
   - Pixter
-  - GameKing I/II, in MAME with software list
-  - GameKing III, in MAME with software list
   - digiBlast
   - Leapfrog Didj / Explorer
-  - Epoch Game Pocket Computer, in MAME with software list
-  - BBC Bridge Companion, in MAME with software list
-  - Mattel Aquarius (computer, in MAME, software list seems to be something else but TOSEC has the carts)
   - Acorn Atom (computer, in MAME with the carts in the software list)
   - Commodore CBM II/B128/B500 stuff (not sure _exactly_ what stuff is called)
-  - Neo Geo AES (although probably only care about the home version honestly)
+  - Neo Geo AES (although maybe I just care about the MVS arcade version with MAME romsets)
   - VTech Genius Leader stuff, which is apparently compatible with some kind of Cars 2 laptop which is in MAME with software
   - _Tandy Colour Computer_ (or CoCo, if you prefer), of course had disks too; both softwares in MAME
   - _Dragon 32/64_ (also had floppies and tapes; might actually be compatible with CoCo carts too but still had its own? all that stuff in MAME)
@@ -108,26 +103,16 @@ Cartridge based:
   - Bandai Super Note Club
   - Bandai SV 8000
 
-
-
 Disk based:
   - Apple I
-  - Apple IIgs (I keep forgetting that it's actually different than the Apple 2)
   - Apple III
-  - Apple Lisa
-  - _Sharp X68000_ (apparently it had cartridges? Maybe-Intro has a datfile but not No-Intro and that's weird)
-  - _TI-99/4A_ (I have to keep reminding myself this is not a calculator)
-  - Coleco Adam (should have disks or casettes?)
   - ACT Apricot PC-Xi
   - Applied Technology MicroBee
-  - Casio PV-2000 (not a typo! It was released alongside the PV-1000, but it's a computer, but it still has cartridges... more cartridges than the PV-1000, which is funny)
   - MSX Turbo-R
-  - Sord M5 (seems it may have had cartridges too)
 
 I mean, there are a whole ton of computers listed in TOSEC or emulated in MAME that I don't even know are computers or what their deal is, so that list could be infinite
 
 Optical:
-  - **Neo Geo CD** (Redump)
   - **Mattel HyperScan** (DVD or are they CDs actually? Uses UDF either way; not sure how the cards are dumped if they are; only the optical discs are in Redump)
   - **VTech V.Flash & V.Smile Pro** (Redump)
   - **Tomy Kiss-Site** (whatever the fuck that is; in Redump)
@@ -144,7 +129,6 @@ Uhhh
   - Tapwave Zodiac (ditto, based on Palm OS)
   - Spose I should list N-Gage here too (based on Symbian), in No-Intro sort of unofficially
   - I don't even know what the PS Vita does and I don't want to know
-  - PC-88 should be the same as PC-98 I guess? It has a single disc in Redump, and a few floppy images in Maybe-Intro
   - _Z-Machine_ (why don't I have freeware Z-Machine games lying around? I used to play them all the time when I was a kid, anyway this is questionable for inclusion)
   - _ResidualVM_ (see ScummVM)
   - Chip-8
@@ -187,6 +171,21 @@ Honestly at this point I'm just getting ahead of myself and looking up shit on W
 - Taito Type X/X+/X2/X Zero/X3/X4 (PC based, seems to use hard drives)
 - TIA-MC-1 (ROM board) ☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭
 - Seta Aleck64 (N64 based, and yes the ROM in there has all the normal N64 metadata although it's byteswapped. Is it consistently named? Or can we otherwise programmatically figure out which ROM in the MAME romset is the N64 ROM? Hmm)
+
+Just to look more into this Aleck64 thing, since I know it has a ROM format we can look at, here's all the Aleck64 games:
+```
+11beat           Eleven Beat
+aleck64          Aleck64 PIF BIOS
+doncdoon         Hanabi de Doon! - Don-Chan Puzzle
+hipai            Hi Pai Paradise
+kurufev          Kurukuru Fever
+mayjin3          Mayjinsen 3
+mtetrisc         Magical Tetris Challenge (981009 Japan)
+srmvs            Super Real Mahjong VS
+starsldr         Star Soldier: Vanishing Earth
+twrshaft         Tower & Shaft
+vivdolls         Vivid Dolls
+```
 
 Anyway, that should be it. Redump also keeps track of some audio CDs and video DVDs but I definitely draw the line there.... or do I? I could see a generic optical disc image handler happening so I can finally put IsoBuster to rest (well, not for dumping discs, but there'll be a better thing for that one day)
 
