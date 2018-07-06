@@ -1,36 +1,37 @@
 This is all the stuff I can think of that possibly could be written into a handler, but for whatever reason I haven't and I don't know how I'm going to make this work nicely or if it's really in scope or if I could even write a stub handler 
 
 Stuff that's in ROMniscience as a stub handler, but I think can be much more than that:
-- Intellivision: Most definitely has a thing for the BIOS to read and display a title and copyright and whatnot, although some games skip this and display their own copyright screen because they're smartarses; just need to find the right documentation
 - Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header); recognized by file(1) but nothing except the RAM start
-- Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
-- Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
-- ZX Spectrum: See TODO comments  
+- Intellivision: Most definitely has a thing for the BIOS to read and display a title and copyright and whatnot, although some games skip this and display their own copyright screen because they're smartarses; just need to find the right documentation
+- Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - MSX, MSX2: Konami carts at least have a product code in the header, seemingly (file can read it)  
-- PSX executables (recognized by file(1))  
+- Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
+- ZX Spectrum: See TODO comments  
+
+### Extra file formats
 - Gamecube .dol files, not that they'd have much info by themselves
+- PSX executables (recognized by file(1))  
 - Wii WBFS, CISO, WIA, WDF (all readable with file(1), but I want to look more into them)
-- Mega Duck is that much similar to Game Boy that it's in the same MAME source file. Maybe it has a similar header too? At the very least, maybe it checks the logo and whatnot; there's no internal title in there that I can see
 
 ### Filesystems that can be read once I do filesystems
-- Gamecube (custom FS)
-- Wii (same sort of filesystem as Gamecube, or is it?)
-- 3DS (custom FS, but is it well-known and documented?)
 - 3DO (custom FS)
-- Bandai Pippin (HFS+)
+- 3DS (custom FS, but is it well-known and documented?)
+- Bandai Pippin (HFS+; don't think it has the "Where have all my files gone?" HFS partition that Mac HFS+ disks have)
 - CD-i (custom FS, known to be similar to ISO9660)
-- ZAPiT GameWave (UDF I think)
+- Commodore 64 (tapes and disks should have a nice flat filesystem with no subdirectories, could be an easy starting point)
+- Dreamcast (custom FS I think)
+- e-Reader (well, sort of; could get the compressed VDF whatsitcalled files and call that a filesystem)
+- Gamecube (custom FS, clunky code already exists in Gamecube.cs to get the banner)
+- Mega/Sega CD (ISO9660)
 - PS1 (ISO9660, need this to get at the executable which has all the juicy info)
 - PS2 (UDF? Something that normal PCs can read)
-- Commodore 64 (tapes and disks should have a nice flat filesystem with no subdirectories, could be an easy starting point)
-- Dreamcast (something)
-- e-Reader (well, sort of; could get the compressed VDF whatsitcalled files and call that a filesystem)
-- Mega/Sega CD (ISO9660)
 - PSP (ISO9660 I guess, need this to get EBOOT inside non-homebrew stuff)
 - Saturn (ISO9660?)
-- Xbox (custom FS, though it should be documented I think, and then we can see the executable)
+- Wii (same sort of filesystem as Gamecube, or is it?)
 - Xbox 360 (custom FS which would be slightly different, though I think game discs would have that other session that says "haha don't put this in a PC you goose")
+- Xbox (custom FS, though it should be documented I think, and then we can see the executable)
+- ZAPiT GameWave (UDF I think)
 
 And then I'll make a generic CD handler that just looks for any filesystems it can find (particularly ISO9660/Joliet/HFS/HFS+/UDF), and that'll take care of all the PC discs I have lying around (is autodetection a better way to do things in general? Should I screw extensions entirely unless I have to use them?). If I do make a Windows or DOS or Mac etc handler it'll be for the executable formats instead, and.... hmm.... gonna go back to contemplating if I want to do that or not
 
@@ -42,97 +43,98 @@ Bold: In No-Intro or Redump
 
 Italic: Popular enough to be listed on Retropie's wiki, which I don't care about directly, but it means that most people think the system is interesting enough
 
-- Acorn various 8-bit (not even sure where this folder comes from... is the Electron not an 8-bit Acorn system? Well, there would be Atom too I guess; anyway, it has .rom files which is interesting I suppose)
+
 - Acorn RISC OS (weirdly named executables - questionable if this is in scope)
+- Acorn various 8-bit (not even sure where this folder comes from... is the Electron not an 8-bit Acorn system? Well, there would be Atom too I guess; anyway, it has .rom files which is interesting I suppose)
+- Adobe Flash (okay now I'm just getting carried away, please stop me)
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
-- _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
+- APF Imagination Machine: Should be same sorta deal as APF-MP1000 in theory? But it has more media formats available than just cartridges
+- Apogey BK01: Need to separate this from 86-RK
 - BBC Bridge Companion: MAME software list has split files, and yet the -cart slot takes a single .bin image, so I'll have to figure out what's going on here and perhaps how to handle this
 - C64DTV: Look more into C64 .prg and .d64 files first, and then we can figure out if these work the same way, or they're a weird different thing (probably the former, but I'll need to know in what way they're different etc)
-- **Commodore 16, Plus/4** Could be same as C64 effectively? I just gotta remember that C16, C116, and Plus/4 are all the same software family
 - Commodore 128 ^ 
+- **Commodore 16, Plus/4** Could be same as C64 effectively? I just gotta remember that C16, C116, and Plus/4 are all the same software family
 - Commodore VIC-10 / MAX: Cartridge-only RAM-reduced version of C64, although uses the convention of putting the load address in the file extension and doesn't seem to use the CCS64 header at any point
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
 - Dragon 64: There are .pak files, but those don't seem to be supported by MAME at the moment so I have no idea what they are...
-- Adobe Flash (okay now I'm just getting carried away, please stop me)
 - **FM Towns Marty**: Well.... hmm. I guess I would really just be adding an FM Towns Not-Marty handler? But then it's just a computer and so if I added that I'd be adding Windows and Mac too, and I'm still undecided if I want to do that or not. Anyway, the main problem I've noticed is that I'd need to specify that a handler can have both CD files but also other files (floppies in this case)
 - J2ME (well, they're jar files, and would be similar to Android .apks in whether or not they belong here... questionable for inclusion)
 - _**Mac**_ (CD images and perhaps raw floppy images, applications wouldn't really work being by themselves unless the user runs this on Mac OS X. Maybe out of scope, but not much different from a technical perspective than Bandai Pippin if you think about it)
+- _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
+- Mikrosha: Need to separate this from 86-RK
+- N-Gage: Well, they're folders instead of regular files, so... hmm. How would you deal with that?
+- Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
+- Partner 01.01: Need to separate this from 86-RK
 - PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet)
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
+- Sega SC-3000 (might just add to SG-1000 stub), which would also include Othello Multivision I guess
 - SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
 - TI-83/TI-84+/whatever things: Need to figure out which has what kind of software and which is compatible with what; TOSEC lists TI-73, TI-80, TI-81, TI-82, TI-83, TI-85, TI-86, TI-89, and TI-92
-- Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
 - **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside, I'll leave it until I have some disc dumps and then I'll start playing around with some shit because I know there are headers in there and DAMN are there headers there's so much for me to play around with)
-- APF Imagination Machine: Should be same sorta deal as APF-MP1000 in theory? But it has more media formats available than just cartridges
-- Apogey BK01: Need to separate this from 86-RK
-- Mikrosha: Need to separate this from 86-RK
-- Partner 01.01: Need to separate this from 86-RK
-- Sega SC-3000 (might just add to SG-1000 stub), which would also include Othello Multivision I guess
 
 ### Stuff I don't have
 
 Due to obscurity or recency/unwillingness or whatever other reason, I don't actually have any dumps from these systems, which impacts my ability to put them in because I can't be sure that they work. I need to find homebrew for these or something like that
 
 Cartridge based:
-  - Pixter
-  - digiBlast
-  - Leapfrog Didj / Explorer
   - Acorn Atom (computer, in MAME with the carts in the software list)
-  - Commodore CBM II/B128/B500 stuff (not sure _exactly_ what stuff is called)
-  - Neo Geo AES (although maybe I just care about the MVS arcade version with MAME romsets)
-  - VTech Genius Leader stuff, which is apparently compatible with some kind of Cars 2 laptop which is in MAME with software
-  - _Tandy Colour Computer_ (or CoCo, if you prefer), of course had disks too; both softwares in MAME
-  - _Dragon 32/64_ (also had floppies and tapes; might actually be compatible with CoCo carts too but still had its own? all that stuff in MAME)
   - Atari Falcon (MAME driver has a cartridge slot but no cartridge-based software list?)
-  - Goldstar FC-100 (not a MSX1 computer but shows up on MSX sites anyway, more similar to the PC-6001 but not that either)
-  - Fidelity Elite Avant Garde / Elite AS Challenger / Elegance Chess Challenger (in MAME with software); chess-oriented
-  - VTech Junior Movie (in MAME with Software)
-  - Itautec I-7000 (in MAME with software)
-  - VTech Genius 128 (in MAME with software)
-  - Speak & Spell (in MAME with... software)
-  - TI Language Tutor (in MAME with software)
-  - Thomson MO5 (computer with carts, in MAME)
-  - Thomson Prodest PC 128 (computer with carts in MAME)
-  - Benesse Pocket Challenge W
   - Atari Portfolio
-  - Tomy Prin-C
-  - Hanimex Pencil II
-  - Rowtron Television Computer System
-  - Mephisto Super Mondial 2
   - Bandai Super Note Club
   - Bandai SV 8000
+  - Benesse Pocket Challenge W
+  - Commodore CBM II/B128/B500 stuff (not sure _exactly_ what stuff is called)
+  - digiBlast
+  - _Dragon 32/64_ (also had floppies and tapes; might actually be compatible with CoCo carts too but still had its own? all that stuff in MAME)
+  - Fidelity Elite Avant Garde / Elite AS Challenger / Elegance Chess Challenger (in MAME with software); chess-oriented
+  - Goldstar FC-100 (not a MSX1 computer but shows up on MSX sites anyway, more similar to the PC-6001 but not that either)
+  - Hanimex Pencil II
+  - Itautec I-7000 (in MAME with software)
+  - Leapfrog Didj / Explorer
+  - Mephisto Super Mondial 2
+  - Neo Geo AES (although maybe I just care about the MVS arcade version with MAME romsets)
+  - Pixter
+  - Rowtron Television Computer System
+  - Speak & Spell (in MAME with... software)
+  - _Tandy Colour Computer_ (or CoCo, if you prefer), of course had disks too; both softwares in MAME
+  - Thomson MO5 (computer with carts, in MAME)
+  - Thomson Prodest PC 128 (computer with carts in MAME)
+  - TI Language Tutor (in MAME with software)
+  - Tomy Prin-C
+  - VTech Genius 128 (in MAME with software)
+  - VTech Genius Leader stuff, which is apparently compatible with some kind of Cars 2 laptop which is in MAME with software
+  - VTech Junior Movie (in MAME with Software)
 
 Disk based:
+  - ACT Apricot PC-Xi
   - Apple I
   - Apple III
-  - ACT Apricot PC-Xi
   - Applied Technology MicroBee
   - MSX Turbo-R
 
 I mean, there are a whole ton of computers listed in TOSEC or emulated in MAME that I don't even know are computers or what their deal is, so that list could be infinite
 
 Optical:
+  - American Laser Games CD-ROM System (some kinda thing that had Mad Dog II on it)
   - **Mattel HyperScan** (DVD or are they CDs actually? Uses UDF either way; not sure how the cards are dumped if they are; only the optical discs are in Redump)
-  - **VTech V.Flash & V.Smile Pro** (Redump)
-  - **Tomy Kiss-Site** (whatever the fuck that is; in Redump)
-  - **PalmOS** has 2 discs in Redump somehow? But it's like.... PalmOS
+  - Memorex Video Information System
   - Nuon (pretty sure they'd just be DVD videos with weird things added)
+  - **PalmOS** has 2 discs in Redump somehow? But it's like.... PalmOS
+  - Pioneer LaserActive
   - **PlayStation Gameshark Pro** (it's a separate system in Redump and I don't even know)
   - **TAB-Austria Quizard** (Redump, this is... a uhh... clone of the CD-i?? uhhhhhhh)
-  - American Laser Games CD-ROM System (some kinda thing that had Mad Dog II on it)
-  - Memorex Video Information System
-  - Pioneer LaserActive
+  - **Tomy Kiss-Site** (whatever the fuck that is; in Redump)
+  - **VTech V.Flash & V.Smile Pro** (Redump)
 
 Uhhh
+  - Chip-8 (was this a real system or not? I forgot)
   - Gizmondo (I think it's just a collection of files on removable media similar to N-Gage? Unofficial text format No-Intro datfile)
-  - Tapwave Zodiac (ditto, based on Palm OS)
-  - Spose I should list N-Gage here too (based on Symbian), in No-Intro sort of unofficially
   - I don't even know what the PS Vita does and I don't want to know
-  - _Z-Machine_ (why don't I have freeware Z-Machine games lying around? I used to play them all the time when I was a kid, anyway this is questionable for inclusion)
   - _ResidualVM_ (see ScummVM)
-  - Chip-8
+  - Tapwave Zodiac (ditto, based on Palm OS)
+  - _Z-Machine_ (why don't I have freeware Z-Machine games lying around? I used to play them all the time when I was a kid, anyway this is questionable for inclusion)
 
 ### Arcade systems which might have their own consistent format (might have to start reading .chd files)
 
