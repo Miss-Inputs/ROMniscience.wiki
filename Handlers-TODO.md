@@ -14,7 +14,6 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Mega Duck is that much similar to Game Boy that it's in the same MAME source file. Maybe it has a similar header too? At the very least, maybe it checks the logo and whatnot; there's no internal title in there that I can see
 
 ### Filesystems that can be read once I do filesystems
-- DS (custom FS)
 - Gamecube (custom FS)
 - Wii (same sort of filesystem as Gamecube, or is it?)
 - 3DS (custom FS, but is it well-known and documented?)
@@ -43,12 +42,10 @@ Bold: In No-Intro or Redump
 
 Italic: Popular enough to be listed on Retropie's wiki, which I don't care about directly, but it means that most people think the system is interesting enough
 
-- 1292 APVS: Just need to figure out if I classify the ROMs as this or Interton VC 4000 and I don't think anyone in the world really knows the definitive answer to such a thing
 - Acorn various 8-bit (not even sure where this folder comes from... is the Electron not an 8-bit Acorn system? Well, there would be Atom too I guess; anyway, it has .rom files which is interesting I suppose)
 - Acorn RISC OS (weirdly named executables - questionable if this is in scope)
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
 - _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
-- _Atari 8-bit_ (800, XE, etc; primarily XEGS); uses .xex executables and some .rom carts and something called .atr? Are these definitely the same across all Atari 8-bit computers? (Yeah okay so apparently 400/800 and XEGS are different and I'll need to understand that difference first)
 - **Commodore 16, Plus/4** Could be same as C64 effectively? I just gotta remember that C16, C116, and Plus/4 are all the same software family
 - Commodore 128 ^ 
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
