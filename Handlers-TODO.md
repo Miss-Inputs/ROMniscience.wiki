@@ -55,17 +55,15 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
 - Dragon 64: There are .pak files, but those don't seem to be supported by MAME at the moment so I have no idea what they are...
 - Adobe Flash (okay now I'm just getting carried away, please stop me)
-- FM Towns Marty: Well.... hmm. I guess I would really just be adding an FM Towns Not-Marty handler? But then it's just a computer and so if I added that I'd be adding Windows and Mac too, and I'm still undecided if I want to do that or not. Anyway, the main problem I've noticed is that I'd need to specify that a handler can have both CD files but also other files (floppies in this case)
+- **FM Towns Marty**: Well.... hmm. I guess I would really just be adding an FM Towns Not-Marty handler? But then it's just a computer and so if I added that I'd be adding Windows and Mac too, and I'm still undecided if I want to do that or not. Anyway, the main problem I've noticed is that I'd need to specify that a handler can have both CD files but also other files (floppies in this case)
 - J2ME (well, they're jar files, and would be similar to Android .apks in whether or not they belong here... questionable for inclusion)
 - _**Mac**_ (CD images and perhaps raw floppy images, applications wouldn't really work being by themselves unless the user runs this on Mac OS X. Maybe out of scope, but not much different from a technical perspective than Bandai Pippin if you think about it)
-- **PC-98** (well... all I have is a whole entire hard disk image, and some executable files intended to be used in a PC-98 environment, so I'm not sure)
 - PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet)
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
 - SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
 - TI-83/TI-84+/whatever things: Need to figure out which has what kind of software and which is compatible with what; TOSEC lists TI-73, TI-80, TI-81, TI-82, TI-83, TI-85, TI-86, TI-89, and TI-92
 - Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
-- **FM Towns** (CD but also disks, FM Towns Marty has the same software library as I understand it)
 - **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside, I'll leave it until I have some disc dumps and then I'll start playing around with some shit because I know there are headers in there and DAMN are there headers there's so much for me to play around with)
 - APF Imagination Machine: Should be same sorta deal as APF-MP1000 in theory? But it has more media formats available than just cartridges
 - Apogey BK01: Need to separate this from 86-RK
