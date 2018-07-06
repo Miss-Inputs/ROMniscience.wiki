@@ -6,6 +6,7 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Intellivision: Most definitely has a thing for the BIOS to read and display a title and copyright and whatnot, although some games skip this and display their own copyright screen because they're smartarses; just need to find the right documentation
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - MSX, MSX2: Konami carts at least have a product code in the header, seemingly (file can read it)  
+- Picno: Hey cool! There's a thing at the start of the files. Looks like 6-character product code, plus 10 character internal name (padded by plus signs of all things)? Hell yeah! Unexplored territory! I'm excited!
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - ZX Spectrum: See TODO comments  
 
