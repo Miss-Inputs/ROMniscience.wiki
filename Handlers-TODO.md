@@ -50,9 +50,12 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - C64DTV: Look more into C64 .prg and .d64 files first, and then we can figure out if these work the same way, or they're a weird different thing (probably the former, but I'll need to know in what way they're different etc)
 - **Commodore 16, Plus/4** Could be same as C64 effectively? I just gotta remember that C16, C116, and Plus/4 are all the same software family
 - Commodore 128 ^ 
+- Commodore VIC-10 / MAX: Cartridge-only RAM-reduced version of C64, although uses the convention of putting the load address in the file extension and doesn't seem to use the CCS64 header at any point
 - _Doom_ (.wad, out of scope? But these days it's like a ROM and PrBoom/GZDoom/etc are like emulators, or maybe that's the weird way that I see things)
 - _**DOS/Windows**_ (.exe but also floppy and CD images. Windows would probably be a separate handler if these two would be added at all, might be out of scope, maybe not... anyway, isn't that only a problem I have to worry about? I could just decide that yeah let's do that if I wanted anyway I dunno)
+- Dragon 64: There are .pak files, but those don't seem to be supported by MAME at the moment so I have no idea what they are...
 - Adobe Flash (okay now I'm just getting carried away, please stop me)
+- FM Towns Marty: Well.... hmm. I guess I would really just be adding an FM Towns Not-Marty handler? But then it's just a computer and so if I added that I'd be adding Windows and Mac too, and I'm still undecided if I want to do that or not. Anyway, the main problem I've noticed is that I'd need to specify that a handler can have both CD files but also other files (floppies in this case)
 - J2ME (well, they're jar files, and would be similar to Android .apks in whether or not they belong here... questionable for inclusion)
 - _**Mac**_ (CD images and perhaps raw floppy images, applications wouldn't really work being by themselves unless the user runs this on Mac OS X. Maybe out of scope, but not much different from a technical perspective than Bandai Pippin if you think about it)
 - **PC-98** (well... all I have is a whole entire hard disk image, and some executable files intended to be used in a PC-98 environment, so I'm not sure)
