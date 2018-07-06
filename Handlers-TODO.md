@@ -177,17 +177,69 @@ Honestly at this point I'm just getting ahead of myself and looking up shit on W
 
 Just to look more into this Aleck64 thing, since I know it has a ROM format we can look at, here's all the Aleck64 games:
 ```
+aleck64          Aleck64 PIF BIOS (doesn't count but anyway)
+                <rom name="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 11beat           Eleven Beat
-aleck64          Aleck64 PIF BIOS
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="nus-zhaj.u3" size="8388608" crc="02faa8a7" sha1="824911452639cedf6a8186c05cd046e61fc98896" region="user2" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 doncdoon         Hanabi de Doon! - Don-Chan Puzzle
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="ua3003-all01.u3" size="16777216" crc="f362fa82" sha1="4f41ee23edc18110be1218ba333d1c58376ab175" region="user2" offset="0"/>
+                <rom name="ua3003-alh01.u4" size="16777216" crc="47c56387" sha1="c8cc6c0a456b593aef711d0a75b2342ba2f8203f" region="user2" offset="1000000"/>
+                <rom name="nus-zsij-0.u1" size="8388608" crc="547d8122" sha1="347f0785767265acb0f0c21646e06cbe6f561821" region="user3" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 hipai            Hi Pai Paradise
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="ua2011-all02.u3" size="16777216" crc="eb4b96d0" sha1="e909ea5b71b81087da07821c4f57244576363678" region="user2" offset="0"/>
+                <rom name="ua2011-alh02.u4" size="16777216" crc="b8e35ddf" sha1="7c3e59f6520dc3f0aa592e682fa82e30ffd1f4d0" region="user2" offset="1000000"/>
+                <rom name="nus-nsij-0.u1" size="8388608" crc="94cf9f8d" sha1="cd624d1f5de2be3bec3ece06556a2e39bef66d77" region="user3" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 kurufev          Kurukuru Fever
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="ua3088-all01.u3" size="16777216" crc="00db4dbc" sha1="824fdce01fffdfcbcc9b1fbda4ab389a10b2b418" region="user2" offset="0"/>
+                <rom name="ua3088-alh04.u4" size="16777216" crc="c96bc7c0" sha1="2b6ca1a769dee74e112c2b287dacd0bf46dda091" region="user2" offset="1000000"/>
+                <rom name="nus-zsij-0.u1" size="8388608" crc="2389576f" sha1="dc22b2eab4d7a02cb918827a62e6c120b3a84e6c" region="user3" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 mayjin3          Mayjinsen 3
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="nus-zscj-0.u3" size="8388608" crc="52a37340" sha1="b5834bfde5b8a7e20415b2593abd76ec95ab27c7" region="user2" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 mtetrisc         Magical Tetris Challenge (981009 Japan)
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="nus-zcaj.u4" size="16777216" crc="c9de64db" sha1="59932c70b43ff8e9264c670f37b3abbe939b7f95" region="user2" offset="0"/>
+                <rom name="tet-01m.u5" size="1048576" crc="f78f859b" sha1="b07c85e0453869fe43792f42081f64a5327e58e6" region="user3" offset="0"/>
+                <rom name="at24c01.u34" size="128" crc="ba7e503f" sha1="454aa4fdde7d8694d1affaf25cd750fa678686bb" region="user4" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 srmvs            Super Real Mahjong VS
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="nus-zsej-0.u2" size="33554432" crc="44f40102" sha1="a78de955f2fcd99dda14e782984368b320eb5415" region="user2" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 starsldr         Star Soldier: Vanishing Earth
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="nus-zhbj-0.u3" size="12582912" crc="a4edac93" sha1="3794606c008fb69f5d16dcccece94d03da23bf8a" region="user2" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 twrshaft         Tower & Shaft
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="ua3012-all02.u3" size="16777216" crc="904a91a7" sha1="7dfa3447d2c489c0448c4004dc12d3037c05a0f3" region="user2" offset="0"/>
+                <rom name="nus-zsij-0.u1" size="8388608" crc="2389576f" sha1="dc22b2eab4d7a02cb918827a62e6c120b3a84e6c" region="user3" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 vivdolls         Vivid Dolls
+                <rom name="pifdata.bin" merge="pifdata.bin" size="2048" crc="5ec82be9" sha1="9174eadc0f0ea2654c95fd941406ab46b9dc9bdd" region="user1" offset="0"/>
+                <rom name="nus-zsaj-0.u3" size="8388608" crc="f3220e29" sha1="06d8b808cc19378b046803f4dc75c7d791b7767f" region="user2" offset="0"/>
+                <rom name="normpnt.rom" merge="normpnt.rom" size="128" crc="e7f2a005" sha1="c27b4a364a24daeee6e99fd286753fd6216362b4" region="normpoint" offset="0"/>
+                <rom name="normslp.rom" merge="normslp.rom" size="128" crc="4f2ae525" sha1="eab43f8cc52c8551d9cff6fced18ef80eaba6f05" region="normslope" offset="0"/>
 ```
 
 Anyway, that should be it. Redump also keeps track of some audio CDs and video DVDs but I definitely draw the line there.... or do I? I could see a generic optical disc image handler happening so I can finally put IsoBuster to rest (well, not for dumping discs, but there'll be a better thing for that one day)
