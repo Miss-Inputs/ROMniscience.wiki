@@ -9,6 +9,10 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - ZX Spectrum: See TODO comments  
 
+### Stuff that isn't even a stub handler but I figured out I can make a thing:
+- SNES CD: https://problemkaputt.de/fullsnes.htm#snescartcdromcdrombootsectorandvolumedescriptor (note that only homebrew exists)
+
+
 ### Extra file formats
 - Gamecube .dol files, not that they'd have much info by themselves
 - PSX executables (recognized by file(1))  
@@ -43,7 +47,6 @@ Bold: In No-Intro or Redump
 
 Italic: Popular enough to be listed on Retropie's wiki, which I don't care about directly, but it means that most people think the system is interesting enough
 
-
 - Acorn RISC OS (weirdly named executables - questionable if this is in scope)
 - Acorn various 8-bit (not even sure where this folder comes from... is the Electron not an 8-bit Acorn system? Well, there would be Atom too I guess; anyway, it has .rom files which is interesting I suppose)
 - Adobe Flash (okay now I'm just getting carried away, please stop me)
@@ -66,13 +69,16 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - N-Gage: Well, they're folders instead of regular files, so... hmm. How would you deal with that?
 - Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
 - Partner 01.01: Need to separate this from 86-RK
-- PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet)
+- PC Booter: Hmm... do I just make this part of a PC handler? Hmm... hmmmmm....
+- PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet, because I don't have a real PS3)
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
 - Sega SC-3000 (might just add to SG-1000 stub), which would also include Othello Multivision I guess
-- SNES CD (No use worrying about TOSEC/Redump/etc here, since it never made it to retail and only homebrew exists; don't think it uses a particular filesystem)
+- Squale: First I just need to find out what exactly a Squale is
+- Thomson: Need to see if I should split M series and T series from existing Thomson.cs
 - TI-83/TI-84+/whatever things: Need to figure out which has what kind of software and which is compatible with what; TOSEC lists TI-73, TI-80, TI-81, TI-82, TI-83, TI-85, TI-86, TI-89, and TI-92
-- **Wii U** (haven't dumped any discs yet because I keep forgetting to buy a sizable SD card, but digital games have interesting stuff inside, I'll leave it until I have some disc dumps and then I'll start playing around with some shit because I know there are headers in there and DAMN are there headers there's so much for me to play around with)
+- TI-99/4A: There's a bit of confusion (well, I'm personally confused) with the cartridge format, so I'll figure that out first
+- **Wii U** (haven't dumped any discs yet because I can't afford a sizable SD card, but digital games have interesting stuff inside, I'll leave it until I have some disc dumps and then I'll start playing around with some shit because I know there are headers in there and DAMN are there headers there's so much for me to play around with)
 
 ### Stuff I don't have
 
@@ -87,7 +93,6 @@ Cartridge based:
   - Benesse Pocket Challenge W
   - Commodore CBM II/B128/B500 stuff (not sure _exactly_ what stuff is called)
   - digiBlast
-  - _Dragon 32/64_ (also had floppies and tapes; might actually be compatible with CoCo carts too but still had its own? all that stuff in MAME)
   - Fidelity Elite Avant Garde / Elite AS Challenger / Elegance Chess Challenger (in MAME with software); chess-oriented
   - Goldstar FC-100 (not a MSX1 computer but shows up on MSX sites anyway, more similar to the PC-6001 but not that either)
   - Hanimex Pencil II
@@ -99,7 +104,7 @@ Cartridge based:
   - Rowtron Television Computer System
   - Speak & Spell (in MAME with... software)
   - _Tandy Colour Computer_ (or CoCo, if you prefer), of course had disks too; both softwares in MAME
-  - Thomson MO5 (computer with carts, in MAME)
+  - Thomson MO5 (computer with carts, in MAME, although also had disks)
   - Thomson Prodest PC 128 (computer with carts in MAME)
   - TI Language Tutor (in MAME with software)
   - Tomy Prin-C
