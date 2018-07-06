@@ -73,7 +73,6 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet, because I don't have a real PS3)
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
-- Sega SC-3000 (might just add to SG-1000 stub), which would also include Othello Multivision I guess
 - Squale: First I just need to find out what exactly a Squale is
 - Thomson: Need to see if I should split M series and T series from existing Thomson.cs
 - TI-83/TI-84+/whatever things: Need to figure out which has what kind of software and which is compatible with what; TOSEC lists TI-73, TI-80, TI-81, TI-82, TI-83, TI-85, TI-86, TI-89, and TI-92
