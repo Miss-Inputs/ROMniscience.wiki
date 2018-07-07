@@ -8,6 +8,7 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Intellivision: Most definitely has a thing for the BIOS to read and display a title and copyright and whatnot, although some games skip this and display their own copyright screen because they're smartarses; just need to find the right documentation
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - MSX, MSX2: Konami carts at least have a product code in the header, seemingly (file can read it)  
+- PC Engine CD: https://emu-docs.org/PC%20Engine/pce_doc/pce_cdrom.html
 - Tiger Game.com (a bit dubious... half the ROMs have what appears to be a magic string and an internal name near the start, some of them don't and have quite a lot of 0s instead; the BIOS doesn't show anything when you insert the cartridge before launching the game or anything like that)
 - ZX Spectrum: See TODO comments  
 
@@ -22,13 +23,17 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 ### Filesystems that can be read once I do filesystems
 - 3DO (custom FS)
 - 3DS (custom FS, but is it well-known and documented?)
+- Amiga (unknown, but disks would probably have a filesystem, CDs for CDTV and CD32 almost certainly do)
+- Atari 8-bit (floppy disks should have a filesystem of some kind)
 - Bandai Pippin (HFS+; don't think it has the "Where have all my files gone?" HFS partition that Mac HFS+ disks have)
 - CD-i (custom FS, known to be similar to ISO9660)
 - Commodore 64 (tapes and disks should have a nice flat filesystem with no subdirectories, could be an easy starting point)
-- Dreamcast (custom FS I think)
+- Dreamcast (ISO9660)
 - e-Reader (well, sort of; could get the compressed VDF whatsitcalled files and call that a filesystem)
-- Gamecube (custom FS, clunky code already exists in Gamecube.cs to get the banner)
+- Jaguar (custom filesystem by the sounds of it)
 - Mega/Sega CD (ISO9660)
+- Neo Geo CD (ISO9660, by the looks of it? See https://wiki.neogeodev.org/index.php?title=Game_CD_structure for what you can do here)
+- PC Engine CD: The bootleg Games Express games have ISO9660, and only those; seems the standard CDs don't have a defined filesystem at all
 - PS1 (ISO9660, need this to get at the executable which has all the juicy info)
 - PS2 (UDF? Something that normal PCs can read)
 - PSP (ISO9660 I guess, need this to get EBOOT inside non-homebrew stuff)
