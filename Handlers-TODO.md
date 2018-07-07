@@ -13,8 +13,7 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - ZX Spectrum: See TODO comments  
 
 ### Stuff that isn't even a stub handler but I figured out I can make a thing:
-- SNES CD: https://problemkaputt.de/fullsnes.htm#snescartcdromcdrombootsectorandvolumedescriptor (note that only homebrew exists)
-
+- SNES CD: https://problemkaputt.de/fullsnes.htm#snescartcdromcdrombootsectorandvolumedescriptor (note that only homebrew exists, and by that I mean... precisely two discs exist, and they have exactly the same information, so there's not much point)
 
 ### Extra file formats
 - Gamecube .dol files, not that they'd have much info by themselves
