@@ -3,6 +3,8 @@ This is all the stuff I can think of that possibly could be written into a handl
 Stuff that's in ROMniscience as a stub handler, but I think can be much more than that:
 - Atari Lynx (there is a .lnx format which contains additional metadata that apparently emulators need, but I can't really find much documentation other than a command line tool that adds the header); recognized by file(1) but nothing except the RAM start
 - Cybiko Classic https://web.archive.org/web/20010701031957/http://groups.yahoo.com:80/group/CybikoDev/files/Pazera/app.txt 
+- Gamate: Has "BIT CORPORATION" copyright at the beginning, even for games that aren't made by Bit Corporation. It's quite possibly something that the BIOS checks to boot the game
+- GameKing, GameKing 3: Has a "GZ Daidaixing Tec.Electronics Co.,ltd" at the beginning (after some random bytes which are all the same and might be Shift-JIS or similar that I just can't see with the crappy hex editor I'm using). May also be a thing
 - Intellivision: Most definitely has a thing for the BIOS to read and display a title and copyright and whatnot, although some games skip this and display their own copyright screen because they're smartarses; just need to find the right documentation
 - Leapster Learning Game System (looking at the ROMs in a hex editor, there's definitely some stuff in there, but it's not at the same offset with different ROMs and so I don't know what's going on there; anyway, since nobody cares about children's edutainment consoles except me, there's not much info out there)
 - MSX, MSX2: Konami carts at least have a product code in the header, seemingly (file can read it)  
