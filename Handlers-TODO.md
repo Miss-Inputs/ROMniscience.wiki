@@ -75,7 +75,6 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - N-Gage: Well, they're folders instead of regular files, so... hmm. How would you deal with that?
 - Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
 - Partner 01.01: Need to separate this from 86-RK
-- PC Booter: Hmm... do I just make this part of a PC handler? Hmm... hmmmmm....
 - PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet, because I don't have a real PS3)
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
@@ -108,8 +107,6 @@ Cartridge based:
   - Pixter
   - Rowtron Television Computer System
   - Speak & Spell (in MAME with... software)
-  - _Tandy Colour Computer_ (or CoCo, if you prefer), of course had disks too; both softwares in MAME
-  - Thomson MO5 (computer with carts, in MAME, although also had disks)
   - Thomson Prodest PC 128 (computer with carts in MAME)
   - TI Language Tutor (in MAME with software)
   - Tomy Prin-C
