@@ -58,7 +58,6 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - Adobe Flash (okay now I'm just getting carried away, please stop me)
 - Android (.apk which SharpCompress probably won't open automatically but perhaps we don't want it to, just leverage its capabilities to poke inside), may be out of scope
 - APF Imagination Machine: Should be same sorta deal as APF-MP1000 in theory? But it has more media formats available than just cartridges
-- Apogey BK01: Need to separate this from 86-RK
 - BBC Bridge Companion: MAME software list has split files, and yet the -cart slot takes a single .bin image, so I'll have to figure out what's going on here and perhaps how to handle this
 - C64DTV: Look more into C64 .prg and .d64 files first, and then we can figure out if these work the same way, or they're a weird different thing (probably the former, but I'll need to know in what way they're different etc)
 - Commodore 128 ^ 
@@ -71,10 +70,8 @@ Italic: Popular enough to be listed on Retropie's wiki, which I don't care about
 - J2ME (well, they're jar files, and would be similar to Android .apks in whether or not they belong here... questionable for inclusion)
 - _**Mac**_ (CD images and perhaps raw floppy images, applications wouldn't really work being by themselves unless the user runs this on Mac OS X. Maybe out of scope, but not much different from a technical perspective than Bandai Pippin if you think about it)
 - _MAME romsets_ (would need to process this specially, since we don't want to look inside the zips, we just want to get the filenames without extensions of things that are there, and we'd also need to give the user a way to give a path to the MAME executable; however, it is possible we could detect if a ROM is a certain arcade system that has a specific ROM format we can read from - I suspect Naomi stuff will be readable if we get Dreamcast working)
-- Mikrosha: Need to separate this from 86-RK
 - N-Gage: Well, they're folders instead of regular files, so... hmm. How would you deal with that?
 - Nichibutsu My Vision (cartridges) - It's a console so definitely in scope and whatnot, it's just that to implement it I would need to redo the way in which I use file extensions, because it doesn't have any, and in fact MAME's software list just has it as kinda... romsets? Oof, that could be tricky, actually...
-- Partner 01.01: Need to separate this from 86-RK
 - PS3 (just have .pkg homebrew at the moment, dumping the one PS3 disc I have (the PlayTV disc) would require a real PS3 from what I can gather, so I won't do this yet, because I don't have a real PS3)
 - _Quake_ (see Doom for thoughts)
 - _ScummVM_ (bit ehhhh about including this, since it's really files from other systems)
@@ -120,6 +117,11 @@ Disk based:
   - Apple III
   - Applied Technology MicroBee
   - MSX Turbo-R
+
+Tape (bleh):
+  - UT-88 (Radio 86-RK clone)
+  - Mikro-80 (Radio 86-RK clone)
+  - Specialist (Radio 86-RK clone)
 
 I mean, there are a whole ton of computers listed in TOSEC or emulated in MAME that I don't even know are computers or what their deal is, so that list could be infinite
 
