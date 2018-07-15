@@ -43,6 +43,47 @@ Stuff that's in ROMniscience as a stub handler, but I think can be much more tha
 - Xbox (custom FS, though it should be documented I think, and then we can see the executable)
 - ZAPiT GameWave (UDF I think)
 
+### Computers that might have simple filesystems on floppies/tapes but might not
+- Acorn Electron
+- Coleco Adam
+- Amiga
+- Amstrad CPC
+- APF Imagination Machine
+- Apogey BK01 / Mikrosha / Orion-128 / Partner 01.01 / Radio 86-RK
+- Apple II
+- Apple IIgs
+- Apple Lisa
+- Atari ST
+- BBC Micro
+- Commodore PET
+- FM-7
+- Galaksija
+- Amstrad CPC+ / GX4000
+- Laser 200
+- Luxor ABC80
+- Mattel Aquarius
+- MSX
+- MSX2
+- Oric
+- PC-6001
+- PC-88
+- PC-98
+- Sam Coupe
+- Sharp MZ
+- Sharp X1
+- Sharp X68000
+- Sega SC-3000 / SF-7000
+- Sord M5
+- SVI-318 / SVI-328
+- Tandy Coco
+- PV-2000
+- Thomson
+- TRS-80
+- Commodore VIC-20
+- ZX-81
+- ZX Spectrum
+
+
 And then I'll make a generic CD handler that just looks for any filesystems it can find (particularly ISO9660/Joliet/HFS/HFS+/UDF), and that'll take care of all the PC discs I have lying around (is autodetection a better way to do things in general? Should I screw extensions entirely unless I have to use them?). If I do make a Windows or DOS or Mac etc handler it'll be for the executable formats instead, and.... hmm.... gonna go back to contemplating if I want to do that or not
 
 ### Stuff I do have lying around and maybe could add
