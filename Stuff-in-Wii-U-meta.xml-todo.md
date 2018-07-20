@@ -33,26 +33,6 @@ Note that BOSS is something to do with StreetPass on 3DS I think, and "DRC" has 
   <direct_boot type="unsignedInt" length="4">0</direct_boot>
 ```
 
-Ratings! Crap, how am I gonna refactor NintendoCommon.parseRatings and whatnot to deal with this
-```
-  <pc_cero type="unsignedInt" length="4">128</pc_cero>
-  <pc_esrb type="unsignedInt" length="4">128</pc_esrb>
-  <pc_bbfc type="unsignedInt" length="4">192</pc_bbfc>
-  <pc_usk type="unsignedInt" length="4">6</pc_usk>
-  <pc_pegi_gen type="unsignedInt" length="4">7</pc_pegi_gen>
-  <pc_pegi_fin type="unsignedInt" length="4">192</pc_pegi_fin>
-  <pc_pegi_prt type="unsignedInt" length="4">6</pc_pegi_prt>
-  <pc_pegi_bbfc type="unsignedInt" length="4">7</pc_pegi_bbfc>
-  <pc_cob type="unsignedInt" length="4">0</pc_cob>
-  <pc_grb type="unsignedInt" length="4">128</pc_grb>
-  <pc_cgsrr type="unsignedInt" length="4">128</pc_cgsrr>
-  <pc_oflc type="unsignedInt" length="4">0</pc_oflc>
-  <pc_reserved0 type="unsignedInt" length="4">192</pc_reserved0>
-  <pc_reserved1 type="unsignedInt" length="4">192</pc_reserved1>
-  <pc_reserved2 type="unsignedInt" length="4">192</pc_reserved2>
-  <pc_reserved3 type="unsignedInt" length="4">192</pc_reserved3>
-```
-
 Device flags? Cool! Maybe it's like "does it use this device".. wait, why would Donkey Kong 64 use the network?
 ```
   <ext_dev_nunchaku type="unsignedInt" length="4">0</ext_dev_nunchaku>
