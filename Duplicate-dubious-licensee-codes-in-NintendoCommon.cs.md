@@ -21,7 +21,9 @@ For this reason, we should be exact here with what the company is called on the 
 - Banpresto
   - 39
     - Monkey Puncher (Europe) (SGB Enhanced) (GB Compatible) (GBC)
+      - Event Horizon Software... there was an Event Horizon Software who changed their name long before this game was released in 2000 so this might be a different one, or perhaps the brand name was sold to someone else. Published by Taito in Japan.
     - QIX Adventure (Europe) (GBC)
+      - Event Horizon Software again, also published by Taito in Japan.
   - D9 
     - Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced) (GBC)
     - Puyo Puyo (Japan) (Rev A) (SGB Enhanced) (GB)
