@@ -23,8 +23,8 @@ B: Seems to be Brazil
 - Common: Brazil
   - FIFA - A Caminho Da Copa 98 (Brazil) (En,Fr,De,Es,It,Sv) (SNES) (A8FB)
 
-G (only seen in homebrew):
-- DS: Seemingly N/A
+G (probably Greece):
+- DS: Drawn to Life - SpongeBob SquarePants Edition (Greece) (En,El) (CDLG)
 - N64: Gateway NTSC (but does it really? That hasn't even been dumped)
 - Common: Undefined
 
