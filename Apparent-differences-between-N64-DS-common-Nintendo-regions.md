@@ -14,6 +14,7 @@ A: Maybe worldwide although this is troubling as the one N64 game with this isn'
   - News Channel (World) (WiiWare) (HAGA)
   - Wii U Menu (World) (WiiWare) (HCVA)
   - Wario Land 3 (World) (En,Ja) (GBC) (AW8A)
+  - Hamtaro - Ham-Ham Games (Japan, USA) (En,Ja) (GBA) (B85A)
 
 B: Seems to be Brazil
 - DS: Seemingly N/A, there were no Brazil exclusive DS releases that I know of
