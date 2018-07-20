@@ -158,11 +158,6 @@ Official games, but I want to confirm by seeing if more titles use them:
 - ZZ
   - Wii U Menu (in Wii U's Wii mode)  (just garbage I guess?)
 
-- 0167
-  - Freedom Planet (Wii U) (GalaxyTrail) Whoa! 4 characters? The rest of Wii U digital titles seem to have 00XX where XX is a product code as normal (and 67 is already taken by Ocean), does 01XX indicate Nindies or something?
-- 010P
-  - Runbow (Wii U) (13AM Games)
-  
 Darkrai Distribution cart and Surfing Pikachu Distribution cart have KX, but as they're  
 not supposed to be released, I think that doesn't count. Or it could mean  
 Game Freak themselves, but it's interesting because every other Pokemon DS distro cart has Nintendo as the maker  
