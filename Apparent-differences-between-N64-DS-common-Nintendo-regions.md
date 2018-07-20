@@ -35,9 +35,10 @@ L: Most likely Canada
 - N64: Gateway PAL (hmmm)
 - Common: Undefined (there are some Canadian Wii releases that might have L here)
 
-M: (only seen in homebrew/hacks, though possibly Sweden)
+M: Probably Swed
 - DS: Sweden
-  - If this is true, there are some "Josefin Skolhjaelp" released in Sweden which would have this, as well as a Swedish release of Madagascar 2
+  - Josefin Skolhjaelp - Svenska - Kaos i Kommakoeping (Sweden) (BP8M)
+  - Madagascar 2 (Sweden) (CMGM)
 - N64: Undefined
 - Common: Undefined
   - There is a Swedish release of Madagascar for Wii and Shrek 2 for GameCube, if this is indeed Sweden
