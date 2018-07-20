@@ -16,6 +16,7 @@ X:
 - 40 Winks (Europe) (En,Es,It) (Proto) (N64)
 - Atlantis - The Lost Empire (Europe) (En,Es,It) (GBC)
 - Stuart Little - The Journey Home (Europe) (Fr,De) (GBC) (the other version is USA, Europe with just English text and has E country code)
+- Josefiina Alkupolku - Englannin Kieli - Mysteeri Lontoossa (Finland) (DS)
 
 Y:  (seems to be non-UK Europe? Some games have English text, but maybe that's just because they felt like it)
 - Miffy's World (Europe) (En,Fr,Es,Nl,Pt) (DS)
