@@ -41,7 +41,8 @@ Probably means SNES VC like on Wii
 - Affordable Space Adventures
 - Freedom Planet
 - Mini Mario & Friends Amiibo Challenge
-Probably just means "game" like on GBA/DS/etc, doesn't look like they're splitting it up into physical releases vs. digital-only titles
+Probably just means "game" like on GBA/DS/etc, doesn't look like they're splitting it up into physical releases vs. digital-only titles  
+Smash 4 and Splatoon have this on the cover, I just haven't been able to dump them properly (only the former but without the meta.xml)
 
 ## B
 - Swords & Soldiers II
@@ -70,3 +71,41 @@ S is "Wii game (newer)" on Wii but that's most definitely inapplicable here
 - NES Remix 2
 - uPlay
 Well, they're all downloadable titles, but... hmm
+
+# Categories (the x in WUP-x-YYYY)
+
+## N
+- Virtual Console stuff
+- Wii U Chat
+- Parental Controls
+- Netflix
+- Crunchyroll
+- YouTube
+- Health & Safety Information
+- Daily Log
+This is "Digital" on 3DS and may be here too
+
+## T
+- Pokken Tournament Demo
+- The Wonderful 101 Demo
+Yeah this is Trials alright
+
+## U
+- Swords & Soldiers II
+- Shantae and the Pirate's Curse
+- Wii Sports Club
+- uPlay
+- Freedom Planet
+Definitely not "Update" like on 3DS
+
+## P
+- Amiibo Touch & Play thingy
+- Art Academy: Sketchpad
+- NES Remix
+- Mini Mario & Friends Amiibo Challenge
+- Runbow
+- Affordable Space Adventures
+- Wii U Panorama View Trailer
+- Lost Reavers Notice
+- NES Remix 2
+Hmm... on 3DS it's "cartridge" but I don't think this is "disc"
