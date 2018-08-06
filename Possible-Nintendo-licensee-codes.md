@@ -1,6 +1,8 @@
 Official games, but I want to confirm by seeing if more titles use them:  
 - 05:
   - Choujikuu Yousai Macross - Scrambled Valkyrie (Japan) (En) (SNES): Zamuse
+- 15
+  - Bastard!! - Ankoku no Hakaishin (Japan) [T-En by DeJap v1.0]
 - 1P 
   - Chee-Chai Alien (GBC, JP): Creatures  
 - 21: See duplicates page for Sunsoft
