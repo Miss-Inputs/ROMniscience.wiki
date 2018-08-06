@@ -1,6 +1,8 @@
 Official games, but I want to confirm by seeing if more titles use them:  
 - 05:
   - Choujikuu Yousai Macross - Scrambled Valkyrie (Japan) (En) (SNES): Zamuse
+- 0E:
+  - Kunio-kun no Dodge Ball Da yo Zenin Shuugou! (Japan) [T-En by Azelistic v1.0] (SNES)
 - 15
   - Bastard!! - Ankoku no Hakaishin (Japan) [T-En by DeJap v1.0]
 - 1P 
@@ -21,8 +23,6 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Yar's Revenge (USA, Europe) (GBC) (Telegames)
 - 5V
   - Cookie & Cream demo (USA) (DS) (FromSoftware I guess?)  
-- 62
-  - SimAnt (SNES USA) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
 - 65 
   - X USA prototype Dev: Nintendo & Argonaut / Pub: Nintendo for Japanese release 
   - and there's this DSi Demonstration thing inside my 3DS what the fuck is this it has the SDK logo is this some kind of unused thing and it has 65 as the thing aaaa  
@@ -52,9 +52,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - AG
   - Ballz 3D (SNES JP sample) dev: PF Magic pub: Media Rings (Accolade originally)  
 - BH
-  - Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  
-- C7
-  - Reflect World (FDS) (East Cube)  
+  - Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)    
 - CL
   - Oekaki Logic (Japan) (NP) (SNES) (Sekaibunka Publishing)  
 - CU
