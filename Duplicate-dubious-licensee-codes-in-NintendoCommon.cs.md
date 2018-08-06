@@ -60,7 +60,7 @@ For this reason, we should be exact here with what the company is called on the 
 - Konami
   - A4
   - 34
-    - Unseen so far. Ultra Games subsiduary is already known
+    - Unseen so far. Ultra Games subsidiary is already known
 - Malibu
   - 44
   - 4D
@@ -80,11 +80,12 @@ For this reason, we should be exact here with what the company is called on the 
     - Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (FDS)
     - Yadamon - Wonderland Dreams (Japan) (SNES)
   - 86 (without the word "Intermedia", which maybe matters)
-    - Madou Monogatari - Hanamaru Daiyouchienji (Japan) (SNES)
+    - Madou Monogatari - Hanamaru Daiyouchienji (Japan) [T-En by Aeon Genesis] (SNES)
 - Varie
   - E3
   - 95
     - Shin Nihon Pro Wrestling - Toukon Sanjuushi (Japan) (GB)
+    - Undercover Cops (Japan) (SNES)
 - Virgin
   - 61
     - 3D Pocket Pool (Europe) (En,Fr,De,Es,It,Nl) (GBC)
@@ -126,7 +127,11 @@ For this reason, we should be exact here with what the company is called on the 
     - Dora the Explorer Double Pack (USA) (GBA)
     - Duke Nukem Advance (USA) (GBA)
     - Family Feud (USA) (SNES)
-    - Wheel of Fortune - Deluxe Edition (USA) (SNES)
+    - Wheel of Fortune (USA) (SNES) (also deluxe dition)
+    - 2 in 1 Dora the Explorer Double Pack (Beta) (GBA)
+    - Ayrton Senna Racing (Nigel Mansell's Racing Hack) (SNES)
+    - Diablo (USA) (Proto) (GBC)
+    - Carnival Games (USA) (Demo) (Kiosk) (DS)
   - 7S (presumably)
     - Max Payne (USA) (GBA)
   - 9G (presumably)
@@ -186,5 +191,3 @@ Other weirdness
 - Sculptured Software (73)
     - Monopoly (USA) (SNES)
     - Clue (USA) (SNES)
-- Viacom/Infogrames (30)
-    - Unseen so far
