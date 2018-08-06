@@ -1,4 +1,6 @@
 Official games, but I want to confirm by seeing if more titles use them:  
+- 05:
+  - Choujikuu Yousai Macross - Scrambled Valkyrie (Japan) (En) (SNES): Zamuse
 - 1P 
   - Chee-Chai Alien (GBC, JP): Creatures  
 - 21: See duplicates page for Sunsoft
@@ -6,16 +8,17 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
 - 40
   - Super Turrican (SNES USA): Seika, was Tonkinhouse in Japan  
+  - Umizuri Meijin - Suzuki Hen (Japan) (Beta) (SNES)
 - 4G:
   - Star Trek: Deep Space Nine - Crossroads of Time (SNES USA)
 - 4J:
   - The Pagemaster (SNES USA)
 - 4X:
-  - Duke Nukem (GBC) (GT Interactive)
+  - Duke Nukem (USA) (GBC) (GT Interactive)
 - 5M
-  - Yar's Revenge (GBC) (Telegames)
+  - Yar's Revenge (USA, Europe) (GBC) (Telegames)
 - 5V
-  - Cookie & Cream demo (DS) (FromSoftware I guess?)  
+  - Cookie & Cream demo (USA) (DS) (FromSoftware I guess?)  
 - 62
   - SimAnt (SNES USA) Maxis, but this was the only game where they published their own game (albeit they didn't develop the SNES version, Imagineer did from what I can tell), so... hmm...  
 - 65 
@@ -24,21 +27,23 @@ Official games, but I want to confirm by seeing if more titles use them:
 - 6K 
   - Monster Rancher proto (DS) Dev: Cing / Pub: would have been Tecmo or UFO Interactive  
 - 6M
-  - Gottlieb Pinball Classics (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
+  - Gottlieb Pinball Classics (Europe) (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
 - 6P
-  - Fix & Foxi Episode 1 (GBC): Ravensburger Interactive
+  - Fix & Foxi Episode 1 (Europe) (GBC): Ravensburger Interactive
 - 6Q: See duplicates page for Classified Games
 - 6R
-  - Extreme Sports with the Berenstain Bears (GBC): Sound Source
+  - Extreme Sports with the Berenstain Bears (USA, Europe) (GBC): Sound Source
 - 6X: Probably Wanadoo
   - Gremlins: Stripe vs. Gizmo beta (GBA) (final game: DreamCatcher Interactive in USA, Wanadoo in EU)
   - Kirikou (GBC)  dev: Planet Interactive pub: Wanadoo
 - 7J: See duplicates page for Zoo
 - 7S: See duplicates page for Take-Two Entertainment
 - 85
-  - Mr. Bloopy Saves the World (SNES proto) (dev: Compedia and Rare)  
+  - Mr. Bloopy - Saves the World (USA) (Proto) (1994-06-22 Levels-B) (SNES) (dev: Compedia and Rare)  
+- 8H
+  - Umihara Kawase (Japan) (SNES)
 - 8M
-  - Densha de Go! 2 (GBC) Dev: ITL / Pub: CyberFront  
+  - Densha de Go! 2 (Japan) (GBC) Dev: ITL / Pub: CyberFront  
 - 9G: See duplicates page for Take-Two Interactive
 - 9Z
   - Crunchyroll (WiiWare, Wii U)  
@@ -49,11 +54,11 @@ Official games, but I want to confirm by seeing if more titles use them:
 - C7
   - Reflect World (FDS) (East Cube)  
 - CL
-  - Oekaki Logic (SNES) (Sekaibunka Publishing)  
+  - Oekaki Logic (Japan) (NP) (SNES) (Sekaibunka Publishing)  
 - CU
-  - Senran Kagura Burst (3DS) (Marvelous AQ)  
+  - Senran Kagura Burst (Europe) (3DS) (Marvelous AQ)  
 - DK
-  - Initial D Gaiden (GB) MTO / Kodansha?  
+  - Initial D Gaiden (Japan) (GB) MTO / Kodansha?  
 - DM
   - Kyojin no Doshin (Japan) (Demo) (Kiosk) [b] (64DD)
   - Kyojin no Doshin - Kaihou Sensen Chibikko Chikko Daishuugou (Japan) (64DD)
@@ -62,66 +67,66 @@ Official games, but I want to confirm by seeing if more titles use them:
 - EL
   - ANA Original: Gotouchi Kentei DS (dev: Studio Zan pub: originally Spike, this version is some All Nippon Airways promo)  
 - F1
-  - Rap Jam Volume 1 (SNES) (Motown Games)
+  - Rap Jam Volume 1 (USA) (SNES) (Motown Games)
 - F9 
-  - Spectre (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
+  - Spectre (USA) (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
 - FE
   - Math Blaster Episode 1 (SNES USA)
 - FG 
-  - Bomberman Selection (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
+  - Bomberman Selection (Korea) (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 - G0
   - Monster Finder (albeit a bad dump) aka Foto Showdown outside JP (DSi) Alpha Unit  
 - GN
-  - Cartoon Network Punch Time Explosion (Wii) except only the PAL version, the USA one has Crave Entertainment (OG International)  
+  - Cartoon Network Punch Time Explosion XL (Europe) (Wii), the USA one has Crave Entertainment (OG International)  
 - GT 
-  - Picture Perfect Hair Salon (DSi) 505 Games  
+  - Picture Perfect Hair Salon (USA) (DSi) 505 Games  
 - GX
   - C64 Wii VC games (the USA ones at least)  
 - GY
-  - Code Lyoko (DS) (The Game Factory)  
+  - Code Lyoko (USA) (DS) (The Game Factory)  
 - H4: See duplicates page for SNK
 - HC 
-  - Jam Sessions demo (DS) Dev: Plato / Pub: Ubisoft  
+  - Jam Sessions demo (USA) (DS) Dev: Plato / Pub: Ubisoft  
 - HL
-  - LostWinds (WiiWare) (Frontier Developments)  
+  - LostWinds (USA) (WiiWare) (Frontier Developments)  
 - HN
-  - VIP Casino Blackjack (WiiWare) (High Voltage)  
+  - VIP Casino Blackjack (USA) (WiiWare) (High Voltage)  
 - J8
-  - Metal Slug X (Neo Geo Wii VC) (SNK originally)
-  - Space Manbow (MSX Wii VC)
+  - Metal Slug X (USA) (Neo Geo Wii VC) (SNK originally)
+  - Space Manbow (Japan) (MSX Wii VC)
   - Yie-Gah Koutei no Gyakushuu - Yie Ar Kung-Fu 2 (Japan) (MSX Wii VC)
-  - Neutopia (TG-16 Wii U VC)
+  - Neutopia (TG-16 Wii U VC, purchased in PAL but seems to be USA version)
 - J9
   - Korg DS-10 Synthesizer (Japan) (En) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer (Japan) (NDSi Enhanced) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer Limited Edition (Japan) (En,Ja) (NDSi Enhanced) (DS) (AQ Interactive)
 - JT See duplicates page for Zoo
 - JY
-  - Bruiser and Scratch (WiiWare) (Steel Penny)  
+  - Bruiser and Scratch (USA) (WiiWare) (Steel Penny)  
 - K0 
   - DSVision Starter Kit (DS) (am3 Inc, DSVision itself is just Nintendo)
   - Tsuji Gakuen Tsuji Cooking Kanshuu - Koharu no DS Uchigohan. - Shokuji Balance Guide Tsuki (Comolink)
 - LR
   - Doctor Who: Evacuation Earth (DS) dev: Asylum Entertainment pub: Koch Media in Europe (which is my cart's region), US version by Sunsoft  
 - MN
-  - Paard & Pony - Paard in Galop (GBA) (Mindscape I think? But they are already 5A)  
+  - Paard & Pony - Paard in Galop (Netherlands) (GBA) (Mindscape I think? But they are already 5A)  
 - MV
   - Contact beta (DS): Dev: Grasshopper Manufacture / Pub: Marvelous (JP), Atlus (US), Rising Star Games (PAL)
   - Beer Belly Bill (GBA homebrew), but that doesn't really count
 - NJ
   - System Flaw (DSi, Europe): Enjoy Gaming  
 - NK 
-  - Cocoto: Kart Racer beta (DS): Dev: Neko Entertainment / Pub: BigBen Interactive (EU), Conspiracy Games (US), Kemco (JP)  
+  - Cocoto: Kart Racer beta (Europe) (DS): Dev: Neko Entertainment / Pub: BigBen Interactive (EU), Conspiracy Games (US), Kemco (JP)  
 - NR
   - Giana Sisters DS (USA) (Destineer)  
 - PQ 
-  - Peggle: Dual Shot (DS): Popcap Games  
+  - Peggle: Dual Shot (USA) (DS): Popcap Games  
 - PV
   - Miffy's World (DS, both European releases) (I can't find any info on the DS version but WiiWare is published by PAN Vision AB)
 - Q7
-  - MapleStory DS (dev: Nexon / pub: Nexon, Nintendo of Korea)  
+  - MapleStory DS (Korea) (dev: Nexon / pub: Nexon, Nintendo of Korea)  
 - QH
-  - Intellivision Lives (was this DS or GameCube?) Virtual Play Games
+  - Intellivision Lives! (USA) (DS) Virtual Play Games
 - RB
   - Korg M01 Music Workstation (Japan) (DS) (Detune)  
 - RG
@@ -133,7 +138,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - T2
   - Major League Baseball 2K6 beta (GameCube), dev: Visual Concepts / pub: 2K Sports  
 - TR
-  - Tetris Party (WiiWare) (Tetris Online for USA/Europe version)  
+  - Tetris Party (USA) (WiiWare): Tetris Online  
 - WB
   - YouTube (WiiWare, Wii U) So likely Google, but I guess who else is involved in putting YouTube on the Wii/Wii U (other than Nintendo) and what else has Google developed for a Nintendo platform (absolutely nothing)? Gonna need to hack my New 3DS one day so I can dump the YouTube app there I guess  
 - WD
@@ -206,6 +211,3 @@ VB: Sample Soft for VUE Programming (Virtual Boy homebrew)
 WK: Datel Wii Freeloader  
 XX: 2048 (GBC homebrew), Hang Time Basketball (GBC bootleg, Datel), The Matrix (Virtual Boy homebrew), Lights Out (DS homebrew)  
 ZZ: mooneye-gb test ROMs  
-
-Carmageddon (GBC, Germany and also USA/Europe) and Super SWIV (SNES, Europe) come up as "sci/The Sales Curve" which seems like it's formatted wrong, should check that
-Monkey Puncher and Qix Adventure (GBC, both Europe) are both Banpresto (39) which seems dubious
