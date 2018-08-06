@@ -5,8 +5,6 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Kunio-kun no Dodge Ball Da yo Zenin Shuugou! (Japan) [T-En by Azelistic v1.0] (SNES)
 - 15
   - Bastard!! - Ankoku no Hakaishin (Japan) [T-En by DeJap v1.0]
-- 1P 
-  - Chee-Chai Alien (GBC, JP): Creatures  
 - 21: See duplicates page for Sunsoft
 - 3B
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
@@ -28,8 +26,6 @@ Official games, but I want to confirm by seeing if more titles use them:
   - and there's this DSi Demonstration thing inside my 3DS what the fuck is this it has the SDK logo is this some kind of unused thing and it has 65 as the thing aaaa  
 - 6K 
   - Monster Rancher proto (DS) Dev: Cing / Pub: would have been Tecmo or UFO Interactive  
-- 6M
-  - Gottlieb Pinball Classics (Europe) (Wii) System 3, in Murica they call it "Pinball Hall of Fame: The Gottlieb Collection" and it's published by Crave  
 - 6P
   - Fix & Foxi Episode 1 (Europe) (GBC): Ravensburger Interactive
 - 6Q: See duplicates page for Classified Games
