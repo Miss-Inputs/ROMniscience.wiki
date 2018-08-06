@@ -2,18 +2,6 @@ Basically these all might be wrong, or they might actually be the same company b
 
 For this reason, we should be exact here with what the company is called on the box and what region it's in and even what year (so we can figure out things where mergers or renames etc are involved)
 
-- Acclaim
-  - 51
-    - Stuff and things... this is certainly Acclaim, there's just a lot here
-  - B0
-    - Unseen so far
-- Angel
-  - CF
-    - Bishoujo Senshi Sailor Moon - Another Story (Japan) (SNES)
-    - Bishoujo Senshi Sailor Moon (Japan) (SNES)
-    - Bishoujo Senshi Sailor Moon S - Jougai Rantou! Shuyaku Soudatsusen (Japan) (SNES)
-    - Bishoujo Senshi Sailor Moon SuperS - Zenin Sanka!! Shuyaku Soudatsusen (Japan) (SNES)
-    - Sailormoon (France) (SNES)
 - Banpresto
   - D9 
     - Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced) (GBC)
@@ -60,7 +48,8 @@ For this reason, we should be exact here with what the company is called on the 
 - Konami
   - A4
   - 34
-    - Unseen so far. Ultra Games subsidiary is already known
+    - Unseen so far
+  - CA: Ultra Games, but then that might be wrong
 - Malibu
   - 44
   - 4D
@@ -86,13 +75,6 @@ For this reason, we should be exact here with what the company is called on the 
   - 95
     - Shin Nihon Pro Wrestling - Toukon Sanjuushi (Japan) (GB)
     - Undercover Cops (Japan) (SNES)
-- Virgin
-  - 61
-    - 3D Pocket Pool (Europe) (En,Fr,De,Es,It,Nl) (GBC)
-    - Bomberman Quest (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible) (GBC)
-    - Cool Spot (USA) (SNES)
-  - 1F
-    - Muhammad Ali Heavyweight Boxing (USA) (Proto) (SNES)
 - Zoo
   - 20
     - Diner Dash - Flo on the Go (USA) (En,Fr) (DS)
@@ -144,6 +126,8 @@ For this reason, we should be exact here with what the company is called on the 
     - Xak - The Art of Visual Stage (Japan) (SNES)
   - BB
     - TODO Put them all in here
+  - 42
+    - Project S-11 (USA) (GBC)
 - Classified Games
   - 5Z
     - Magical Drop (Europe) (En,Fr,De) (GBC)
@@ -161,8 +145,6 @@ For this reason, we should be exact here with what the company is called on the 
   - H4 (presumably)
     - Doki Doki Majo Shinpan! (Japan) (DS)
 - Atlus
-  - 42 (dubious)
-    - Project S-11 (USA) (GBC): Sunsoft, but that's even more confusing what the balls is happening
   - EB
     - Puyo Pop Fever (USA) (En,Ja) (DS)
     - Shin Megami Tensei - Strange Journey (USA) (DS)
@@ -173,7 +155,7 @@ For this reason, we should be exact here with what the company is called on the 
     - Shin Megami Tensei II (Japan) (SNES)
     - Metal Jack (USA) (Proto) (SNES)
     - Jack Bros. (USA) (Virtual Boy)
-- Bandai (B-AI already known)
+- Bandai (B-AI already known to be 19)
   - 32 (dubious)
     - Picachu (World) (Unl) (Pirate) (SNES)
   - B2
@@ -185,8 +167,6 @@ Other weirdness
 - Hudson/Capcom (38)
     - Unseen so far
 - Ocean/Acclaim (33) Also the thing for detecting stuff in SNES/GB, and due to how that works, this cannot be valid for SNES or GB(C)
-    - Unseen so far
-- Ocean/Acclaim/Tsuburava (93)
     - Unseen so far
 - Sculptured Software (73)
     - Monopoly (USA) (SNES)
