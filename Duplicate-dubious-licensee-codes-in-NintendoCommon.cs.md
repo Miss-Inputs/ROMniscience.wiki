@@ -162,7 +162,7 @@ For this reason, we should be exact here with what the company is called on the 
     - Doki Doki Majo Shinpan! (Japan) (DS)
 - Atlus
   - 42 (dubious)
-    - Project S-11 (USA) (GBC)
+    - Project S-11 (USA) (GBC): Sunsoft, but that's even more confusing what the balls is happening
   - EB
     - Puyo Pop Fever (USA) (En,Ja) (DS)
     - Shin Megami Tensei - Strange Journey (USA) (DS)
