@@ -16,7 +16,7 @@ A: Maybe worldwide although this is troubling as the one N64 game with this isn'
   - Wario Land 3 (World) (En,Ja) (GBC) (AW8A)
   - Hamtaro - Ham-Ham Games (Japan, USA) (En,Ja) (GBA) (B85A)
 
-B: Seems to be Brazil
+B: Brazil
 - DS: Seemingly N/A, there were no Brazil exclusive DS releases that I know of
 - N64: Brazil
   - Shadow Man (Brazil) (NSDB)
@@ -36,7 +36,7 @@ L: Most likely Canada
 - N64: Gateway PAL (hmmm)
 - Common: Undefined (there are some Canadian Wii releases that might have L here)
 
-M: Probably Swed
+M: Probably Sweden
 - DS: Sweden
   - Josefin Skolhjaelp - Svenska - Kaos i Kommakoeping (Sweden) (BP8M)
   - Madagascar 2 (Sweden) (CMGM)
@@ -47,8 +47,8 @@ M: Probably Swed
 N: Seemingly Norway, although only DS has had Norway-exclusive releases
 - DS: Norway (seen in some Josefine game)
   - Josefine - Jungelskatten (Norway) (BN7N)
-- N64: Canada (allegedly)
-- Common: Canada (allegedly)
+- N64: Canada (allegedly, probably not)
+- Common: Canada (allegedly, probably not)
 
 O:
 - DS: International (may or may not exclude China, or are these just Not Japan?)
@@ -61,19 +61,19 @@ O:
 - N64: Undefined
 - Common: Undefined
 
-Q: Probably Denmark
+Q: Denmark
 - DS: Denmark (there are a few other releases)
   - Hugo - Den forsvundne Kaempe (Denmark) (BULQ)
 - N64: Undefined
 - Common: Denmark
   - Pixeline i Pixieland (Denmark) (GBA) (BQ9Q) (the only non-DS Denmark release known)
 
-R: Probably Russia
+R: Russia
 - DS: Russia
   - Feji (Russia) (CDFR)
   - Piraty Karibskogo Morja - Na Kraju Sveta (Russia) (AW3R)
 - N64: Undefined
-- Common: Russia (only Russian release known so far is Disney Planes for 3DS/Wii U)
+- Common: Russia (only Russian release known so far is Disney Planes for 3DS/Wii U and I looked up the game ID at one point I think)
 
 T: Probably DSi only
 - DS: USA + Australia (used for DSi)
