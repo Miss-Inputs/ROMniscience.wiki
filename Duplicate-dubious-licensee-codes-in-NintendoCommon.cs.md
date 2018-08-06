@@ -4,6 +4,7 @@ For this reason, we should be exact here with what the company is called on the 
 
 - Acclaim
   - 51
+    - Stuff and things... this is certainly Acclaim, there's just a lot here
   - B0
     - Unseen so far
 - Angel
@@ -14,10 +15,11 @@ For this reason, we should be exact here with what the company is called on the 
     - Bishoujo Senshi Sailor Moon SuperS - Zenin Sanka!! Shuyaku Soudatsusen (Japan) (SNES)
     - Sailormoon (France) (SNES)
   - 46
+    - Souseiki Fammy - ROM-QD for 256K+64K (Japan) (Unl) (FDS): Aitsu, this doesn't count since it's unlicensed but it may tell me something
     - Shanghai II (Japan) (Proto) (Dragon Layout) (FDS)
     - Shanghai II (Japan) (Proto) (Scorpion Layout) (FDS)
-    - Desert Fighter (Europe) (SNES)
-    - Super Putty (Europe) (SNES)
+    - Desert Fighter (Europe) (SNES): System 3 (Seta in Japan and USA, the latter as "A.S.P. Air Strike Patrol")
+    - Super Putty (Europe) (SNES): System 3 (US Gold in USA, Varie in Japan as "Putty Moon")
 - Banpresto
   - D9 
     - Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced) (GBC)
