@@ -10,45 +10,30 @@
 - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
 - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
 ## [SDK+ISP:QREnc_1_3_4]
-```
-['Mii Maker (Europe)', 'Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)', 'Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)']
-```
-
-## [SDK+ISP:QREnc_2_0_1]
-```
-['Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)', 'Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)', 'Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)']
-```
-
+- Mii Maker (Europe)
+- Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)
+- Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)
+### [SDK+ISP:QREnc_2_0_1]
+- Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
+- Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
+- Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
 ## [SDK+Mobiclip:Deblocker_1_0_4]
-```
-['Senran Kagura Burst (Europe)']
-```
-
-## [SDK+Mobiclip:Deblocker_1_5_0]
-```
-['Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko)', 'Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko)']
-```
-
-## [SDK+Mobiclip:Deblocker_1_5_4]
-```
-['Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)', 'Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)']
-```
-
-## [SDK+Mobiclip:Deblocker_2_0_0]
-```
-['Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It)', 'Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)']
-```
-
-## [SDK+Mobiclip:Deblocker_2_0_1]
-```
-['Nintendo eShop (Europe)']
-```
-
+- Senran Kagura Burst (Europe)
+### [SDK+Mobiclip:Deblocker_1_5_0]
+- Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko)
+- Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko)
+### [SDK+Mobiclip:Deblocker_1_5_4]
+- Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)
+- Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)
+### [SDK+Mobiclip:Deblocker_2_0_0]
+- Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It)
+- Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru)
+### [SDK+Mobiclip:Deblocker_2_0_1]
+- Nintendo eShop (Europe)
 ## [SDK+Mobiclip:Deblocker_2_0_4]
-```
-['Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)', 'Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)', 'Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)']
-```
-
+- Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
+- Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
+- Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko)
 ## [SDK+Mobiclip:DspAdpcmDec_1_0_0]
 ```
 ['Senran Kagura Burst (Europe)']
