@@ -1076,13 +1076,14 @@ amiibo Settings (Europe)
 
 SDK+ISP:QRDec, SDK+ISP:QREnc, SDK+Nintendo:Gyroscope should be apparent what they are, and could be useful to detect for various purposes. Yay!
 
+SDK+Nintendo:ExtraPad: Extrapad applet is related to Circle Pad Pro apparently, so there you go
+
 SDK+NINTENDO:CTRFaceLibrary: Might be Miis?  
 SDK+NINTENDO:3DVolume: Detect position of 3D volume slider? But System Settings should do that  
 SDK+NINTENDO:IrCommunicator: Game uses IR communication?  
 SDK+NINTENDO:Ir: May also have something to do with IR, given Circle Pad Pro uses IR?  
 SDK+NINTENDO:IsRunOnSnake: Something involving New 3DS compatibility? (Snake seems to be a New 3DS code name or something)  
 SDK+NINTENDO:NFP: Definitely something to do with amiibos  
-SDK+NINTENDO:ExtraPad: Circle Pad Pro, or extra memory?  
 SDK+NINTENDO:CameraInitialize: Uses camera? Or is CameraActivate indicative of that  
 
 SDK+OMRONSW:iWnn I don't even know... Omron is a company that makes switches and buttons and things I think?
