@@ -2,6 +2,8 @@ I have a suspicion that all Nintendo product codes use the same country codes an
 
 TODO: Need to get a Canadian Wii release and one of those Swedish GameCube releases and verify those are as I expect and everything else should be fine. We'll say A is worldwide and 1080 Snowboarding is just weird
 
+Actually just look it up in Redump's disc list since they record the game ID, so yeah, Sweden is fine (definitely M), and UK is just P so I don't think that counts as a separate region
+
 A: Maybe worldwide although this is troubling as the one N64 game with this isn't really worldwide
 - DS: Apparently worldwide (but O is worldwide, or is it)
   - DSvision - Starter Kit (Japan) (UAMA)
