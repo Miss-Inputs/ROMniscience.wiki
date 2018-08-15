@@ -23,6 +23,18 @@ For this reason, we should be exact here with what the company is called on the 
     - Might and Magic II (Europe) (SNES)
 - Jaleco
   - 0A
+    - Jet Pack (USA, Europe) (Beta) (Game Boy)
+    - Monty on the Run - Monty no Doki Doki Dai Dassou (Japan) [b] (FDS)
+    - R-Type III (USA) (SNES)
+    - Jazz Jackrabbit (USA, Europe) (GBA)
+    - Q-bert for Game Boy (USA, Europe)
+    - Big Challenge! Dogfight Spirit (Japan) (FDS)
+    - Big Challenge! Go! Go! Bowling (Japan) (FDS)
+    - Big Challenge! Gun Fighter (Japan) (FDS)
+    - Big Challenge! Juudou Senshuken (Japan) (FDS)
+    - Druid - Kyoufu no Tobira (Japan) (FDS)
+    - Fuuun Shourin Ken - Ankoku no Maou (Japan) (FDS)
+    - Hanguk Pro Yagu (Korea) (SNES)
   - E0
     - Unseen so far
 - Kemco
