@@ -4,6 +4,8 @@ TODO: Need to get a Canadian Wii release and one of those Swedish GameCube relea
 
 Actually just look it up in Redump's disc list since they record the game ID, so yeah, Sweden is fine (definitely M), and UK is just P so I don't think that counts as a separate region
 
+Canadian Wii games are frickin Z? Wrabaghghghgaahghhghghhh
+
 A: Maybe worldwide although this is troubling as the one N64 game with this isn't really worldwide
 - DS: Apparently worldwide (but O is worldwide, or is it)
   - DSvision - Starter Kit (Japan) (UAMA)
