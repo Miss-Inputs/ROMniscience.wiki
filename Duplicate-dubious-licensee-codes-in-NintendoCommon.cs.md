@@ -46,18 +46,23 @@ For this reason, we should be exact here with what the company is called on the 
     - Garfield Labyrinth (Europe) (GB)
     - Spy vs. Spy (Europe) (En,Fr,De,Es,It,Nl,Sv) (GBC)
     - The Sword of Hope II (USA) (GB)
+      - Back cover from the internet says "Kemco America, Inc"
     - Top Gear 3000 (USA) (SNES)
+      - Cart just says "Kemco" I guess
     - Top Gear (USA) (SNES)
     - Universal Studios Theme Park Adventure (Europe) (En,Fr,De,Es) (GameCube)
     - Virtual League Baseball (USA) (Virtual Boy)
     - X Zone (Japan, USA) (SNES)
   - C2
     - The Sword of Hope (USA) (GB)
+      - Back cover says "exclusively distributed by Seika Corporation" and doesn't mention publishing specifically but has a Kemco ^ Seika logo
     - Roger Rabbit (Japan) (FDS)
     - Electrician (Japan) (FDS)
+      - Just says Kemco...
   - 28
     - Daikatana GB (Japan) (NP) (GBC)
     - Virtual Pro Yakyuu '95 (Japan) (Virtual Boy)
+      - Japanese release of Virtual League Baseball
 - Konami
   - A4
   - 34
