@@ -39,17 +39,18 @@ For this reason, we should be exact here with what the company is called on the 
     - Unseen so far
 - Kemco
   - 7F
+    - Boulder Dash EX (Europe) (En,Fr,De) (GBA)
     - Catwoman (USA) (GBC)
     - Daikatana (Europe) (En,Fr,It) (GBC)
     - Daikatana (Europe) (Fr,De,Es) (GBC)
     - Garfield Labyrinth (Europe) (GB)
     - Spy vs. Spy (Europe) (En,Fr,De,Es,It,Nl,Sv) (GBC)
     - The Sword of Hope II (USA) (GB)
-    - Universal Studios Theme Park Adventure (Europe) (En,Fr,De,Es) (GameCube)
-    - Boulder Dash EX (Europe) (En,Fr,De) (GBA)
-    - Top Gear (USA) (SNES)
     - Top Gear 3000 (USA) (SNES)
+    - Top Gear (USA) (SNES)
+    - Universal Studios Theme Park Adventure (Europe) (En,Fr,De,Es) (GameCube)
     - Virtual League Baseball (USA) (Virtual Boy)
+    - X Zone (Japan, USA) (SNES)
   - C2
     - The Sword of Hope (USA) (GB)
     - Roger Rabbit (Japan) (FDS)
@@ -61,7 +62,13 @@ For this reason, we should be exact here with what the company is called on the 
   - A4
   - 34
     - Unseen so far
-  - CA: Ultra Games, but then that might be wrong
+  - CA: Ultra Games, but then that seems to be wrong
+    - Batman Returns (Japan) (En) (SNES)
+    - Batman Returns (Japan) (Sample) (SNES)
+    - Contra Spirits (Japan) (Demo) (SNES)
+    - Konamic Ice Hockey (Japan) (NES)
+    - Parodius (Europe) (Game Boy)
+    - Star Trek - 25th Anniversary (USA, Europe) (Game Boy)
 - Malibu
   - 44
   - 4D
