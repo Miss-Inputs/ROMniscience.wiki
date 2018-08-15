@@ -1,5 +1,7 @@
 I have a suspicion that all Nintendo product codes use the same country codes and as such N64 and DS can just use NintendoCommon, but I need to prove that first
 
+Yeah they do, ignore every single thing on this page thx
+
 TODO: Need to get a Canadian Wii release and one of those Swedish GameCube releases and verify those are as I expect and everything else should be fine. We'll say A is worldwide and 1080 Snowboarding is just weird
 
 Actually just look it up in Redump's disc list since they record the game ID, so yeah, Sweden is fine (definitely M), and UK is just P so I don't think that counts as a separate region
