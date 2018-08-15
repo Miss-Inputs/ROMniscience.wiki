@@ -71,7 +71,9 @@ For this reason, we should be exact here with what the company is called on the 
     - Star Trek - 25th Anniversary (USA, Europe) (Game Boy)
 - Malibu
   - 44
+    - Unseen so far
   - 4D
+    - Unseen so far
 - Naxat Soft
   - D6
     - Spriggan Powered BS - Prelude (Japan) (SoundLink) (Satellaview)
@@ -144,7 +146,40 @@ For this reason, we should be exact here with what the company is called on the 
     - Albert Odyssey (Japan) (SNES)
     - Xak - The Art of Visual Stage (Japan) (SNES)
   - BB
-    - TODO Put them all in here
+    - ACME Animation Factory (USA) (SNES)
+    - Albert Odyssey 2 - Jashin no Taidou (Japan) (SNES)
+    - Batman - Return of the Joker (USA, Europe) (Game Boy)
+    - Batman - Revenge of the Joker (USA) (Proto) (SNES)
+    - Batman - The Video Game (World) (Game Boy)
+    - Daffy Duck - The Marvin Missions (Europe) (SNES)
+    - Daffy Duck - The Marvin Missions (USA) (SNES)
+    - Daze Before Christmas (Europe) (SNES)
+    - Dead Zone (Japan) (FDS)
+    - Firepower 2000 (USA) (SNES)
+    - Gremlins 2 - The New Batch (World) (Game Boy)
+    - Hashire Hebereke (Japan) (SNES)
+    - Hebereke's Popoon (Europe) (SNES)
+    - Honoo no Toukyuuji - Dodge Danpei (Japan) (Sample) (SNES)
+    - Lemmings (USA) (SNES)
+    - Maerchen Veil (Japan) (FDS)
+    - Nazoler Land - Dai 2 Gou (Japan) (FDS)
+    - Nazoler Land - Soukan Gou (Japan) (FDS)
+    - Nazoler Land Special!! - Quiz Ou wo Sagase (Japan) [b] (FDS)
+    - Nazo Magazine Disk - Nazoraa Land Dai 3 Gou (1988-03-11)(Sunsoft)[SSD-NZB] (FDS)
+    - Quest - Fantasy Challenge (USA) (SGB Enhanced) (GB Compatible) (GBC)
+    - Quest RPG - Brian's Journey (USA) (GB Compatible) (GBC)
+    - Shanghai - Banri no Choujou (Japan) (Satellaview)
+    - Shanghai (Japan) (Proto) (FDS)
+    - Shounen Ninja Sasuke (Japan) (Sample) (SNES)
+    - Speedy Gonzales - Aztec Adventure (USA, Europe) (GB Compatible) (GBC)
+    - Speedy Gonzales - Los Gatos Bandidos (USA) (SNES)
+    - Sugoi Hebereke (Japan) (SNES)
+    - The Death and Return of Superman (USA) (SNES)
+    - The Pirates of Dark Water (Europe) (Sample) (SNES)
+    - The Pirates of Dark Water (Europe) (SNES)
+    - The Pirates of Dark Water (USA) (Beta) (SNES)
+    - The Pirates of Dark Water (USA) (SNES)
+    - Trip World (Europe) (Game Boy)
   - 42
     - Project S-11 (USA) (GBC)
 - Classified Games
@@ -163,17 +198,6 @@ For this reason, we should be exact here with what the company is called on the 
     - Unseen so far, actually
   - H4 (presumably)
     - Doki Doki Majo Shinpan! (Japan) (DS)
-- Atlus
-  - EB
-    - Puyo Pop Fever (USA) (En,Ja) (DS)
-    - Shin Megami Tensei - Strange Journey (USA) (DS)
-    - Chou Shittou Caduceus (Japan) (Demo) (Kiosk, Multiboot, Unknown Japan Download Station) (DS)
-    - Robopon - Sun Version (USA) (SGB Enhanced) (GB Compatible) (GBC)
-    - Puzzle Boys (Japan) (Disk Writer) (FDS)
-    - Shin Megami Tensei (Japan) (SNES)
-    - Shin Megami Tensei II (Japan) (SNES)
-    - Metal Jack (USA) (Proto) (SNES)
-    - Jack Bros. (USA) (Virtual Boy)
 - Bandai (B-AI already known to be 19)
   - 32 (dubious)
     - Picachu (World) (Unl) (Pirate) (SNES)
