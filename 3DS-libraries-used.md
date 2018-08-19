@@ -25,10 +25,12 @@
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Senran Kagura Burst (Europe).3ds (v1_0_4)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## Mobiclip:DspAdpcmDec
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Senran Kagura Burst (Europe).3ds (v1_0_0)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## Mobiclip:FastAudioDec
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
@@ -42,6 +44,7 @@
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Senran Kagura Burst (Europe).3ds (v1_0_1)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## Mobiclip:ImaAdpcmDec
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
@@ -55,6 +58,7 @@
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Senran Kagura Burst (Europe).3ds (v1_0_1)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## Mobiclip:MoCam
  - Home Menu camera applet (Europe).cxi (v1_5_6)
@@ -72,6 +76,7 @@
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Senran Kagura Burst (Europe).3ds (v1_0_2)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## Mobiclip:MoflexDemuxer
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
@@ -85,6 +90,7 @@
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Senran Kagura Burst (Europe).3ds (v1_1_1)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## NINTENDO:3DVolume
  - Home Menu maybe or is this themes (Europe).cxi
@@ -102,6 +108,8 @@
  - appletEd.cxi
 ## NINTENDO:CTRFaceLibrary-20141210
  - Home Menu maybe or is this themes (Europe).cxi
+ - StreetPass Mii Plaza update data (Europe).cxi
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:CTR_SDK-0_14_19_200_none
  - Error applet C503.cxi
@@ -127,6 +135,9 @@
 ## NINTENDO:CTR_SDK-11_2_2_200_none
  - Extrapad applet.cxi
  - Home Menu maybe or is this themes (Europe).cxi
+## NINTENDO:CTR_SDK-11_3_0_200_none
+ - StreetPass Mii Plaza update data (Europe).cxi
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
 ## NINTENDO:CTR_SDK-11_4_1_200_none
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
@@ -209,6 +220,7 @@
  - Extrapad applet.cxi
  - Miiverse (Europe).cxi
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:Firmware-02
  - 0004001000025000.00000001 CTR-P-CTAP.cxi (v29_06)
@@ -253,7 +265,9 @@
  - Software Keyboard D003.cxi (v23)
  - Software Keyboard.cxi (v45_02)
  - StreetPass Mii Plaza (Europe).cxi (v35_06)
+ - StreetPass Mii Plaza update data (Europe).cxi (v50_00)
  - Super Mario (USA) (Demo) (Kiosk, E3 2011) [b].3ds (v29_05)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v50_00)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v44_05)
  - System Settings (Europe).cxi (v50_00)
  - System Transfer (Europe).cxi (v50_00)
@@ -266,6 +280,7 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+ - StreetPass Mii Plaza update data (Europe).cxi
 ## NINTENDO:Ir
  - Extrapad applet.cxi
  - Miiverse (Europe).cxi
@@ -275,6 +290,7 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:IrCommunicator
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -287,6 +303,7 @@
  - Home Menu camera applet (Europe).cxi
  - Nintendo eShop (Europe).cxi
  - PNOTE_AP.cxi
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:IsRunOnSnakeForApplet
  - Extrapad applet.cxi
@@ -296,8 +313,10 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:NFP
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:NW4C_3_2_2_GFX1
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -312,6 +331,7 @@
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
 ## NINTENDO:NW4C_3_3_2_eft
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:NW4C_3_4_1_GFX1
  - Miiverse (Europe).cxi
@@ -397,6 +417,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SaveDataSecureValue
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -406,6 +427,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SaveDataSecureValueEx
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -415,6 +437,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SaveDataSecureValueLoosely
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -424,6 +447,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SoundVolume
  - Home Menu maybe or is this themes (Europe).cxi
@@ -465,6 +489,8 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
 ## Nintendo:NEX_3_6_12AXCJ
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
+## Nintendo:NEX_3_6_23AXCJ
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
 ## Nintendo:NEX_DS
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
@@ -473,6 +499,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
 ## Nintendo:NEX_MM
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_6_1)
@@ -483,6 +510,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
 ## Nintendo:NEX_RK
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
@@ -500,6 +528,7 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
 ## Nintendo:PIA
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_9_1)
@@ -510,21 +539,28 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_0_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_0_0)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_9_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## Nintendo:PIA_COMMON
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
+## Nintendo:PIA_INET
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
 ## Nintendo:PIA_LOCAL
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## Nintendo:PIA_SESSION
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## Nintendo:PIA_TRANSPORT
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## OMRONSW:iWnn
  - Software Keyboard D003.cxi (v1_0_10)
@@ -534,6 +570,7 @@
 ## OSS:zlib
  - Miiverse (Europe).cxi
  - Post to Miiverse (Europe).cxi
+ - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## PUX:ASR
  - Nintendo 3DS Camera (Europe).cxi (v2_0_0)
