@@ -636,4 +636,6 @@ SDK+NINTENDO:CameraInitialize: Uses camera? Or is CameraActivate indicative of t
 
 SDK+OMRONSW:iWnn I don't even know... Omron is a company that makes switches and buttons and things I think?
 
+https://github.com/Kinnay/NintendoClients/wiki/Network-Library-Versions is for Wii U and Switch, but it might have insight on what the NEX and PIA libraries mean. I guess that confirms they all have something to do with networking
+
 Note that Smash 3DS might be a bit tricky, because things like amiibo support and New 3DS features might only be in the update data; but fully updated Smash 3DS should have whatever indicates those things
