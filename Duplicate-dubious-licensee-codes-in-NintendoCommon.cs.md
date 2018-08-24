@@ -2,22 +2,6 @@ Basically these all might be wrong, or they might actually be the same company b
 
 For this reason, we should be exact here with what the company is called on the box and what region it's in and even what year (so we can figure out things where mergers or renames etc are involved)
 
-- Pony Canyon
-  - B9
-    - meow?
-  - CE
-    - Winter Games (Japan) (FDS)
-    - Ultima: The False Prophet (USA) (SNES)
-    - Ultima: The Black Gate (USA) (SNES)
-    - Ultima: Ruins of Virtue II (USA) (SNES)
-    - Ultima: Ruins of Virtue II (USA) (GB)  
-    - Ultima: Ruins of Virtue (USA) (GB)  
-    - Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi (Japan) (FDS)
-    - SimEarth - The Living Planet (USA) (SNES)
-    - Oonita Atsushi FMW (Japan) (Beta) (SNES)
-    - Might and Magic III - Isles of Terra (USA) (SNES)
-    - Koneko Monogatari - The Adventures of Chatran (Japan) (FDS)
-    - Dr. Chaos - Jigoku no Tobira (Japan) (FDS)
 - Banpresto
   - D9 
     - Chou Mashin Eiyuu Den Wataru - Mazekko Monster (Japan) (SGB Enhanced) (GBC)
