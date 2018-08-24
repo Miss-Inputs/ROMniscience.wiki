@@ -104,13 +104,24 @@ For this reason, we should be exact here with what the company is called on the 
 - Zoo
   - 20
     - Diner Dash - Flo on the Go (USA) (En,Fr) (DS)
+      - Simply "Zoo" (but also PlayFirst, but that'd just be the developer)
+      - Released first in Europe by Zoo Games
+      - Or was it Zoo Publishing as owned by indiePub?
     - SimCity 2000 (Europe) (En,Fr,De,Es,It) (Rev 1) (GBA)
+      - Both "Zoo Digital Publishing" and "DSI Games" on cart label. Just says the latter in-game
+      - Released first in USA under DSi Games. Really lazy conversion?
     - Kien (USA) (Proto) (GBA)
+      - Never released supposedly, but there's box shots which show DSi Games
     - World Reborn (USA) (Proto) (GBA)
+      - Was supposed to be released by DSi apparently, yoinked by Piko Interactive
   - 7J (presumably)
     - Garfield Gets Real (Europe) (En,Fr,De,Es,It) (DS)
+      - Funbox Media (both Europe and Australia releases)
     - Chicken Shoot (Europe) (En,Fr,De,Es,It) (GBA)
+      - Zoo Digital Publishing (but DSi Games on box as well)
+      - Released first in Europe
     - Monopoly (Europe) (En,Fr,De,Es) (GBA)
+      - Zoo Digital Publishing (but no DSi Games on box, just Hasbro)
     - Who Wants to Be a Millionaire (Australia) (GBA)
   - JT (presumably)
     - Groovin' Blocks (USA) (WiiWare)
