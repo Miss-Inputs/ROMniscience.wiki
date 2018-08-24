@@ -2,19 +2,20 @@ Official games, but I want to confirm by seeing if more titles use them:
 - 05:
   - Choujikuu Yousai Macross - Scrambled Valkyrie (Japan) (En) (SNES): Zamuse
 - 0E:
-  - Kunio-kun no Dodge Ball Da yo Zenin Shuugou! (Japan) [T-En by Azelistic v1.0] (SNES)
+  - Kunio-kun no Dodge Ball Da yo Zenin Shuugou! (Japan) [T-En by Azelistic v1.0] (SNES): Technos
+    - Arc System Works for Wii/Wii U VC re-releases, but that shouldn't matter...
 - 15
-  - Bastard!! - Ankoku no Hakaishin (Japan) [T-En by DeJap v1.0]
+  - Bastard!! - Ankoku no Hakaishin (Japan) [T-En by DeJap v1.0]: Cobra Team
 - 21: See duplicates page for Sunsoft
 - 3B
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually  
 - 40
   - Super Turrican (SNES USA): Seika, was Tonkinhouse in Japan  
-  - Umizuri Meijin - Suzuki Hen (Japan) (Beta) (SNES)
+  - Umizuri Meijin - Suzuki Hen (Japan) (Beta) (SNES): Final game was published by Electronic Arts Victor
 - 4G:
-  - Star Trek: Deep Space Nine - Crossroads of Time (SNES USA)
+  - Star Trek: Deep Space Nine - Crossroads of Time (SNES USA): Playmates (EU was Virgin)
 - 4J:
-  - The Pagemaster (SNES USA)
+  - The Pagemaster (SNES USA): Fox Interactive
 - 4X:
   - Duke Nukem (USA) (GBC) (GT Interactive)
 - 5M
@@ -63,7 +64,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - F9 
   - Spectre (USA) (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
 - FE
-  - Math Blaster Episode 1 (SNES USA)
+  - Math Blaster Episode 1 (SNES USA): Davidson & Associates
 - FG 
   - Bomberman Selection (Korea) (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 - G0
@@ -125,10 +126,6 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Major League Baseball 2K6 beta (GameCube), dev: Visual Concepts / pub: 2K Sports  
 - TR
   - Tetris Party (USA) (WiiWare): Tetris Online  
-- WD
-  - Amazon Instant Video Channel (WiiWare)
-- XB
-  - Hulu Plus (WiiWare)  
 - XJ
   - Korg DS-10+ Synthesizer (USA DS) (XSeed)  
 - XG
