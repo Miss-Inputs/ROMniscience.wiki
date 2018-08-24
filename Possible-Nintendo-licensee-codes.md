@@ -35,7 +35,6 @@ Official games, but I want to confirm by seeing if more titles use them:
 - 6X: Probably Wanadoo
   - Gremlins: Stripe vs. Gizmo beta (GBA) (final game: DreamCatcher Interactive in USA, Wanadoo in EU)
   - Kirikou (GBC)  dev: Planet Interactive pub: Wanadoo
-- 7J: See duplicates page for Zoo
 - 7S: See duplicates page for Take-Two Entertainment
 - 85
   - Mr. Bloopy - Saves the World (USA) (Proto) (1994-06-22 Levels-B) (SNES) (dev: Compedia and Rare)  
@@ -89,7 +88,6 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Korg DS-10 Synthesizer (Japan) (En) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer (Japan) (NDSi Enhanced) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer Limited Edition (Japan) (En,Ja) (NDSi Enhanced) (DS) (AQ Interactive)
-- JT See duplicates page for Zoo
 - JY
   - Bruiser and Scratch (USA) (WiiWare) (Steel Penny)  
 - K0 
