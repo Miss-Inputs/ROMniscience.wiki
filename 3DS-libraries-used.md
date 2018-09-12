@@ -7,6 +7,7 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_3_4)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_1)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_1)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_3_4)
 ## ISP:QREnc
  - Mii Maker (Europe).cxi (v1_3_4)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_3_4)
@@ -14,6 +15,7 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_3_4)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_1)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_1)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_3_4)
 ## Mobiclip:Deblocker
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Nintendo eShop (Europe).cxi (v2_0_1)
@@ -24,15 +26,23 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_4)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_5_4)
+ - Rhythm Thief (Europe).cxi (v1_0_4)
  - Senran Kagura Burst (Europe).3ds (v1_0_4)
+ - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
+ - Super Street Fighter IV (Europe).cxi (v1_0_2)
+ - WarioWare Gold (Demo) (World).cxi (v2_0_4)
 ## Mobiclip:DspAdpcmDec
+ - Deteictive Pikachu - Special Demo Version (World).cxi (v2_0_4)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Senran Kagura Burst (Europe).3ds (v1_0_0)
+ - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
 ## Mobiclip:FastAudioDec
+ - Deteictive Pikachu - Special Demo Version (World).cxi (v2_0_4)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Nintendo Zone Viewer (Europe).cxi (v1_0_1)
  - Nintendo eShop (Europe).cxi (v2_0_1)
@@ -43,10 +53,15 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_4)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_5_4)
+ - Rhythm Thief (Europe).cxi (v1_0_1)
  - Senran Kagura Burst (Europe).3ds (v1_0_1)
+ - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
+ - Super Street Fighter IV (Europe).cxi (v1_0_0)
 ## Mobiclip:ImaAdpcmDec
+ - Deteictive Pikachu - Special Demo Version (World).cxi (v2_0_4)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Nintendo Zone Viewer (Europe).cxi (v1_0_1)
  - Nintendo eShop (Europe).cxi (v2_0_1)
@@ -57,14 +72,20 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_4)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_5_4)
+ - Rhythm Thief (Europe).cxi (v1_0_1)
  - Senran Kagura Burst (Europe).3ds (v1_0_1)
+ - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
+ - Super Street Fighter IV (Europe).cxi (v1_0_0)
 ## Mobiclip:MoCam
  - Home Menu camera applet (Europe).cxi (v1_5_6)
  - Nintendo 3DS Camera (Europe).cxi (v1_5_6)
  - System Settings (Europe).cxi (v1_0_0)
+ - System Settings (New 3DS) (Europe).cxi (v1_0_0)
 ## Mobiclip:MobiclipDec
+ - Deteictive Pikachu - Special Demo Version (World).cxi (v2_0_4)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Nintendo Zone Viewer (Europe).cxi (v1_0_2)
  - Nintendo eShop (Europe).cxi (v2_0_1)
@@ -75,10 +96,16 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_4)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_5_4)
+ - Rhythm Thief (Europe).cxi (v1_0_2)
  - Senran Kagura Burst (Europe).3ds (v1_0_2)
+ - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
+ - Super Street Fighter IV (Europe).cxi (v1_0_1)
+ - WarioWare Gold (Demo) (World).cxi (v2_0_4)
 ## Mobiclip:MoflexDemuxer
+ - Deteictive Pikachu - Special Demo Version (World).cxi (v2_0_4)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v2_0_0)
  - Nintendo Zone Viewer (Europe).cxi (v1_1_0)
  - Nintendo eShop (Europe).cxi (v2_0_1)
@@ -89,11 +116,18 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_4)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_5_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_5_4)
+ - Rhythm Thief (Europe).cxi (v1_0_3)
  - Senran Kagura Burst (Europe).3ds (v1_1_1)
+ - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
+ - Super Street Fighter IV (Europe).cxi (v1_0_2)
+ - WarioWare Gold (Demo) (World).cxi (v2_0_4)
 ## NINTENDO:3DVolume
  - Home Menu maybe or is this themes (Europe).cxi
+## NINTENDO:CTRFaceLibrary-20121214
+ - Nintendo Letter Box (Europe).cxi
 ## NINTENDO:CTRFaceLibrary-20130307
  - StreetPass Mii Plaza (Europe).cxi
 ## NINTENDO:CTRFaceLibrary-20130906
@@ -104,16 +138,20 @@
  - Nintendo Network ID Settings (Europe).cxi
  - Post to Miiverse (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
+## NINTENDO:CTRFaceLibrary-20140910
+ - Pokémon Rumble World (World).cxi
 ## NINTENDO:CTRFaceLibrary-20141110
  - appletEd.cxi
 ## NINTENDO:CTRFaceLibrary-20141210
  - Home Menu maybe or is this themes (Europe).cxi
- - StreetPass Mii Plaza update data (Europe).cxi
+ - StreetPass Mii Plaza v5.0 update data (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:CTR_SDK-0_14_19_200_none
  - Error applet C503.cxi
  - Software Keyboard D003.cxi
+## NINTENDO:CTR_SDK-0_14_23_200_none
+ - Super Street Fighter IV (Europe).cxi
 ## NINTENDO:CTR_SDK-10_0_0_200_none
  - Home Menu camera applet (Europe).cxi
  - Miiverse memolib.cxi
@@ -124,26 +162,45 @@
  - Error applet.cxi
  - Notifications (Europe).cxi
  - PNOTE_AP.cxi
+ - microSD Management (Europe).cxi
+## NINTENDO:CTR_SDK-10_1_0_200_none
+ - Pokémon Rumble World (World).cxi
+## NINTENDO:CTR_SDK-10_1_1_200_none
+ - Retro City Rampage DX (Europe).cxi
 ## NINTENDO:CTR_SDK-11_0_0_200_none
  - appletEd.cxi
+## NINTENDO:CTR_SDK-11_1_0_200_none
+ - Pokémon Shuffle (World).cxi
 ## NINTENDO:CTR_SDK-11_2_0_200_none
  - 000400300000D602.0000003c MINT CTR-N-HAAP (W).cxi
  - Nintendo eShop (Europe).cxi
  - System Settings (Europe).cxi
+ - System Settings (New 3DS) (Europe).cxi
  - System Transfer (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:CTR_SDK-11_2_2_200_none
  - Extrapad applet.cxi
  - Home Menu maybe or is this themes (Europe).cxi
 ## NINTENDO:CTR_SDK-11_3_0_200_none
- - StreetPass Mii Plaza update data (Europe).cxi
+ - Pokémon - Blue Version (GB VC) (World).cxi
+ - StreetPass Mii Plaza v5.0 update data (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
+## NINTENDO:CTR_SDK-11_3_1_200_none
+ - Pokémon Picross (World).cxi
+ - YouTube (Europe).cxi
+## NINTENDO:CTR_SDK-11_4_0_200_none
+ - Citizens of Earth (Europe).cxi
 ## NINTENDO:CTR_SDK-11_4_1_200_none
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+## NINTENDO:CTR_SDK-11_5_0_200_none
+ - Shin Chan Vol. 1 (Europe).cxi
+## NINTENDO:CTR_SDK-11_5_1_200_none
+ - Deteictive Pikachu - Special Demo Version (World).cxi
 ## NINTENDO:CTR_SDK-11_5_2_200_none
  - 0004013000008002.0000003d 0908pseg-ciuser.cxi
+ - WarioWare Gold (Demo) (World).cxi
 ## NINTENDO:CTR_SDK-1_0_0_200_none
  - Cartoon Network - Punch Time Explosion (Europe) (En,Fr,De,Es,It).3ds
 ## NINTENDO:CTR_SDK-2_3_2_200_none
@@ -156,13 +213,35 @@
  - AR Games Augmented Reality (Europe).cxi
  - Face Raiders (Europe).cxi
  - Nintendo 3DS Sound (Europe).cxi
+ - The Legend of Zelda - Link's Awakening DX (GBC VC) (Europe).cxi
+## NINTENDO:CTR_SDK-2_4_0_200_none
+ - Rhythm Thief (Europe).cxi
+## NINTENDO:CTR_SDK-2_4_1_200_none
+ - Super Mario 3D Land (Europe).cxi
+## NINTENDO:CTR_SDK-2_5_6_200_DspEffectFix
+ - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi
 ## NINTENDO:CTR_SDK-3_2_4_200_none
  - Nintendo Zone Viewer (Europe).cxi
+## NINTENDO:CTR_SDK-3_3_0_200_none
+ - HarmoKnight (Europe).cxi
+## NINTENDO:CTR_SDK-3_3_1_200_none
+ - Sweet Memories - Blackjack (Europe).cxi
 ## NINTENDO:CTR_SDK-3_3_2_200_none
  - Internet Browser (Europe).cxi
+ - Mario Golf (GBC VC) (Europe).cxi
  - Senran Kagura Burst (Europe).3ds
 ## NINTENDO:CTR_SDK-4_0_2_200_none
  - Download Play (Europe).cxi
+## NINTENDO:CTR_SDK-4_1_0_200_none
+ - Pokédex 3D Pro (World).cxi
+ - Pokémon Dream Radar (World).cxi
+## NINTENDO:CTR_SDK-4_2_5_200_BossPlayReport
+ - Nintendo Letter Box (Europe).cxi
+## NINTENDO:CTR_SDK-4_2_5_200_none
+ - The Legend of Zelda - Oracle of Ages (GBC VC) (Europe).cxi
+ - The Legend of Zelda - Oracle of Seasons (GBC VC) (Europe).cxi
+## NINTENDO:CTR_SDK-5_1_1_200_none
+ - Save Data Transfer Tool (World).cxi
 ## NINTENDO:CTR_SDK-5_2_0_200_SaveDataCrypto
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
@@ -170,13 +249,22 @@
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - StreetPass Mii Plaza (Europe).cxi
+## NINTENDO:CTR_SDK-5_2_2_200_none
+ - Mario Tennis (GBC VC) (Europe).cxi
+ - Pokémon Trading Card Game (GBC VC) (Europe).cxi
+ - Super Mario Bros. Deluxe (GBC VC) (Europe).cxi
 ## NINTENDO:CTR_SDK-6_0_1_200_none
  - Health & Safety Information (Europe).cxi
 ## NINTENDO:CTR_SDK-7_0_8_200_none
  - Mii Maker (Europe).cxi
+## NINTENDO:CTR_SDK-7_1_1_200_CryptoRsa
+ - Poké Transporter (unknown version) (World).cxi
+ - Pokémon Bank (unknown version) (World).cxi
 ## NINTENDO:CTR_SDK-7_1_1_200_none
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
+ - Shantae and the Pirate's Curse (Europe).cxi
 ## NINTENDO:CTR_SDK-9_11_0_200_none
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
@@ -188,6 +276,8 @@
  - Nintendo 3DS Camera (Europe).cxi
  - SNOTE_AP.cxi
  - Software Keyboard.cxi
+## NINTENDO:CTR_SDK-9_9_0_200_none
+ - Home Menu (New 3DS) (Europe).cxi
 ## NINTENDO:CameraActivate
  - Home Menu camera applet (Europe).cxi
  - Mii Maker (Europe).cxi
@@ -199,6 +289,7 @@
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - System Settings (Europe).cxi
+ - System Settings (New 3DS) (Europe).cxi
 ## NINTENDO:CameraExclusiveControl-PRV
  - Miiverse (Europe).cxi
 ## NINTENDO:CameraInitialize
@@ -212,23 +303,31 @@
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - System Settings (Europe).cxi
+ - System Settings (New 3DS) (Europe).cxi
 ## NINTENDO:DebugPrint
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Super Mario (USA) (Demo) (Kiosk, E3 2011) [b].3ds
+## NINTENDO:EcTicketEnvelope
+ - Pokémon Shuffle (World).cxi
 ## NINTENDO:ExtraPad
  - Extrapad applet.cxi
  - Miiverse (Europe).cxi
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
+ - Pokémon Rumble World (World).cxi
+ - Retro City Rampage DX (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:Firmware-02
+ - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v31_40)
  - 0004001000025000.00000001 CTR-P-CTAP.cxi (v29_06)
  - 000400300000D602.0000003c MINT CTR-N-HAAP (W).cxi (v50_00)
  - 0004013000008002.0000003d 0908pseg-ciuser.cxi (v54_00)
  - AR Games Augmented Reality (Europe).cxi (v29_07)
  - Activity Log (Europe).cxi (v29_07)
  - Cartoon Network - Punch Time Explosion (Europe) (En,Fr,De,Es,It).3ds (v27)
+ - Citizens of Earth (Europe).cxi (v50_8)
+ - Deteictive Pikachu - Special Demo Version (World).cxi (v51_02)
  - Download Play (Europe).cxi (v33_02)
  - Error applet C503.cxi (v23)
  - Error applet.cxi (v46_01)
@@ -236,17 +335,22 @@
  - Face Raiders (Europe).cxi (v29_07)
  - Friend List (Europe).cxi (v45_02)
  - Game Notes (Europe).cxi (v45_02)
+ - HarmoKnight (Europe).cxi (v32_15)
  - Health & Safety Information (Europe).cxi (v37_00)
+ - Home Menu (New 3DS) (Europe).cxi (v44_03)
  - Home Menu camera applet (Europe).cxi (v46_00)
  - Home Menu maybe or is this themes (Europe).cxi (v50_07)
  - Instruction Manual (Europe).cxi (v45_02)
  - Internet Browser (Europe).cxi (v32_15)
+ - Mario Golf (GBC VC) (Europe).cxi (v32_15)
+ - Mario Tennis (GBC VC) (Europe).cxi (v36_00)
  - Mii Maker (Europe).cxi (v39_00)
  - Miiverse (Europe).cxi (v45_02)
  - Miiverse memolib.cxi (v46_00)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v44_05)
  - Nintendo 3DS Camera (Europe).cxi (v45_02)
  - Nintendo 3DS Sound (Europe).cxi (v29_07)
+ - Nintendo Letter Box (Europe).cxi (v35_00)
  - Nintendo Network ID Settings (Europe).cxi (v46_01)
  - Nintendo Zone Viewer (Europe).cxi (v32_12)
  - Nintendo eShop (Europe).cxi (v50_00)
@@ -259,20 +363,46 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v50_8)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v35_06)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v35_06)
+ - Poké Transporter (unknown version) (World).cxi (v39_00)
+ - Pokédex 3D Pro (World).cxi (v33_00)
+ - Pokémon - Blue Version (GB VC) (World).cxi (v50_00)
+ - Pokémon Bank (unknown version) (World).cxi (v39_00)
+ - Pokémon Dream Radar (World).cxi (v33_00)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v39_00)
+ - Pokémon Picross (World).cxi (v50_00)
+ - Pokémon Rumble World (World).cxi (v46_01)
+ - Pokémon Shuffle (World).cxi (v48_04)
+ - Pokémon Trading Card Game (GBC VC) (Europe).cxi (v36_00)
  - Post to Miiverse (Europe).cxi (v46_00)
+ - Retro City Rampage DX (Europe).cxi (v46_01)
+ - Rhythm Thief (Europe).cxi (v30_20)
  - SNOTE_AP.cxi (v45_02)
+ - Save Data Transfer Tool (World).cxi (v35_05)
  - Senran Kagura Burst (Europe).3ds (v32_15)
+ - Shantae and the Pirate's Curse (Europe).cxi (v39_00)
+ - Shin Chan Vol. 1 (Europe).cxi (v51_00)
  - Software Keyboard D003.cxi (v23)
  - Software Keyboard.cxi (v45_02)
  - StreetPass Mii Plaza (Europe).cxi (v35_06)
- - StreetPass Mii Plaza update data (Europe).cxi (v50_00)
+ - StreetPass Mii Plaza v5.0 update data (Europe).cxi (v50_00)
  - Super Mario (USA) (Demo) (Kiosk, E3 2011) [b].3ds (v29_05)
+ - Super Mario 3D Land (Europe).cxi (v30_20)
+ - Super Mario Bros. Deluxe (GBC VC) (Europe).cxi (v36_00)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v50_00)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v44_05)
+ - Super Street Fighter IV (Europe).cxi (v27)
+ - Sweet Memories - Blackjack (Europe).cxi (v32_15)
  - System Settings (Europe).cxi (v50_00)
+ - System Settings (New 3DS) (Europe).cxi (v50_00)
  - System Transfer (Europe).cxi (v50_00)
+ - The Legend of Zelda - Link's Awakening DX (GBC VC) (Europe).cxi (v29_07)
+ - The Legend of Zelda - Oracle of Ages (GBC VC) (Europe).cxi (v35_00)
+ - The Legend of Zelda - Oracle of Seasons (GBC VC) (Europe).cxi (v35_00)
+ - WarioWare Gold (Demo) (World).cxi (v52_00)
+ - YouTube (Europe).cxi (v50_00)
  - amiibo Settings (Europe).cxi (v50_00)
  - appletEd.cxi (v48_00)
+ - microSD Management (Europe).cxi (v46_01)
 ## NINTENDO:GetRunningTargetHardware-DBG
  - 0004013000008002.0000003d 0908pseg-ciuser.cxi
 ## NINTENDO:Gyroscope
@@ -280,7 +410,9 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
- - StreetPass Mii Plaza update data (Europe).cxi
+ - Pokémon Bank (unknown version) (World).cxi
+ - StreetPass Mii Plaza v5.0 update data (Europe).cxi
+ - WarioWare Gold (Demo) (World).cxi
 ## NINTENDO:Ir
  - Extrapad applet.cxi
  - Miiverse (Europe).cxi
@@ -290,6 +422,9 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
+ - Pokémon Rumble World (World).cxi
+ - Retro City Rampage DX (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:IrCommunicator
@@ -298,13 +433,17 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## NINTENDO:IsRunOnSnake
  - 000400300000D602.0000003c MINT CTR-N-HAAP (W).cxi
  - Home Menu camera applet (Europe).cxi
  - Nintendo eShop (Europe).cxi
  - PNOTE_AP.cxi
+ - Pokémon Rumble World (World).cxi
+ - Retro City Rampage DX (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - System Transfer (Europe).cxi
+ - YouTube (Europe).cxi
 ## NINTENDO:IsRunOnSnakeForApplet
  - Extrapad applet.cxi
  - Home Menu maybe or is this themes (Europe).cxi
@@ -313,23 +452,30 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+ - Pokémon - Blue Version (GB VC) (World).cxi
+ - Retro City Rampage DX (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - System Transfer (Europe).cxi
+ - YouTube (Europe).cxi
 ## NINTENDO:NFP
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:NW4C_3_2_2_GFX1
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## NINTENDO:NW4C_3_2_2_fnt1
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## NINTENDO:NW4C_3_2_2_lyt1
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## NINTENDO:NW4C_3_2_2_snd
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## NINTENDO:NW4C_3_3_2_eft
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
@@ -362,34 +508,57 @@
 ## NINTENDO:NW4C_3_5_0_snd
  - Game Notes (Europe).cxi
 ## NINTENDO:NW4C_3_5_3_GFX1
+ - Pokémon Rumble World (World).cxi
  - Post to Miiverse (Europe).cxi
+## NINTENDO:NW4C_3_5_3_eft
+ - Pokémon Rumble World (World).cxi
 ## NINTENDO:NW4C_3_5_3_fnt1
  - Miiverse memolib.cxi
  - Post to Miiverse (Europe).cxi
+## NINTENDO:NW4C_3_5_3_fnt2
+ - Pokémon Rumble World (World).cxi
 ## NINTENDO:NW4C_3_5_3_lyt1
  - Miiverse memolib.cxi
  - Post to Miiverse (Europe).cxi
+## NINTENDO:NW4C_3_5_3_lyt2
+ - Pokémon Rumble World (World).cxi
 ## NINTENDO:NW4C_3_5_3_snd
+ - Pokémon Rumble World (World).cxi
  - Post to Miiverse (Europe).cxi
+## NINTENDO:NW4C_3_6_0_fnt1
+ - Pokémon - Blue Version (GB VC) (World).cxi
+## NINTENDO:NW4C_3_6_0_lyt1
+ - Pokémon - Blue Version (GB VC) (World).cxi
+## NINTENDO:NW4C_3_6_0_snd
+ - Pokémon - Blue Version (GB VC) (World).cxi
 ## NINTENDO:NW4C_3_6_1_GFX1
  - Nintendo eShop (Europe).cxi
  - System Transfer (Europe).cxi
+## NINTENDO:NW4C_3_6_1_eft
+ - Pokémon Shuffle (World).cxi
 ## NINTENDO:NW4C_3_6_1_fnt1
  - Nintendo eShop (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_fnt2
  - 000400300000D602.0000003c MINT CTR-N-HAAP (W).cxi
+ - Pokémon Shuffle (World).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_lyt1
  - Nintendo eShop (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_lyt2
  - 000400300000D602.0000003c MINT CTR-N-HAAP (W).cxi
+ - Pokémon Shuffle (World).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_snd
  - Nintendo eShop (Europe).cxi
+ - Pokémon Shuffle (World).cxi
  - System Transfer (Europe).cxi
  - amiibo Settings (Europe).cxi
+## NINTENDO:NW4C_3_7_3_GFX1
+ - Pokémon Picross (World).cxi
+## NINTENDO:NW4C_3_7_3_snd
+ - Pokémon Picross (World).cxi
 ## NINTENDO:NW4C_3_7_4_fnt2
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
@@ -402,6 +571,29 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
+## NINTENDO:NW4C_3_7_5_GFX1
+ - Shin Chan Vol. 1 (Europe).cxi
+## NINTENDO:NW4C_3_7_5_eft
+ - Deteictive Pikachu - Special Demo Version (World).cxi
+## NINTENDO:NW4C_3_7_5_fnt1
+ - Shin Chan Vol. 1 (Europe).cxi
+## NINTENDO:NW4C_3_7_5_fnt2
+ - Deteictive Pikachu - Special Demo Version (World).cxi
+## NINTENDO:NW4C_3_7_5_lyt1
+ - Shin Chan Vol. 1 (Europe).cxi
+## NINTENDO:NW4C_3_7_5_lyt2
+ - Deteictive Pikachu - Special Demo Version (World).cxi
+## NINTENDO:NW4C_3_7_5_snd
+ - Deteictive Pikachu - Special Demo Version (World).cxi
+ - Shin Chan Vol. 1 (Europe).cxi
+## NINTENDO:NW4C_3_7_6_eft
+ - WarioWare Gold (Demo) (World).cxi
+## NINTENDO:NW4C_3_7_6_fnt2
+ - WarioWare Gold (Demo) (World).cxi
+## NINTENDO:NW4C_3_7_6_lyt2
+ - WarioWare Gold (Demo) (World).cxi
+## NINTENDO:NW4C_3_7_6_snd
+ - WarioWare Gold (Demo) (World).cxi
 ## NINTENDO:NW4C_3_8_0_eft
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
@@ -417,8 +609,10 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
+ - YouTube (Europe).cxi
 ## NINTENDO:SaveDataSecureValue
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
@@ -427,6 +621,12 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Poké Transporter (unknown version) (World).cxi
+ - Pokémon - Blue Version (GB VC) (World).cxi
+ - Pokémon Bank (unknown version) (World).cxi
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
+ - Pokémon Rumble World (World).cxi
+ - Pokémon Shuffle (World).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SaveDataSecureValueEx
@@ -437,6 +637,12 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Poké Transporter (unknown version) (World).cxi
+ - Pokémon - Blue Version (GB VC) (World).cxi
+ - Pokémon Bank (unknown version) (World).cxi
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
+ - Pokémon Rumble World (World).cxi
+ - Pokémon Shuffle (World).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SaveDataSecureValueLoosely
@@ -447,17 +653,25 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
+ - Poké Transporter (unknown version) (World).cxi
+ - Pokémon - Blue Version (GB VC) (World).cxi
+ - Pokémon Bank (unknown version) (World).cxi
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
+ - Pokémon Rumble World (World).cxi
+ - Pokémon Shuffle (World).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SoundVolume
  - Home Menu maybe or is this themes (Europe).cxi
  - System Settings (Europe).cxi
+ - System Settings (New 3DS) (Europe).cxi
 ## Nintendo:CTR_VCT 1.7.0
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
 ## Nintendo:CTR_VCT 2.0.1
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## Nintendo:DSPAACDec
  - Nintendo Zone Viewer (Europe).cxi (v1_0_0)
  - Nintendo eShop (Europe).cxi (v1_0_0)
@@ -468,14 +682,27 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v1_0_0)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_0)
+ - Poké Transporter (unknown version) (World).cxi (v1_0_0)
+ - Pokémon Bank (unknown version) (World).cxi (v1_0_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_0_0)
+ - Pokémon Rumble World (World).cxi (v1_0_0)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v1_0_0)
 ## Nintendo:DSPAACEnc
  - Nintendo 3DS Sound (Europe).cxi (v1_0_0)
+ - Nintendo Letter Box (Europe).cxi (v1_0_0)
  - System Transfer (Europe).cxi (v1_0_0)
 ## Nintendo:DSPMP3Dec
  - Nintendo Zone Viewer (Europe).cxi (v1_0_0)
+## Nintendo:MBoxyardKit
+ - Shin Chan Vol. 1 (Europe).cxi (v1_22)
 ## Nintendo:NEX
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_6_1)
+ - Pokémon Picross (World).cxi (v3_10_0)
+ - Save Data Transfer Tool (World).cxi (v3_2_1)
+ - Super Street Fighter IV (Europe).cxi (v0_7_18)
+ - YouTube (Europe).cxi (v3_9_1)
+## Nintendo:NEX_2_4_3_S25
+ - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi
 ## Nintendo:NEX_3_10_0BND
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
@@ -487,11 +714,18 @@
 ## Nintendo:NEX_3_3_8EKJ
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
+## Nintendo:NEX_3_4_7JTT
+ - Poké Transporter (unknown version) (World).cxi
+ - Pokémon Bank (unknown version) (World).cxi
 ## Nintendo:NEX_3_6_12AXCJ
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## Nintendo:NEX_3_6_23AXCJ
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
+## Nintendo:NEX_3_8_2KCFA
+ - Pokémon Rumble World (World).cxi
 ## Nintendo:NEX_DS
+ - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v2_4_3)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
@@ -499,9 +733,14 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Poké Transporter (unknown version) (World).cxi (v3_4_7)
+ - Pokémon Bank (unknown version) (World).cxi (v3_4_7)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v3_3_8)
+ - Pokémon Rumble World (World).cxi (v3_8_2)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
 ## Nintendo:NEX_MM
+ - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v2_4_3)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_6_1)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
@@ -510,8 +749,10 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v3_3_8)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
+ - Super Street Fighter IV (Europe).cxi (v0_7_18)
 ## Nintendo:NEX_RK
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
@@ -520,6 +761,9 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v3_3_8)
+## Nintendo:NEX_RK_P
+ - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v2_4_3)
 ## Nintendo:NEX_UT
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
@@ -528,8 +772,13 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_3_4)
+ - Poké Transporter (unknown version) (World).cxi (v3_4_7)
+ - Pokémon Bank (unknown version) (World).cxi (v3_4_7)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
+## Nintendo:NEX_VS
+ - Poké Transporter (unknown version) (World).cxi (v3_4_7)
+ - Pokémon Bank (unknown version) (World).cxi (v3_4_7)
 ## Nintendo:PIA
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_9_1)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_5_1)
@@ -539,6 +788,8 @@
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_0_0)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v3_0_0)
+ - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v3_5_1)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_9_2)
  - System Transfer (Europe).cxi (v4_5_0)
@@ -546,6 +797,7 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
+ - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## Nintendo:PIA_INET
@@ -554,12 +806,15 @@
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
+ - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## Nintendo:PIA_SESSION
+ - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## Nintendo:PIA_TRANSPORT
+ - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
 ## OMRONSW:iWnn
@@ -568,7 +823,10 @@
 ## OMRONSW:iWnn_OM
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v1_6_0)
 ## OSS:zlib
+ - Deteictive Pikachu - Special Demo Version (World).cxi
  - Miiverse (Europe).cxi
+ - Pokémon Rumble World (World).cxi
+ - Pokémon Shuffle (World).cxi
  - Post to Miiverse (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
@@ -587,6 +845,7 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_0_19)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_17)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_17)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_0_19)
 ## Panasonic:PFID_GENDER
  - Face Raiders (Europe).cxi (v1_0_2)
 ## Panasonic:PFID_PFID
@@ -596,23 +855,28 @@
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_0_19)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_17)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_17)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_0_19)
 ## Panasonic:PFID_SMILE
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_0_19)
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_0_19)
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_17)
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds (v1_0_17)
+ - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_0_19)
 ## SiliconStudio:MPFace_1_1_3-PRV
  - Mii Maker (Europe).cxi
 ## TMC:AACDec
  - Nintendo 3DS Sound (Europe).cxi (v1_1_0)
+ - Nintendo Letter Box (Europe).cxi (v1_2_0)
  - SNOTE_AP.cxi (v1_2_0)
 ## TMC:ID3Parse
  - Nintendo 3DS Sound (Europe).cxi (v1_1_0)
 ## TMC:M4ADemux
  - Nintendo 3DS Sound (Europe).cxi (v1_1_0)
+ - Nintendo Letter Box (Europe).cxi (v1_2_0)
  - SNOTE_AP.cxi (v1_3_0)
 ## TMC:M4AMux
  - Nintendo 3DS Sound (Europe).cxi (v1_1_0)
+ - Nintendo Letter Box (Europe).cxi (v1_2_0)
  - System Transfer (Europe).cxi (v1_3_0)
 ## TMC:MP3Dec
  - Nintendo 3DS Sound (Europe).cxi (v1_1_0)
@@ -620,7 +884,13 @@
  - Nintendo 3DS Sound (Europe).cxi (v1_0_0)
 ## \xef\xbf\xbd
  - 000400300000D602.0000003c MINT CTR-N-HAAP (W).cxi
+ - Citizens of Earth (Europe).cxi
+ - Retro City Rampage DX (Europe).cxi
  - amiibo Settings (Europe).cxi
+## \xef\xbf\xbd\xef\xbf\xbd
+ - WarioWare Gold (Demo) (World).cxi
+## \xef\xbf\xbd\xef\xbf\xbd\xef\xbf\xbd
+ - Deteictive Pikachu - Special Demo Version (World).cxi
 
 SDK+ISP:QRDec, SDK+ISP:QREnc, SDK+Nintendo:Gyroscope should be apparent what they are, and could be useful to detect for various purposes. Yay!
 
