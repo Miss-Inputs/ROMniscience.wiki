@@ -939,9 +939,9 @@ SDK+ISP:QRDec, SDK+ISP:QREnc, SDK+Nintendo:Gyroscope should be apparent what the
 SDK+Nintendo:ExtraPad: Extrapad applet is related to Circle Pad Pro apparently, so there you go; this'd be "uses Circle Pad Pro"  
 SDK+Nintendo:IsRunOnSnake: Has New 3DS enhancements, doesn't necessarily require the New 3DS  
 SDK+NINTENDO:NFP: Uses amiibos  
+SDK+NINTENDO:CTRFaceLibrary: Uses Miis  
 
-SDK+NINTENDO:CTRFaceLibrary: Might be Miis?  
-SDK+NINTENDO:3DVolume: Detect position of 3D volume slider? But System Settings should do that and it does not 
+SDK+NINTENDO:3DVolume: Detect position of 3D volume slider? But System Settings should do that and it does not  
 SDK+NINTENDO:IrCommunicator: Probably game using IR for communication with other consoles  
 SDK+NINTENDO:Ir: Probably uses IR for any purpose, whether that be for Circle Pad Pro or communicating with other consoles  
 SDK+NINTENDO:CameraInitialize: Uses camera? Or is CameraActivate indicative of that  
