@@ -936,14 +936,14 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
 
 SDK+ISP:QRDec, SDK+ISP:QREnc, SDK+Nintendo:Gyroscope should be apparent what they are, and could be useful to detect for various purposes. Yay!
 
-SDK+Nintendo:ExtraPad: Extrapad applet is related to Circle Pad Pro apparently, so there you go; this'd be "uses Circle Pad Pro"
-SDK+Nintendo:IsRunOnSnake: Has New 3DS enhancements, doesn't necessarily require the New 3DS (given I only have an old 3DS XL to dump from anyway, I wouldn't know of anything that does)
-SDK+NINTENDO:NFP: Uses amiibos
+SDK+Nintendo:ExtraPad: Extrapad applet is related to Circle Pad Pro apparently, so there you go; this'd be "uses Circle Pad Pro"  
+SDK+Nintendo:IsRunOnSnake: Has New 3DS enhancements, doesn't necessarily require the New 3DS  
+SDK+NINTENDO:NFP: Uses amiibos  
 
 SDK+NINTENDO:CTRFaceLibrary: Might be Miis?  
-SDK+NINTENDO:3DVolume: Detect position of 3D volume slider? But System Settings should do that  
-SDK+NINTENDO:IrCommunicator: Game uses IR communication?  
-SDK+NINTENDO:Ir: May also have something to do with IR, given Circle Pad Pro uses IR?  
+SDK+NINTENDO:3DVolume: Detect position of 3D volume slider? But System Settings should do that and it does not 
+SDK+NINTENDO:IrCommunicator: Probably game using IR for communication with other consoles  
+SDK+NINTENDO:Ir: Probably uses IR for any purpose, whether that be for Circle Pad Pro or communicating with other consoles  
 SDK+NINTENDO:CameraInitialize: Uses camera? Or is CameraActivate indicative of that  
 
 SDK+OMRONSW:iWnn I don't even know... Omron is a company that makes switches and buttons and things I think?
