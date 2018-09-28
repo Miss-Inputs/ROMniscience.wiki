@@ -1,6 +1,7 @@
 Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
 
 ## ISP:QRDec
+ - Fullblox (Europe).cxi (v2_0_1)
  - Home Menu camera applet.cxi (v2_0_0)
  - Mii Maker (Europe).cxi (v1_3_4)
  - Nintendo eShop (Europe).cxi (v2_0_0)
@@ -11,6 +12,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_1)
  - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi (v1_3_4)
 ## ISP:QREnc
+ - Fullblox (Europe).cxi (v2_0_1)
  - Mii Maker (Europe).cxi (v1_3_4)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_3_4)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v2_0_1)
@@ -35,6 +37,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Rhythm Thief (Europe).cxi (v1_0_4)
  - Senran Kagura Burst (Europe).3ds (v1_0_4)
  - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds (v1_0_3)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
  - Super Street Fighter IV (Europe).cxi (v1_0_2)
@@ -65,6 +68,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Rhythm Thief (Europe).cxi (v1_0_1)
  - Senran Kagura Burst (Europe).3ds (v1_0_1)
  - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds (v1_0_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
  - Super Street Fighter IV (Europe).cxi (v1_0_0)
@@ -86,6 +90,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Rhythm Thief (Europe).cxi (v1_0_1)
  - Senran Kagura Burst (Europe).3ds (v1_0_1)
  - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds (v1_0_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
  - Super Street Fighter IV (Europe).cxi (v1_0_0)
@@ -112,6 +117,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Rhythm Thief (Europe).cxi (v1_0_2)
  - Senran Kagura Burst (Europe).3ds (v1_0_2)
  - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds (v1_0_1)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
  - Super Street Fighter IV (Europe).cxi (v1_0_1)
@@ -134,12 +140,14 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Rhythm Thief (Europe).cxi (v1_0_3)
  - Senran Kagura Burst (Europe).3ds (v1_1_1)
  - Shin Chan Vol. 1 (Europe).cxi (v2_0_4)
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds (v1_0_2)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v2_0_4)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v2_0_0)
  - Super Street Fighter IV (Europe).cxi (v1_0_2)
  - WarioWare Gold (Demo) (World).cxi (v2_0_4)
 ## NINTENDO:3DVolume
  - Nintendo Anime Channel (Europe).cxi
+ - Nintendo Badge Arcade (Europe).cxi
 ## NINTENDO:CTRFaceLibrary-20121214
  - Nintendo Letter Box (Europe).cxi
 ## NINTENDO:CTRFaceLibrary-20130307
@@ -156,6 +164,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokémon Rumble World (World).cxi
 ## NINTENDO:CTRFaceLibrary-20141110
  - Mii picker applet.cxi
+ - Nintendo Badge Arcade (Europe).cxi
 ## NINTENDO:CTRFaceLibrary-20141210
  - StreetPass Mii Plaza v5.0 update data (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
@@ -176,12 +185,16 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Picture picker applet.cxi
  - microSD Management (Europe).cxi
 ## NINTENDO:CTR_SDK-10_1_0_200_none
+ - Fullblox (Europe).cxi
  - Pokémon Rumble World (World).cxi
 ## NINTENDO:CTR_SDK-10_1_1_200_none
  - Retro City Rampage DX (Europe).cxi
 ## NINTENDO:CTR_SDK-11_0_0_200_none
  - Mii picker applet.cxi
+## NINTENDO:CTR_SDK-11_0_2_200_none
+ - Nintendo Badge Arcade (Europe).cxi
 ## NINTENDO:CTR_SDK-11_1_0_200_none
+ - Ironfall Invasion (Europe).cxi
  - Pokémon Shuffle (World).cxi
 ## NINTENDO:CTR_SDK-11_2_0_200_none
  - Internet Browser (Europe) (New 3DS).cxi
@@ -211,10 +224,13 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Shin Chan Vol. 1 (Europe).cxi
 ## NINTENDO:CTR_SDK-11_5_1_200_none
  - Detective Pikachu - Special Demo Version (World).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
 ## NINTENDO:CTR_SDK-11_5_2_200_none
  - WarioWare Gold (Demo) (World).cxi
 ## NINTENDO:CTR_SDK-1_0_0_200_none
  - Cartoon Network - Punch Time Explosion (Europe) (En,Fr,De,Es,It).3ds
+## NINTENDO:CTR_SDK-1_3_0_200_none
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds
 ## NINTENDO:CTR_SDK-2_3_2_200_none
  - Super Mario (USA) (Demo) (Kiosk, E3 2011) [b].3ds
 ## NINTENDO:CTR_SDK-2_3_4_200_newsfix
@@ -278,7 +294,8 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
 ## NINTENDO:CTR_SDK-7_2_2_200_none
  - Nintendo Anime Channel (Europe).cxi
 ## NINTENDO:CTR_SDK-7_2_3_200_none
- - 0004000E0010AF00.00000002 Shantae and the Pirate's Curse (CTR-U-JSAP) (E).cxi
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi
+ - Shantae and the Pirate's Curse update data (unknown version) (Europe).cxi
 ## NINTENDO:CTR_SDK-9_11_0_200_none
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
@@ -298,6 +315,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Home Menu (Europe).cxi
 ## NINTENDO:CameraActivate
  - Face Raiders (Europe) (New 3DS).cxi
+ - Fullblox (Europe).cxi
  - Home Menu camera applet.cxi
  - Mii Maker (Europe).cxi
  - Nintendo 3DS Camera (Europe).cxi
@@ -313,6 +331,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Miiverse (Europe).cxi
 ## NINTENDO:CameraInitialize
  - Face Raiders (Europe) (New 3DS).cxi
+ - Fullblox (Europe).cxi
  - Home Menu camera applet.cxi
  - Miiverse (Europe).cxi
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
@@ -331,17 +350,17 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
 ## NINTENDO:EcTicketEnvelope
  - Pokémon Shuffle (World).cxi
 ## NINTENDO:ExtraPad
- - 0004000E0010AF00.00000002 Shantae and the Pirate's Curse (CTR-U-JSAP) (E).cxi
  - Circle Pad Pro calibration applet.cxi
+ - Ironfall Invasion (Europe).cxi
  - Miiverse (Europe).cxi
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
  - Pokémon Rumble World (World).cxi
  - Retro City Rampage DX (Europe).cxi
+ - Shantae and the Pirate's Curse update data (unknown version) (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:Firmware-02
  - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v31_40)
- - 0004000E0010AF00.00000002 Shantae and the Pirate's Curse (CTR-U-JSAP) (E).cxi (v40_01)
  - AR Games Augmented Reality (Europe).cxi (v29_07)
  - Activity Log (Europe).cxi (v29_07)
  - Cartoon Network - Punch Time Explosion (Europe) (En,Fr,De,Es,It).3ds (v27)
@@ -353,6 +372,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Face Raiders (Europe).cxi (v29_07)
  - Fatal error viewer applet.cxi (v45_03)
  - Friend List (Europe).cxi (v45_02)
+ - Fullblox (Europe).cxi (v46_01)
  - Game Notes (Europe).cxi (v45_02)
  - HarmoKnight (Europe).cxi (v32_15)
  - Health & Safety Information (Europe) (New 3DS).cxi (v45_02)
@@ -362,6 +382,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Instruction Manual (Europe).cxi (v45_02)
  - Internet Browser (Europe) (New 3DS).cxi (v50_00)
  - Internet Browser (Europe).cxi (v32_15)
+ - Ironfall Invasion (Europe).cxi (v48_04)
  - Mario Golf (GBC VC) (Europe).cxi (v32_15)
  - Mario Tennis (GBC VC) (Europe).cxi (v36_00)
  - Mii Maker (Europe).cxi (v39_00)
@@ -371,6 +392,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Nintendo 3DS Camera (Europe).cxi (v45_02)
  - Nintendo 3DS Sound (Europe).cxi (v29_07)
  - Nintendo Anime Channel (Europe).cxi (v40_01)
+ - Nintendo Badge Arcade (Europe).cxi (v48_02)
  - Nintendo Letter Box (Europe).cxi (v35_00)
  - Nintendo Network ID Settings (Europe).cxi (v46_01)
  - Nintendo Zone Viewer (Europe).cxi (v32_12)
@@ -397,6 +419,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokémon Sun & Moon Special Demo (World).cxi (v50_8)
  - Pokémon Trading Card Game (GBC VC) (Europe).cxi (v36_00)
  - Post to Miiverse (Europe).cxi (v46_00)
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi (v40_01)
  - Retro City Rampage DX (Europe).cxi (v46_01)
  - Rhythm Thief (Europe).cxi (v30_20)
  - SAFE_MODE Software Keyboard applet.cxi (v23)
@@ -405,6 +428,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Save Data Transfer Tool (World).cxi (v35_05)
  - Senran Kagura Burst (Europe).3ds (v32_15)
  - Shantae and the Pirate's Curse (Europe).cxi (v39_00)
+ - Shantae and the Pirate's Curse update data (unknown version) (Europe).cxi (v40_01)
  - Shin Chan Vol. 1 (Europe).cxi (v51_00)
  - Software Keyboard applet.cxi (v45_02)
  - StreetPass Mii Plaza (Europe).cxi (v35_06)
@@ -412,12 +436,14 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Super Mario (USA) (Demo) (Kiosk, E3 2011) [b].3ds (v29_05)
  - Super Mario 3D Land (Europe).cxi (v30_20)
  - Super Mario Bros. Deluxe (GBC VC) (Europe).cxi (v36_00)
+ - Super Pokemon Rumble (Europe) (En,Fr,De,Es,It).3ds (v27)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v50_00)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v44_05)
  - Super Street Fighter IV (Europe).cxi (v27)
  - Sweet Memories - Blackjack (Europe).cxi (v32_15)
  - System Settings (Europe).cxi (v50_00)
  - System Transfer (Europe).cxi (v50_00)
+ - Team Kirby Clash Deluxe (Europe).cxi (v51_02)
  - The Legend of Zelda - Link's Awakening DX (GBC VC) (Europe).cxi (v29_07)
  - The Legend of Zelda - Oracle of Ages (GBC VC) (Europe).cxi (v35_00)
  - The Legend of Zelda - Oracle of Seasons (GBC VC) (Europe).cxi (v35_00)
@@ -439,8 +465,8 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - WarioWare Gold (Demo) (World).cxi
  - eShop applet (MINT).cxi
 ## NINTENDO:Ir
- - 0004000E0010AF00.00000002 Shantae and the Pirate's Curse (CTR-U-JSAP) (E).cxi
  - Circle Pad Pro calibration applet.cxi
+ - Ironfall Invasion (Europe).cxi
  - Miiverse (Europe).cxi
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -451,6 +477,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
  - Pokémon Rumble World (World).cxi
  - Retro City Rampage DX (Europe).cxi
+ - Shantae and the Pirate's Curse update data (unknown version) (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:IrCommunicator
@@ -462,18 +489,22 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## NINTENDO:IsRunOnSnake
  - Home Menu camera applet.cxi
+ - Ironfall Invasion (Europe).cxi
  - Nintendo eShop (Europe).cxi
  - Picture picker applet.cxi
  - Pokémon Rumble World (World).cxi
  - Retro City Rampage DX (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - System Transfer (Europe).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
  - YouTube (Europe).cxi
  - eShop applet (MINT).cxi
 ## NINTENDO:IsRunOnSnakeForApplet
  - Circle Pad Pro calibration applet.cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:IsRunningAsExtApplication
+ - Fullblox (Europe).cxi
+ - Ironfall Invasion (Europe).cxi
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds
@@ -481,9 +512,11 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Retro City Rampage DX (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - System Transfer (Europe).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
  - YouTube (Europe).cxi
 ## NINTENDO:NFP
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:NW4C_3_2_2_GFX1
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds
@@ -548,19 +581,31 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
 ## NINTENDO:NW4C_3_5_3_snd
  - Pokémon Rumble World (World).cxi
  - Post to Miiverse (Europe).cxi
+## NINTENDO:NW4C_3_6_0_eft
+ - Nintendo Badge Arcade (Europe).cxi
 ## NINTENDO:NW4C_3_6_0_fnt1
  - Pokémon - Blue Version (GB VC) (World).cxi
+## NINTENDO:NW4C_3_6_0_fnt2
+ - Fullblox (Europe).cxi
+ - Nintendo Badge Arcade (Europe).cxi
 ## NINTENDO:NW4C_3_6_0_lyt1
  - Pokémon - Blue Version (GB VC) (World).cxi
+## NINTENDO:NW4C_3_6_0_lyt2
+ - Fullblox (Europe).cxi
+ - Nintendo Badge Arcade (Europe).cxi
 ## NINTENDO:NW4C_3_6_0_snd
+ - Fullblox (Europe).cxi
+ - Nintendo Badge Arcade (Europe).cxi
  - Pokémon - Blue Version (GB VC) (World).cxi
 ## NINTENDO:NW4C_3_6_1_GFX1
  - Nintendo eShop (Europe).cxi
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_eft
  - Pokémon Shuffle (World).cxi
 ## NINTENDO:NW4C_3_6_1_fnt1
  - Nintendo eShop (Europe).cxi
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_fnt2
  - Internet Browser (Europe) (New 3DS).cxi
@@ -569,6 +614,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - eShop applet (MINT).cxi
 ## NINTENDO:NW4C_3_6_1_lyt1
  - Nintendo eShop (Europe).cxi
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi
  - System Transfer (Europe).cxi
 ## NINTENDO:NW4C_3_6_1_lyt2
  - Internet Browser (Europe) (New 3DS).cxi
@@ -577,8 +623,10 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - eShop applet (MINT).cxi
 ## NINTENDO:NW4C_3_6_1_snd
  - Internet Browser (Europe) (New 3DS).cxi
+ - Ironfall Invasion (Europe).cxi
  - Nintendo eShop (Europe).cxi
  - Pokémon Shuffle (World).cxi
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi
  - System Transfer (Europe).cxi
  - amiibo Settings (Europe).cxi
 ## NINTENDO:NW4C_3_7_3_GFX1
@@ -604,17 +652,21 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Shin Chan Vol. 1 (Europe).cxi
 ## NINTENDO:NW4C_3_7_5_eft
  - Detective Pikachu - Special Demo Version (World).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
 ## NINTENDO:NW4C_3_7_5_fnt1
  - Shin Chan Vol. 1 (Europe).cxi
 ## NINTENDO:NW4C_3_7_5_fnt2
  - Detective Pikachu - Special Demo Version (World).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
 ## NINTENDO:NW4C_3_7_5_lyt1
  - Shin Chan Vol. 1 (Europe).cxi
 ## NINTENDO:NW4C_3_7_5_lyt2
  - Detective Pikachu - Special Demo Version (World).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
 ## NINTENDO:NW4C_3_7_5_snd
  - Detective Pikachu - Special Demo Version (World).cxi
  - Shin Chan Vol. 1 (Europe).cxi
+ - Team Kirby Clash Deluxe (Europe).cxi
 ## NINTENDO:NW4C_3_7_6_eft
  - WarioWare Gold (Demo) (World).cxi
 ## NINTENDO:NW4C_3_7_6_fnt2
@@ -642,6 +694,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokemon Y (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
  - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
  - Pokémon Sun & Moon Special Demo (World).cxi
+ - Puzzle & Dragons Z + Super Mario Bros Special Demo Version (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
  - YouTube (Europe).cxi
@@ -697,6 +750,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## NINTENDO:SoundVolume
+ - Nintendo Badge Arcade (Europe).cxi
  - System Settings (Europe).cxi
 ## Nintendo:CTR_VCT 1.7.0
  - Pokemon X (Europe) (En,Ja,Fr,De,Es,It,Ko).3ds
@@ -707,6 +761,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokémon Omega Ruby & Alpha Sapphire Special Demo (World).cxi
 ## Nintendo:DSPAACDec
  - Internet Browser (Europe) (New 3DS).cxi (v1_0_0)
+ - Nintendo Badge Arcade (Europe).cxi (v1_0_0)
  - Nintendo Zone Viewer (Europe).cxi (v1_0_0)
  - Nintendo eShop (Europe).cxi (v1_0_0)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v1_0_0)
@@ -732,10 +787,12 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
 ## Nintendo:MBoxyardKit
  - Shin Chan Vol. 1 (Europe).cxi (v1_22)
 ## Nintendo:NEX
+ - Ironfall Invasion (Europe).cxi (v3_7_1)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_6_1)
  - Pokémon Picross (World).cxi (v3_10_0)
  - Save Data Transfer Tool (World).cxi (v3_2_1)
  - Super Street Fighter IV (Europe).cxi (v0_7_18)
+ - Team Kirby Clash Deluxe (Europe).cxi (v3_10_1)
  - YouTube (Europe).cxi (v3_9_1)
 ## Nintendo:NEX_2_4_3_S25
  - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi
@@ -759,10 +816,13 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
 ## Nintendo:NEX_3_6_23AXCJ
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
+## Nintendo:NEX_3_7_3JWV
+ - Nintendo Badge Arcade (Europe).cxi
 ## Nintendo:NEX_3_8_2KCFA
  - Pokémon Rumble World (World).cxi
 ## Nintendo:NEX_DS
  - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v2_4_3)
+ - Nintendo Badge Arcade (Europe).cxi (v3_7_3)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
  - Pokemon Omega Ruby (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
@@ -776,8 +836,10 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Pokémon Rumble World (World).cxi (v3_8_2)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_6_23)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_6_12)
+ - Team Kirby Clash Deluxe (Europe).cxi (v3_10_1)
 ## Nintendo:NEX_MM
  - 0004000100030700.00000002 MARIO KART 7 (CTR-P-AMKP) (E).cxi (v2_4_3)
+ - Ironfall Invasion (Europe).cxi (v3_7_1)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_6_1)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_3_8)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_0)
@@ -817,6 +879,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Poké Transporter (unknown version) (World).cxi (v3_4_7)
  - Pokémon Bank (unknown version) (World).cxi (v3_4_7)
 ## Nintendo:PIA
+ - Ironfall Invasion (Europe).cxi (v3_10_2)
  - Monster Hunter 4 Ultimate (Europe) (En,Fr,De,Es,It).3ds (v3_9_1)
  - Pokemon Alpha Sapphire (Europe) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).3ds (v3_5_1)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
@@ -830,30 +893,39 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds (v3_9_2)
  - System Transfer (Europe).cxi (v4_5_0)
+ - Team Kirby Clash Deluxe (Europe).cxi (v4_10_3)
 ## Nintendo:PIA_COMMON
+ - Ironfall Invasion (Europe).cxi (v3_10_2)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
+ - Team Kirby Clash Deluxe (Europe).cxi (v4_10_3)
 ## Nintendo:PIA_INET
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
 ## Nintendo:PIA_LOCAL
+ - Ironfall Invasion (Europe).cxi (v3_10_2)
  - Pokemon Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Sun (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokemon Ultra Moon (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).3ds (v3_10_2)
  - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
+ - Team Kirby Clash Deluxe (Europe).cxi (v4_10_3)
 ## Nintendo:PIA_SESSION
  - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
+ - Team Kirby Clash Deluxe (Europe).cxi (v4_10_3)
+## Nintendo:PIA_SYNC
+ - Team Kirby Clash Deluxe (Europe).cxi (v4_10_3)
 ## Nintendo:PIA_TRANSPORT
  - Pokémon - Blue Version (GB VC) (World).cxi (v4_7_0)
  - Super Smash Bros. 1.1.7 update data (Europe).cxi (v3_10_2)
  - System Transfer (Europe).cxi (v4_5_0)
+ - Team Kirby Clash Deluxe (Europe).cxi (v4_10_3)
 ## OMRONSW:iWnn
  - SAFE_MODE Software Keyboard applet.cxi (v1_0_10)
  - Software Keyboard applet.cxi (v1_2_4)
@@ -869,6 +941,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Post to Miiverse (Europe).cxi
  - Super Smash Bros. 1.1.7 update data (Europe).cxi
  - Super Smash Bros. for Nintendo 3DS (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds
+ - Team Kirby Clash Deluxe (Europe).cxi
 ## PUX:ASR
  - Nintendo 3DS Camera (Europe).cxi (v2_0_0)
 ## PUX:PFID_GENDER
@@ -926,6 +999,7 @@ Generated from: https://gist.github.com/Zowayix/bd3b45c69f1c2dcd35982e9c7c1243cc
  - Nintendo 3DS Sound (Europe).cxi (v1_0_0)
 ## \xef\xbf\xbd
  - Citizens of Earth (Europe).cxi
+ - Nintendo Badge Arcade (Europe).cxi
  - Retro City Rampage DX (Europe).cxi
  - amiibo Settings (Europe).cxi
  - eShop applet (MINT).cxi
