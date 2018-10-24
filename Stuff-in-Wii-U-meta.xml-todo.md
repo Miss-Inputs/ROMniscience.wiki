@@ -2,7 +2,7 @@ There is absolutely no reason for me to pick on Donkey Kong 64 at all, I just ha
 
 There's like a million versions and I dunno which one I should add as the "Version" field. Bugger.  
 
-Note that BOSS is something to do with StreetPass on 3DS I think, and "DRC" has something to do with the Gamepad (I think it's the codename for the gamepad)
+IIRC BOSS is the codename for... something. StreetPass? SpotPass? Something on 3DS too, and "DRC" has something to do with the Gamepad (I think it's the codename for the gamepad)
 
 ```
   <no_managed_flag type="hexBinary" length="4">00000000</no_managed_flag>
