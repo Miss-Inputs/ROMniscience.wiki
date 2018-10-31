@@ -1,4 +1,4 @@
-Official games, but I want to confirm by seeing if more titles use them:  
+Needs confirmation with more than one non-prototype game to clear things up, or more confirmation required:  
 - 05:
   - Choujikuu Yousai Macross - Scrambled Valkyrie (Japan) (En) (SNES): Zamuse
 - 0E:
@@ -27,11 +27,7 @@ Official games, but I want to confirm by seeing if more titles use them:
   - and there's this DSi Demonstration thing inside my 3DS what the fuck is this it has the SDK logo is this some kind of unused thing and it has 65 as the thing aaaa  
 - 6K 
   - Monster Rancher proto (DS) Dev: Cing / Pub: would have been Tecmo or UFO Interactive  
-- 6P
-  - Fix & Foxi Episode 1 (Europe) (GBC): Ravensburger Interactive
 - 6Q: See duplicates page for Classified Games
-- 6R
-  - Extreme Sports with the Berenstain Bears (USA, Europe) (GBC): Sound Source
 - 6X: Probably Wanadoo
   - Gremlins: Stripe vs. Gizmo beta (GBA) (final game: DreamCatcher Interactive in USA, Wanadoo in EU)
   - Kirikou (GBC)  dev: Planet Interactive pub: Wanadoo
@@ -39,7 +35,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - 85
   - Mr. Bloopy - Saves the World (USA) (Proto) (1994-06-22 Levels-B) (SNES) (dev: Compedia and Rare)  
 - 8H
-  - Umihara Kawase (Japan) (SNES)
+  - Umihara Kawase (Japan) (SNES) Pub: TNN
 - 8M
   - Densha de Go! 2 (Japan) (GBC) Dev: ITL / Pub: CyberFront  
 - 9G: See duplicates page for Take-Two Interactive
@@ -48,7 +44,7 @@ Official games, but I want to confirm by seeing if more titles use them:
 - BH
   - Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)    
 - CL
-  - Oekaki Logic (Japan) (NP) (SNES) (Sekaibunka Publishing)  
+  - Oekaki Logic (Japan) (NP) (SNES) (Sekaibunka Publishing, or Bunkasha Games according to MAME SL?)  
 - DK
   - Initial D Gaiden (Japan) (GB) MTO / Kodansha?  
 - DM
@@ -59,11 +55,9 @@ Official games, but I want to confirm by seeing if more titles use them:
 - EL
   - ANA Original: Gotouchi Kentei DS (dev: Studio Zan pub: originally Spike, this version is some All Nippon Airways promo)  
 - F1
-  - Rap Jam Volume 1 (USA) (SNES) (Motown Games)
+  - Rap Jam Volume 1 (USA) (SNES) (Motown Games, or Mandingo Entertainment?)
 - F9 
   - Spectre (USA) (SNES) (Mac dev: Peninsula Gameworks / pub: Velocity Development) (SNES dev: Synergistic Software / pub: US Cybersoft EU GameTek)  
-- FE
-  - Math Blaster Episode 1 (SNES USA): Davidson & Associates
 - FG 
   - Bomberman Selection (Korea) (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 - G0
@@ -72,13 +66,8 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Picture Perfect Hair Salon (USA) (DSi) 505 Games  
 - GX
   - C64 Wii VC games (the USA ones at least)  
-- H4: See duplicates page for SNK
 - HC 
   - Jam Sessions demo (USA) (DS) Dev: Plato / Pub: Ubisoft  
-- HL
-  - LostWinds (USA) (WiiWare) (Frontier Developments)  
-- HN
-  - VIP Casino Blackjack (USA) (WiiWare) (High Voltage)  
 - J8
   - Metal Slug X (USA) (Neo Geo Wii VC) (SNK originally)
   - Space Manbow (Japan) (MSX Wii VC)
@@ -88,17 +77,15 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Korg DS-10 Synthesizer (Japan) (En) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer (Japan) (NDSi Enhanced) (DS) (AQ Interactive)
   - Korg DS-10+ Synthesizer Limited Edition (Japan) (En,Ja) (NDSi Enhanced) (DS) (AQ Interactive)
-- JY
-  - Bruiser and Scratch (USA) (WiiWare) (Steel Penny)  
 - K0 
   - DSVision Starter Kit (DS) (am3 Inc, DSVision itself is just Nintendo)
   - Tsuji Gakuen Tsuji Cooking Kanshuu - Koharu no DS Uchigohan. - Shokuji Balance Guide Tsuki (Comolink)
 - LR
   - Doctor Who: Evacuation Earth (Europe) (DS): Banner says Asylum Entertainment, Wikipedia says it was published by them, GameFAQs says it was published by Koch Media, GiantBomb says it was published by BBC Multimedia; cart sticker says Asylum Entertainment and BBC. What the crap is going on here? Doesn't help that I don't have the original box and nobody on the internet thought to scan the back of the box. Although if I actually play the game, the intro says "Developed _and published_ by Asylum Entertainment" but then goes on to mention Deep Silver in the credits and what
 - MN
-  - Paard & Pony - Paard in Galop (Netherlands) (GBA) (Mindscape I think? But they are already 5A)  
+  - Paard & Pony - Paard in Galop (Netherlands) (GBA) (Mindscape? But they are already 5A)  
 - MV
-  - Contact beta (DS): Dev: Grasshopper Manufacture / Pub: Marvelous (JP), Atlus (US), Rising Star Games (PAL)
+  - Contact (Europe) (En,Fr,De,Es,It) (Beta) (DS): Dev: Grasshopper Manufacture / Pub: Marvelous (JP), Atlus (US), Rising Star Games (PAL)
   - Beer Belly Bill (GBA homebrew), but that doesn't really count
 - NJ
   - System Flaw (DSi, Europe): Enjoy Gaming  
@@ -108,8 +95,6 @@ Official games, but I want to confirm by seeing if more titles use them:
   - Giana Sisters DS (USA) (Destineer)  
 - PQ 
   - Peggle: Dual Shot (USA) (DS): Popcap Games  
-- PV
-  - Miffy's World (DS, both European releases) (I can't find any info on the DS version but WiiWare is published by PAN Vision AB)
 - Q7
   - MapleStory DS (Korea) (dev: Nexon / pub: Nexon, Nintendo of Korea)  
 - QH
