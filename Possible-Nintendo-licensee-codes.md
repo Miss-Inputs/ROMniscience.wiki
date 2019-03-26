@@ -107,25 +107,31 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
 - QQ:
   - Furry Legends (Europe) (WiiWare): Gamelion Studios
 - RB
-  - Korg M01 Music Workstation (Japan) (DS) (Detune)  
+  - Korg M01 Music Workstation (Japan) (DS): Detune (banner)
 - SZ 
-  - System Flaw (DSi, USA): Storm City Entertainment  
+  - System Flaw (DSi, USA): Storm City Entertainment (banner)
 - T1
-  - GP-1 Racing (GBA proto), sounds like it would have been published by Edge Interactive  
+  - GP-1 Racing (GBA proto), sounds like it would have been published by Edge Interactive (SL)
 - T2
-  - Major League Baseball 2K6 beta (GameCube), dev: Visual Concepts / pub: 2K Sports  
+  - Major League Baseball 2K6 beta (GameCube), dev: Visual Concepts / pub: 2K Sports  (banner: Take 2 Interactive)
+- TH:
+  - Girlfriends Forever: Magic Skate (Europe) (WiiWare): Kolkom
 - TR
   - Tetris Party (USA) (WiiWare): Tetris Online  
-- XJ
-  - Korg DS-10+ Synthesizer (USA DS) (XSeed)  
+- TV:
+  - Lernerfolg Grundschule - Englisch - Klasse 1-4 (Spain) (Es,Ru) (Proto): Tivola (banner)  
+- VT:
+  - Enjoy your Massage! (USA) (WiiWare): Microforum  
+- X0: 
+  - Save the Furries (USA) (WiiWare): SDP Games (aka Smack Down Productions, listed as dev of Steam release)
 - XG
   - Defend Your Castle (WiiWare) (XGen Studios)  
+- XJ
+  - Korg DS-10+ Synthesizer (USA DS): XSeed (banner)  
 - XS
   - Family Glide Hockey (WiiWare) dev: Arc System Works / pub: Aksys Games  
 - ZH
-  - K3 en de Vrolijke Noten (DS): Cannot find any info on this at all, other than some Dutch-speaking stores which show the box art which says "The Pharmacy" but the store info pages also say "Studio 100"
-- ZZ
-  - Wii U Menu (in Wii U's Wii mode)  (just garbage I guess?)
+  - K3 en de Vrolijke Noten (DS): Cannot find any info on this at all, other than some Dutch-speaking stores which show the box art which says "The Pharmacy" but the store info pages also say "Studio 100"; banner says Engine Software
 
 Darkrai Distribution cart and Surfing Pikachu Distribution cart have KX, but as they're  
 not supposed to be released, I think that doesn't count. Or it could mean  
