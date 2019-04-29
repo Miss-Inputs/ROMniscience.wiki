@@ -11,7 +11,10 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
   - Snoopy Concert (Japan) [T-En by Aeon Genesis v1.00] (SNES): Mitsui Fudosan, Dentsu
 - 15
   - Bastard!! - Ankoku no Hakaishin (Japan) [T-En by DeJap v1.0]: Cobra Team
+  - JoJo no Kimyou na Bouken (Japan) [T-En by Aeon Genesis]
 - 21: See duplicates page for Sunsoft
+- 31:
+  - Heisei Gunjin Shougi (Japan) (Satellaview)
 - 3B
   - Nightmare Busters prototype (SNES) Planned for release by Nichibutsu, re-released by Super Fighter Team eventually; SL says "Arcade Zone"  
 - 40
@@ -24,6 +27,9 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
 - 6K 
   - Monster Rancher proto (DS) Dev: Cing / Pub: would have been Tecmo or UFO Interactive; banner says "TECMO"
 - 6Q: See duplicates page for Classified Games
+- 73: Some documentation says Sculptured Software but probably not, seems to be Parker Bros if anything
+  - Clue (USA) (SNES)
+  - Monopoly (USA) (Rev 1) (SNES)
 - 7S: See duplicates page for Take-Two Entertainment
 - 85
   - Mr. Bloopy - Saves the World (USA) (Proto) (1994-06-22 Levels-B) (SNES) (dev: Compedia and Rare)  
@@ -36,6 +42,8 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
   - Super Drift Out: World Rally Championships proto (SNES) (dev: Dragnet / pub: was Visco in Japan, US was going to be Accolade)  (SL: Accolade ~ Visco)
 - CL
   - Oekaki Logic (Japan) (NP) (SNES) (Sekaibunka Publishing, or Bunkasha Games according to MAME SL?)  
+- D2
+  - Wakusei Aton Gaiden (Japan) (National Tax Agency Demo) (FDS) (MAME SL: unknown)
 - DK
   - Initial D Gaiden (Japan) (GB) (SL: Kodansha) (Ask Kodansha whomst is a subsidiary is D4)
 - DM
@@ -53,25 +61,35 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
   - Bomberman Selection (Korea) (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 - G0
   - Monster Finder (albeit a bad dump) aka Foto Showdown outside JP (DSi) Alpha Unit  (no banner, maybe good dump should have it)
-- GX
-  - C64 Wii VC games (the USA ones at least) (some kind of modern Commodore holding company?)
+- G7
+  - Shinseiki Evangelion - Ayanami Ikusei Keikaku DS with Asuka Hokan Keikaku [T-En] (DS)
+- GR
+  - Mahjong Mysteries - Ancient Egypt (Europe) (En,Fr,Es,It) (Rev 1) (DS): Banner says GSP, developed and published by Avanquest Software according to GameFAQs
 - HC 
   - Jam Sessions demo (USA) (DS) Dev: Plato / Pub: Ubisoft (confirmed by banner, but Ubisoft already has a thing)
 - K0 
   - DSVision Starter Kit (DS) (am3 Inc as per banner, DSVision itself is just Nintendo)
   - Tsuji Gakuen Tsuji Cooking Kanshuu - Koharu no DS Uchigohan. - Shokuji Balance Guide Tsuki (Comolink as per banner)
+- KX
+  - Animal Life - North America (Europe) (En,Fr,De,Es,It) (NDSi Enhanced) (DS): Banner "UIG GmbH", box art mentions a UIG too I think
+  - A lot of hacked stuff (fan translations, bogus Pokemon distro carts)
 - LR
   - Doctor Who: Evacuation Earth (Europe) (DS): Banner says Asylum Entertainment, Wikipedia says it was published by them, GameFAQs says it was published by Koch Media, GiantBomb says it was published by BBC Multimedia; cart sticker says Asylum Entertainment and BBC. What the crap is going on here? Doesn't help that I don't have the original box and nobody on the internet thought to scan the back of the box. Although if I actually play the game, the intro says "Developed _and published_ by Asylum Entertainment" but then goes on to mention Deep Silver in the credits and what
 - MH:
   - Cosmos Chaos (USA) (Proto) (DS): Mentor Interactive (banner)
 - MN
   - Paard & Pony - Paard in Galop (Netherlands) (GBA) (Mindscape from SL? But they are already 5A)  
+- MR
+  - Deal or No Deal (Australia) (DS): Banner says "MINDSCAPE"
 - MV
   - Contact (Europe) (En,Fr,De,Es,It) (Beta) (DS): Dev: Grasshopper Manufacture / Pub: Marvelous (JP), Atlus (US), Rising Star Games (PAL) (banner: Rising Star Games)
 - NK 
   - Cocoto: Kart Racer beta (Europe) (DS): Dev: Neko Entertainment / Pub: BigBen Interactive (EU), Conspiracy Games (US), Kemco (JP) (Banner: Neko Entertainment)
-- PQ 
-  - Peggle: Dual Shot (USA) (DS) [b]: Popcap Games  (banner)
+- NQ
+  - Hello Kitty - Birthday Adventures (Europe) (En,Fr,De,Es,It) (DS): Banner says "NAMCO BANDAI Partners"
+- RM
+  - Mahjongg - Ancient Mayas (Europe) (En,Fr,De,Es,It,Nl): Banner "cerasus.media GmbH"
+  - Mahjong Mysteries - Ancient Athena (Europe) (En,Fr,De,Es,It,Nl): Banner "rondomedia"
 - T1
   - GP-1 Racing (GBA proto), sounds like it would have been published by Edge Interactive (SL)
 - T2
@@ -81,17 +99,7 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
 - TV:
   - Lernerfolg Grundschule - Englisch - Klasse 1-4 (Spain) (Es,Ru) (Proto): Tivola (banner)  
 - ZH
-  - K3 en de Vrolijke Noten (DS): Cannot find any info on this at all, other than some Dutch-speaking stores which show the box art which says "The Pharmacy" but the store info pages also say "Studio 100"; banner says Engine Software
-
-Darkrai Distribution cart and Surfing Pikachu Distribution cart have KX, but as they're  
-not supposed to be released, I think that doesn't count. Or it could mean  
-Game Freak themselves, but it's interesting because every other Pokemon DS distro cart has Nintendo as the maker  
-code, and those two in particular seem to be the odd ones out as No-Intro doesn't include them...  
-And then also to be confusing, Puyo Nexus's translation of Puyo Puyo 7 uses KX as well, but the  
-official Puyo Puyo 7 just uses 8P/Sega... is KX inserted by some kind of hacking/patching tool and those two  
-distro carts are actually hacked and that's why they're not showing up in No-Intro?  
-Animal Life: North America too but that's a bad dump hmm I dunno if I believe it; says something about UIG Entertainment on the box art and I don't know anything else about it  
- 
+  - K3 en de Vrolijke Noten (DS): Cannot find any info on this at all, other than some Dutch-speaking stores which show the box art which says "The Pharmacy" but the store info pages also say "Studio 100"; banner says Engine Software 
   
 Kirby's Amazing Mirror prototype has MA as the maker, but it also has  
 MAKO as the game code (and MAKOTOSAMPLE as the internal name)  
