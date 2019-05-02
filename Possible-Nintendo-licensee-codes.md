@@ -33,6 +33,10 @@ Check against MAME software list or DS/GameCube/etc banner for verification and 
   - Bomberman Selection (Korea) (dev: Hudson Soft / pub: Jupiter or Hudson Soft themselves, depending on who you ask) This is tricky because Hudson Soft already has a licensee code of 0x18, and Jupiter never published anything else, maybe some kind of Korean branch of Hudson?  
 - G0
   - Monster Finder (albeit a bad dump) aka Foto Showdown outside JP (DSi) Alpha Unit  (no banner, maybe good dump should have it)
+- G1
+  - Darius R (Japan) (En) (GBA): PCCW Japan (MAME SL, GameFAQs) or is it Taito as some Darius wiki says
+  - Moero!! Jaleco Collection (Japan) (GBA): Jaleco (MAME SL)
+  - What is going on here? Those companies aren't connected in any way
 - GR
   - Mahjong Mysteries - Ancient Egypt (Europe) (En,Fr,Es,It) (Rev 1) (DS): Banner says GSP, developed and published by Avanquest Software according to GameFAQs
 - K0 
